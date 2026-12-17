@@ -98,6 +98,8 @@ namespace MudRider.EditorTools
                 float reach = vx * t * JumpSafety;
                 // The profile is resampled every 0.5 m, which widens the hole by up to one sample; keep a sane minimum.
                 float gap = Mathf.Max(2.5f, Mathf.Min(gapLength, reach - 0.5f));
+                // Low lips are bridge crossings (planks and posts placed over the hole), not jumps: keep the designed span.
+                if (lipHeight <= 0.35f) gap = gapLength;
                 // Gap: the segment starting here has no ground.
                 Add(0.01f, 0f, true, SurfaceType.Gap);
                 Add(gap, -lipHeight - landingDrop, true, Surface);

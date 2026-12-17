@@ -22,7 +22,7 @@ MonoBehaviour:
   targetTime: 64
   threeStarCoinRequirement: 0
   startX: 4
-  finishX: 189.71281
+  finishX: 197.21281
   checkpointX: 104.71815
   terrain:
   - x: 0
@@ -105,79 +105,79 @@ MonoBehaviour:
     y: 2.8957605
     surface: 99
     sharp: 1
-  - x: 105.72815
+  - x: 113.22815
     y: 2.2957606
     surface: 0
     sharp: 1
-  - x: 109.72815
+  - x: 117.22815
     y: 1.9957607
     surface: 0
     sharp: 0
-  - x: 114.72815
+  - x: 122.22815
     y: 1.9233783
     surface: 0
     sharp: 0
-  - x: 119.72815
+  - x: 127.22815
     y: 1.9233783
     surface: 0
     sharp: 0
-  - x: 123.92815
+  - x: 131.42815
     y: 1.1733783
     surface: 0
     sharp: 0
-  - x: 129.52815
+  - x: 137.02815
     y: -0.32662165
     surface: 0
     sharp: 0
-  - x: 133.72815
+  - x: 141.22815
     y: -1.0766217
     surface: 0
     sharp: 0
-  - x: 142.12814
+  - x: 149.62814
     y: 0.123378396
     surface: 0
     sharp: 0
-  - x: 145.72815
+  - x: 153.22815
     y: 1.3233784
     surface: 0
     sharp: 1
-  - x: 145.73814
+  - x: 153.23814
     y: 1.3233784
     surface: 99
     sharp: 1
-  - x: 149.71281
+  - x: 157.21281
     y: -1.5766217
     surface: 0
     sharp: 1
-  - x: 153.71281
+  - x: 161.21281
     y: -1.8766217
     surface: 0
     sharp: 0
-  - x: 158.71281
+  - x: 166.21281
     y: -1.8436224
     surface: 0
     sharp: 0
-  - x: 163.71281
+  - x: 171.21281
     y: -1.8436224
     surface: 0
     sharp: 0
-  - x: 171.71281
+  - x: 179.21281
     y: 0.15637755
     surface: 0
     sharp: 0
-  - x: 179.71281
+  - x: 187.21281
     y: -1.8436224
     surface: 0
     sharp: 0
-  - x: 185.71281
+  - x: 193.21281
     y: -1.7969731
     surface: 0
     sharp: 0
-  - x: 191.71281
+  - x: 199.21281
     y: -1.7529883
     surface: 0
     sharp: 0
-  - x: 197.71281
+  - x: 205.21281
     y: -1.7529883
     surface: 0
     sharp: 0
@@ -237,7 +237,7 @@ MonoBehaviour:
     decorative: 0
     alignToSlope: 0
   - propId: rock_medium
-    x: 159.71281
+    x: 167.21281
     yOffset: 0
     snapToGround: 1
     rotation: 0
@@ -272,16 +272,16 @@ MonoBehaviour:
     height: 1.5
   - x: 107.21815
     height: 1.5
-  - x: 144.89482
+  - x: 152.39482
     height: 2.0352762
-  - x: 147.22815
+  - x: 154.72815
     height: 3.828427
-  - x: 149.56148
+  - x: 157.06148
     height: 4.8637033
-  - x: 151.89482
+  - x: 159.39482
     height: 4.8637033
-  - x: 154.22815
+  - x: 161.72815
     height: 3.828427
-  - x: 156.56148
+  - x: 164.06148
     height: 2.0352757
   bonusFirstCompletionCoins: 0

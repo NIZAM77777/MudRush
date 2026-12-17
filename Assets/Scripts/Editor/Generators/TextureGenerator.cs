@@ -472,12 +472,14 @@ namespace MudRider.EditorTools
                     break;
                 case "settings":
                 {
-                    var gear = Ring(m, m, 30 * u, 18 * u);
-                    for (int i = 0; i < 8; i++)
+                    // Teeth are boxes through the centre, so the hub hole must be cut out of the whole union.
+                    // Six narrow teeth: eight wide ones merge into a disc at the rim.
+                    var gear = Ring(m, m, 30 * u, 20 * u);
+                    for (int i = 0; i < 6; i++)
                     {
-                        gear = Union(gear, Rotated(RoundBox(m, m, 11 * u, 56 * u, 3 * u), m, m, i * 22.5f));
+                        gear = Union(gear, Rotated(RoundBox(m, m, 7 * u, 52 * u, 2 * u), m, m, i * 30f));
                     }
-                    c.Fill(Subtract(gear, Circle(m, m, 15 * u)), w);
+                    c.Fill(Subtract(gear, Circle(m, m, 20 * u)), w);
                     break;
                 }
                 case "garage":

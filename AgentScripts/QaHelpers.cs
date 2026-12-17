@@ -102,6 +102,14 @@ public static class QaHelpers
         return "GAMEVIEW index=" + target + " screen=" + UnityEngine.Screen.width + "x" + UnityEngine.Screen.height;
     }
 
+    public static string GiveCoins(int amount)
+    {
+        var wallet = MudRider.Core.GameServices.Get<MudRider.Economy.CurrencyManager>();
+        if (wallet == null) return "NO WALLET";
+        wallet.Add(amount);
+        return "COINS " + wallet.Balance;
+    }
+
     public static string Status()
     {
         var sb = new StringBuilder();

@@ -9,7 +9,7 @@ entry="$1"; case "$entry" in *.*) ;; *) entry="QaHelpers.$entry";; esac; shift
 if [ $# -gt 0 ]; then
   args="["; sep=""
   for a in "$@"; do
-    if [ "$a" = "true" ] || [ "$a" = "false" ]; then args="$args$sep$a"; else args="$args$sep\"$a\""; fi
+    if [ "$a" = "true" ] || [ "$a" = "false" ]; then args="$args$sep$a"; elif [[ "$a" =~ ^-?[0-9]+$ ]]; then args="$args$sep$a"; else args="$args$sep\"$a\""; fi
     sep=","
   done
   args="$args]"

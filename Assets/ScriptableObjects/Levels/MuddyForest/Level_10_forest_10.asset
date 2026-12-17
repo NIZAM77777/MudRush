@@ -23,7 +23,7 @@ MonoBehaviour:
   targetTime: 92
   threeStarCoinRequirement: 0
   startX: 4
-  finishX: 292.58862
+  finishX: 302.08862
   checkpointX: 159.43387
   terrain:
   - x: 0
@@ -198,63 +198,63 @@ MonoBehaviour:
     y: 0.85792327
     surface: 99
     sharp: 1
-  - x: 222.44385
+  - x: 231.94385
     y: 0.25792325
     surface: 0
     sharp: 1
-  - x: 226.44385
+  - x: 235.94385
     y: -0.042076766
     surface: 0
     sharp: 0
-  - x: 234.44385
+  - x: 243.94385
     y: -0.042076766
     surface: 0
     sharp: 0
-  - x: 242.84384
+  - x: 252.34384
     y: 1.2579231
     surface: 0
     sharp: 0
-  - x: 246.44385
+  - x: 255.94385
     y: 2.557923
     surface: 0
     sharp: 1
-  - x: 246.45384
+  - x: 255.95384
     y: 2.557923
     surface: 99
     sharp: 1
-  - x: 250.58862
+  - x: 260.08862
     y: -0.5420768
     surface: 0
     sharp: 1
-  - x: 254.58862
+  - x: 264.08862
     y: -0.84207684
     surface: 1
     sharp: 0
-  - x: 260.58862
+  - x: 270.08862
     y: -0.93470013
     surface: 1
     sharp: 0
-  - x: 266.58862
+  - x: 276.08862
     y: -0.93470013
     surface: 0
     sharp: 0
-  - x: 274.58862
+  - x: 284.08862
     y: 1.0652999
     surface: 0
     sharp: 0
-  - x: 282.58862
+  - x: 292.08862
     y: -0.93470013
     surface: 0
     sharp: 0
-  - x: 288.58862
+  - x: 298.08862
     y: -0.89775366
     surface: 0
     sharp: 0
-  - x: 294.58862
+  - x: 304.08862
     y: -0.8789893
     surface: 0
     sharp: 0
-  - x: 300.58862
+  - x: 310.08862
     y: -0.8789893
     surface: 0
     sharp: 0
@@ -332,7 +332,7 @@ MonoBehaviour:
     decorative: 0
     alignToSlope: 0
   - propId: rock_large
-    x: 231.44385
+    x: 240.94385
     yOffset: 0
     snapToGround: 1
     rotation: 0
@@ -413,16 +413,16 @@ MonoBehaviour:
     height: 1.5
   - x: 225.93385
     height: 1.5
-  - x: 245.69385
+  - x: 255.19385
     height: 2.08704
-  - x: 248.19385
+  - x: 257.69385
     height: 3.9698484
-  - x: 250.69385
+  - x: 260.19385
     height: 5.056888
-  - x: 253.19385
+  - x: 262.69385
     height: 5.056888
-  - x: 255.69385
+  - x: 265.19385
     height: 3.9698484
-  - x: 258.19385
+  - x: 267.69385
     height: 2.0870395
   bonusFirstCompletionCoins: 150

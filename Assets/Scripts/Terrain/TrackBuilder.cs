@@ -95,11 +95,20 @@ namespace MudRider.Terrain
                 go.tag = GameLayers.TagGround;
 
                 // Collider follows the profile; water sits lower so the wheels dip under the surface.
-                float yOffset = run.surface == SurfaceType.Water ? -WaterDepth : 0f;
+                // Water sits lower so the wheels dip under the surface. The dip eases in and out over the first and
+                // last two metres of the run, otherwise the exit is a vertical step the bike cannot climb.
+                bool isWater = run.surface == SurfaceType.Water;
                 var collider = go.AddComponent<EdgeCollider2D>();
                 var points = new Vector2[run.end - run.start + 1];
+                float runStartX = samples[run.start].x, runEndX = samples[run.end].x;
                 for (int i = run.start; i <= run.end; i++)
                 {
+                    float yOffset = 0f;
+                    if (isWater)
+                    {
+                        float edge = Mathf.Min(samples[i].x - runStartX, runEndX - samples[i].x);
+                        yOffset = -WaterDepth * Mathf.Clamp01(edge / 2f);
+                    }
                     points[i - run.start] = new Vector2(samples[i].x, samples[i].y + yOffset);
                 }
                 collider.points = points;
@@ -109,7 +118,7 @@ namespace MudRider.Terrain
                 surface.Configure(def);
 
                 // Visual mesh.
-                var mesh = TerrainMeshBuilder.Build(samples, run.start, run.end, floorY, yOffset, 0.18f, seed + runIndex);
+                var mesh = TerrainMeshBuilder.Build(samples, run.start, run.end, floorY, isWater ? -WaterDepth : 0f, 0.18f, seed + runIndex);
                 var filter = go.AddComponent<MeshFilter>();
                 filter.sharedMesh = mesh;
                 var renderer = go.AddComponent<MeshRenderer>();
