@@ -1,0 +1,177 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d9b3bd09c8dcade408da42b1629c0553, type: 3}
+  m_Name: Level_33_jungle_03
+  m_EditorClassIdentifier: Assembly-CSharp::MudRider.Level.LevelData
+  id: jungle_03
+  levelNumber: 33
+  displayName: River Rapids
+  description: Coming soon in the next update.
+  worldId: jungle_challenge
+  difficulty: 2
+  isAvailable: 0
+  targetTime: 58
+  threeStarCoinRequirement: 0
+  startX: 4
+  finishX: 156.5
+  checkpointX: 84
+  terrain:
+  - x: 0
+    y: 0
+    surface: 0
+    sharp: 0
+  - x: 14
+    y: 0
+    surface: 8
+    sharp: 0
+  - x: 21
+    y: 0.07236588
+    surface: 8
+    sharp: 0
+  - x: 28
+    y: 0.07236588
+    surface: 8
+    sharp: 0
+  - x: 31
+    y: 1.0723659
+    surface: 8
+    sharp: 0
+  - x: 34
+    y: 0.07236588
+    surface: 8
+    sharp: 0
+  - x: 37
+    y: 1.0723659
+    surface: 8
+    sharp: 0
+  - x: 40
+    y: 0.07236588
+    surface: 8
+    sharp: 0
+  - x: 43
+    y: 1.0723659
+    surface: 8
+    sharp: 0
+  - x: 46
+    y: 0.07236588
+    surface: 1
+    sharp: 0
+  - x: 51.333332
+    y: 0.1266878
+    surface: 1
+    sharp: 0
+  - x: 56.666664
+    y: 0.17892677
+    surface: 1
+    sharp: 0
+  - x: 61.999996
+    y: 0.17892677
+    surface: 8
+    sharp: 0
+  - x: 65
+    y: -0.42107326
+    surface: 5
+    sharp: 0
+  - x: 79
+    y: -0.42107326
+    surface: 5
+    sharp: 0
+  - x: 79.5
+    y: -0.5210733
+    surface: 8
+    sharp: 0
+  - x: 82.5
+    y: 0.1789267
+    surface: 8
+    sharp: 0
+  - x: 88.5
+    y: 0.1789267
+    surface: 8
+    sharp: 0
+  - x: 93.9
+    y: 1.1789267
+    surface: 8
+    sharp: 0
+  - x: 101.1
+    y: 3.1789267
+    surface: 8
+    sharp: 0
+  - x: 106.5
+    y: 4.1789265
+    surface: 3
+    sharp: 0
+  - x: 114.5
+    y: 4.1789265
+    surface: 8
+    sharp: 0
+  - x: 119.3
+    y: 3.2289264
+    surface: 8
+    sharp: 0
+  - x: 125.700005
+    y: 1.3289264
+    surface: 8
+    sharp: 0
+  - x: 130.5
+    y: 0.37892646
+    surface: 8
+    sharp: 0
+  - x: 138.5
+    y: 2.3789265
+    surface: 8
+    sharp: 0
+  - x: 146.5
+    y: 0.37892652
+    surface: 8
+    sharp: 0
+  - x: 152.5
+    y: 0.36514845
+    surface: 8
+    sharp: 0
+  - x: 158.5
+    y: 0.3854785
+    surface: 8
+    sharp: 0
+  - x: 164.5
+    y: 0.3854785
+    surface: 8
+    sharp: 0
+  props:
+  - propId: log_large
+    x: 85.5
+    yOffset: 0
+    snapToGround: 1
+    rotation: 0
+    scale: 1
+    z: 0
+    decorative: 0
+    alignToSlope: 0
+  coins:
+  - x: 20
+    height: 1.2
+  - x: 23
+    height: 1.2
+  - x: 26
+    height: 1.2
+  - x: 28
+    height: 1.5
+  - x: 34
+    height: 1.5
+  - x: 40
+    height: 1.5
+  - x: 108.5
+    height: 1.2
+  - x: 111
+    height: 1.2
+  - x: 113.5
+    height: 1.2
+  bonusFirstCompletionCoins: 0

@@ -354,22 +354,23 @@ def build_bike(variant):
     wheel_r = wheel("WheelRear", rear)
 
     # --- Rider: hierarchy Rider > (Legs, Torso > (Arms, Head)) ---
-    rider_root = empty("Rider", (-0.12, 0, 0.5))
+    # The rider root is the legs mesh itself (an empty parent exports its children with a
+    # 90-degree axis offset in Unity), with its origin at the hip pivot.
     legs = [box("ThighL", (0.42, 0.11, 0.13), (0.1, 0.17, 0.42), "MR_Rider", rot=(0, 0.35, 0)),
             box("ThighR", (0.42, 0.11, 0.13), (0.1, -0.17, 0.42), "MR_Rider", rot=(0, 0.35, 0)),
             box("ShinL", (0.12, 0.1, 0.42), (0.2, 0.2, 0.1), "MR_RiderDark", rot=(0, -0.15, 0)),
             box("ShinR", (0.12, 0.1, 0.42), (0.2, -0.2, 0.1), "MR_RiderDark", rot=(0, -0.15, 0)),
             box("BootL", (0.26, 0.11, 0.1), (0.22, 0.2, -0.14), "MR_Dark"),
             box("BootR", (0.26, 0.11, 0.1), (0.22, -0.2, -0.14), "MR_Dark")]
-    legs_obj = join(legs, "RiderLegs", origin=(-0.12, 0, 0.5))
-    parent_keep(legs_obj, rider_root)
+    legs_obj = join(legs, "Rider", origin=(-0.12, 0, 0.5))
+    rider_root = legs_obj
 
     torso_origin = Vector((-0.1, 0, 0.62))
     torso_parts = [box("Torso", (0.3, 0.3, 0.46), (0.02, 0, 0.86), "MR_Rider", rot=(0, 0.5, 0)),
                    box("ChestProtector", (0.1, 0.26, 0.3), (0.16, 0, 0.9), "MR_RiderDark", rot=(0, 0.5, 0)),
                    box("Backpack", (0.08, 0.2, 0.2), (-0.14, 0, 0.9), "MR_Accent", rot=(0, 0.5, 0))]
     torso = join(torso_parts, "RiderTorso", origin=tuple(torso_origin))
-    parent_keep(torso, rider_root)
+    parent_keep(torso, chassis)  # flat export; Unity re-nests the rider chain
 
     arms = []
     for side in (-1, 1):
@@ -380,7 +381,7 @@ def build_bike(variant):
         arms.append(tube(elbow, hand, 0.045, "MR_RiderDark", "Forearm"))
         arms.append(sphere("Glove", 0.055, tuple(hand), "MR_Dark", subdiv=1))
     arms_obj = join(arms, "RiderArms", origin=tuple(torso_origin))
-    parent_keep(arms_obj, torso)
+    parent_keep(arms_obj, chassis)
 
     head_center = Vector((0.2, 0, 1.3))
     head_parts = [sphere("Helmet", 0.17, tuple(head_center), "MR_Rider", scale=(1.05, 1.0, 1.0), subdiv=2),
@@ -388,7 +389,7 @@ def build_bike(variant):
                   box("Peak", (0.18, 0.2, 0.02), tuple(head_center + Vector((0.14, 0, 0.1))), "MR_RiderDark", rot=(0, 0.3, 0)),
                   box("Chin", (0.14, 0.2, 0.08), tuple(head_center + Vector((0.1, 0, -0.12))), "MR_Rider")]
     head = join(head_parts, "RiderHead", origin=tuple(head_center))
-    parent_keep(head, torso)
+    parent_keep(head, chassis)
 
     exhaust_point = empty("ExhaustPoint", (-0.82, 0.15, 0.3))
     parent_keep(exhaust_point, chassis)

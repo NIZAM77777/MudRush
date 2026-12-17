@@ -1,0 +1,215 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d9b3bd09c8dcade408da42b1629c0553, type: 3}
+  m_Name: Level_35_jungle_05
+  m_EditorClassIdentifier: Assembly-CSharp::MudRider.Level.LevelData
+  id: jungle_05
+  levelNumber: 35
+  displayName: Root Maze
+  description: Coming soon in the next update.
+  worldId: jungle_challenge
+  difficulty: 3
+  isAvailable: 0
+  targetTime: 68
+  threeStarCoinRequirement: 0
+  startX: 4
+  finishX: 194.11
+  checkpointX: 96
+  terrain:
+  - x: 0
+    y: 0
+    surface: 0
+    sharp: 0
+  - x: 14
+    y: 0
+    surface: 8
+    sharp: 0
+  - x: 21
+    y: 0.08582107
+    surface: 8
+    sharp: 0
+  - x: 28
+    y: 0.08582107
+    surface: 8
+    sharp: 0
+  - x: 31
+    y: 1.2858211
+    surface: 8
+    sharp: 0
+  - x: 34
+    y: 0.08582103
+    surface: 8
+    sharp: 0
+  - x: 37
+    y: 1.2858211
+    surface: 8
+    sharp: 0
+  - x: 40
+    y: 0.08582103
+    surface: 8
+    sharp: 0
+  - x: 43
+    y: 1.2858211
+    surface: 8
+    sharp: 0
+  - x: 46
+    y: 0.08582103
+    surface: 8
+    sharp: 0
+  - x: 49
+    y: 1.2858211
+    surface: 8
+    sharp: 0
+  - x: 52
+    y: 0.08582103
+    surface: 1
+    sharp: 0
+  - x: 58.666668
+    y: 0.057510406
+    surface: 1
+    sharp: 0
+  - x: 65.333336
+    y: -0.0106554255
+    surface: 1
+    sharp: 0
+  - x: 72
+    y: -0.0106554255
+    surface: 8
+    sharp: 0
+  - x: 75
+    y: -0.6106554
+    surface: 5
+    sharp: 0
+  - x: 91
+    y: -0.6106554
+    surface: 5
+    sharp: 0
+  - x: 91.5
+    y: -0.71065545
+    surface: 8
+    sharp: 0
+  - x: 94.5
+    y: -0.010655463
+    surface: 8
+    sharp: 0
+  - x: 100.5
+    y: -0.010655463
+    surface: 8
+    sharp: 0
+  - x: 106.5
+    y: 1.2393446
+    surface: 8
+    sharp: 0
+  - x: 114.5
+    y: 3.7393446
+    surface: 8
+    sharp: 0
+  - x: 120.5
+    y: 4.9893446
+    surface: 3
+    sharp: 0
+  - x: 128.5
+    y: 4.9893446
+    surface: 8
+    sharp: 0
+  - x: 133.3
+    y: 3.8393445
+    surface: 8
+    sharp: 0
+  - x: 139.7
+    y: 1.5393445
+    surface: 8
+    sharp: 0
+  - x: 144.5
+    y: 0.38934457
+    surface: 8
+    sharp: 0
+  - x: 151.5
+    y: 1.6493446
+    surface: 8
+    sharp: 0
+  - x: 154.5
+    y: 2.1893446
+    surface: 8
+    sharp: 1
+  - x: 154.51
+    y: 2.1893446
+    surface: 99
+    sharp: 1
+  - x: 164.11
+    y: 0.3893447
+    surface: 8
+    sharp: 1
+  - x: 168.11
+    y: 0.08934468
+    surface: 8
+    sharp: 0
+  - x: 176.11
+    y: 2.0893447
+    surface: 8
+    sharp: 0
+  - x: 184.11
+    y: 0.08934474
+    surface: 8
+    sharp: 0
+  - x: 190.11
+    y: 0.11825526
+    surface: 8
+    sharp: 0
+  - x: 196.11
+    y: 0.12888247
+    surface: 8
+    sharp: 0
+  - x: 202.11
+    y: 0.12888247
+    surface: 8
+    sharp: 0
+  props:
+  - propId: log_large
+    x: 97.5
+    yOffset: 0
+    snapToGround: 1
+    rotation: 0
+    scale: 1
+    z: 0
+    decorative: 0
+    alignToSlope: 0
+  coins:
+  - x: 20
+    height: 1.2
+  - x: 23
+    height: 1.2
+  - x: 26
+    height: 1.2
+  - x: 34
+    height: 1.5
+  - x: 40
+    height: 1.5
+  - x: 46
+    height: 1.5
+  - x: 122.5
+    height: 1.2
+  - x: 125
+    height: 1.2
+  - x: 127.5
+    height: 1.2
+  - x: 153.6
+    height: 1.9888544
+  - x: 155.8
+    height: 3.5888546
+  - x: 158
+    height: 4.2
+  - x: 160.2
+    height: 3.5888546
+  - x: 162.4
+    height: 1.9888545
+  bonusFirstCompletionCoins: 0

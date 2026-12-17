@@ -1,0 +1,32 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 080bda4c049938845aefdebdf57d394b, type: 3}
+  m_Name: GameConfig
+  m_EditorClassIdentifier: Assembly-CSharp::MudRider.Core.GameConfig
+  gameTitle: 'MUD RIDER: OFFROAD TRIALS'
+  studioName: MN7 Studios
+  privacyPolicyUrl: https://mn7studios.example.com/privacy
+  firstCompletionReward: 60
+  replayCompletionReward: 15
+  rewardPerNewStar: 25
+  worldCompletionReward: 400
+  rewardedAdCoinMultiplier: 2
+  dailyRewardEnabled: 1
+  dailyRewardCoins: 320000004b000000640000007d00000096000000c80000002c010000
+  defaultWorldUnlockStars: 15
+  upsideDownCrashDelay: 1.2
+  crashScreenDelay: 1.1
+  killZoneDepth: 12
+  startingCoins: 0
+  interstitialEveryNCompletions: 3
+  interstitialMinInterval: 180
+  gravity: {x: 0, y: -20}

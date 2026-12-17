@@ -1,0 +1,379 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d9b3bd09c8dcade408da42b1629c0553, type: 3}
+  m_Name: Level_20_desert_10
+  m_EditorClassIdentifier: Assembly-CSharp::MudRider.Level.LevelData
+  id: desert_10
+  levelNumber: 20
+  displayName: Desert Finale
+  description: The ultimate desert gauntlet. Master it to claim the champion's purse.
+  worldId: desert_hills
+  difficulty: 5
+  isAvailable: 1
+  targetTime: 96
+  threeStarCoinRequirement: 0
+  startX: 4
+  finishX: 311.72
+  checkpointX: 154.01
+  terrain:
+  - x: 0
+    y: 0
+    surface: 0
+    sharp: 0
+  - x: 14
+    y: 0
+    surface: 2
+    sharp: 0
+  - x: 21
+    y: -0.019332228
+    surface: 2
+    sharp: 0
+  - x: 28
+    y: -0.019332228
+    surface: 2
+    sharp: 0
+  - x: 33
+    y: 1.7806678
+    surface: 2
+    sharp: 0
+  - x: 38
+    y: -0.01933217
+    surface: 2
+    sharp: 0
+  - x: 43
+    y: 1.7806678
+    surface: 2
+    sharp: 0
+  - x: 48
+    y: -0.01933217
+    surface: 2
+    sharp: 0
+  - x: 53
+    y: 1.7806678
+    surface: 2
+    sharp: 0
+  - x: 58
+    y: -0.01933217
+    surface: 2
+    sharp: 0
+  - x: 63
+    y: 1.7806678
+    surface: 2
+    sharp: 0
+  - x: 68
+    y: -0.01933217
+    surface: 2
+    sharp: 0
+  - x: 74
+    y: -0.01933217
+    surface: 2
+    sharp: 0
+  - x: 77
+    y: -0.6193322
+    surface: 5
+    sharp: 0
+  - x: 91
+    y: -0.6193322
+    surface: 5
+    sharp: 0
+  - x: 91.5
+    y: -0.7193322
+    surface: 2
+    sharp: 0
+  - x: 94.5
+    y: -0.01933223
+    surface: 3
+    sharp: 0
+  - x: 101.7
+    y: 1.9806678
+    surface: 3
+    sharp: 0
+  - x: 111.299995
+    y: 5.980668
+    surface: 3
+    sharp: 0
+  - x: 118.49999
+    y: 7.980668
+    surface: 3
+    sharp: 0
+  - x: 124.49999
+    y: 7.980668
+    surface: 3
+    sharp: 0
+  - x: 132.9
+    y: 9.660668
+    surface: 3
+    sharp: 0
+  - x: 136.5
+    y: 10.380669
+    surface: 3
+    sharp: 1
+  - x: 136.51
+    y: 10.380669
+    surface: 99
+    sharp: 1
+  - x: 148.51
+    y: 6.9806685
+    surface: 3
+    sharp: 1
+  - x: 152.51
+    y: 6.6806684
+    surface: 2
+    sharp: 0
+  - x: 160.51
+    y: 6.6806684
+    surface: 2
+    sharp: 0
+  - x: 167.70999
+    y: 4.1806684
+    surface: 2
+    sharp: 0
+  - x: 177.31
+    y: -0.81933165
+    surface: 2
+    sharp: 0
+  - x: 184.51
+    y: -3.3193316
+    surface: 3
+    sharp: 0
+  - x: 185.11
+    y: -2.3193316
+    surface: 3
+    sharp: 1
+  - x: 186.61
+    y: -2.3193316
+    surface: 3
+    sharp: 1
+  - x: 192.61
+    y: -2.3193316
+    surface: 3
+    sharp: 0
+  - x: 193.21
+    y: -1.3193316
+    surface: 3
+    sharp: 1
+  - x: 194.71
+    y: -1.3193316
+    surface: 3
+    sharp: 1
+  - x: 200.71
+    y: 0.18066835
+    surface: 3
+    sharp: 0
+  - x: 208.71
+    y: 3.1806684
+    surface: 3
+    sharp: 0
+  - x: 214.71
+    y: 4.6806684
+    surface: 3
+    sharp: 0
+  - x: 220.71
+    y: 4.6806684
+    surface: 3
+    sharp: 0
+  - x: 230.51001
+    y: 6.7806683
+    surface: 3
+    sharp: 0
+  - x: 234.71
+    y: 7.6806684
+    surface: 3
+    sharp: 1
+  - x: 234.72
+    y: 7.6806684
+    surface: 99
+    sharp: 1
+  - x: 249.72
+    y: 2.6806684
+    surface: 3
+    sharp: 1
+  - x: 253.72
+    y: 2.3806684
+    surface: 2
+    sharp: 0
+  - x: 259.72
+    y: 2.3806684
+    surface: 2
+    sharp: 0
+  - x: 263.72
+    y: 3.7806683
+    surface: 2
+    sharp: 0
+  - x: 267.72
+    y: 2.3806682
+    surface: 2
+    sharp: 0
+  - x: 271.72
+    y: 3.7806683
+    surface: 2
+    sharp: 0
+  - x: 275.72
+    y: 2.3806682
+    surface: 2
+    sharp: 0
+  - x: 279.72
+    y: 3.7806683
+    surface: 2
+    sharp: 0
+  - x: 283.72
+    y: 2.3806682
+    surface: 2
+    sharp: 0
+  - x: 292.72
+    y: 4.7806683
+    surface: 2
+    sharp: 0
+  - x: 301.72
+    y: 2.3806682
+    surface: 2
+    sharp: 0
+  - x: 307.72
+    y: 2.3741918
+    surface: 2
+    sharp: 0
+  - x: 313.72
+    y: 2.379742
+    surface: 2
+    sharp: 0
+  - x: 319.72
+    y: 2.379742
+    surface: 2
+    sharp: 0
+  props:
+  - propId: barrel
+    x: 72
+    yOffset: 0
+    snapToGround: 1
+    rotation: 0
+    scale: 1
+    z: 0
+    decorative: 0
+    alignToSlope: 0
+  - propId: rock_spiky
+    x: 121.49999
+    yOffset: 0
+    snapToGround: 1
+    rotation: 0
+    scale: 0.9
+    z: 0
+    decorative: 0
+    alignToSlope: 0
+  - propId: tire_stack
+    x: 157.51
+    yOffset: 0
+    snapToGround: 1
+    rotation: 0
+    scale: 1
+    z: 0
+    decorative: 0
+    alignToSlope: 0
+  - propId: barrel
+    x: 218.71
+    yOffset: 0
+    snapToGround: 1
+    rotation: 0
+    scale: 1
+    z: 0
+    decorative: 0
+    alignToSlope: 0
+  - propId: rock_spiky
+    x: 257.72
+    yOffset: 0
+    snapToGround: 1
+    rotation: 0
+    scale: 0.9
+    z: 0
+    decorative: 0
+    alignToSlope: 0
+  coins:
+  - x: 20
+    height: 1.2
+  - x: 23
+    height: 1.2
+  - x: 26
+    height: 1.2
+  - x: 30.5
+    height: 1.4682168
+  - x: 35.5
+    height: 2.3333685
+  - x: 40.5
+    height: 2.9955273
+  - x: 45.5
+    height: 3.353885
+  - x: 50.5
+    height: 3.3538847
+  - x: 55.5
+    height: 2.995527
+  - x: 60.5
+    height: 2.3333685
+  - x: 65.5
+    height: 1.4682168
+  - x: 80.5
+    height: 1.5
+  - x: 84
+    height: 1.5
+  - x: 87.5
+    height: 1.5
+  - x: 91
+    height: 1.5
+  - x: 135.75
+    height: 2.0352762
+  - x: 138.25
+    height: 3.828427
+  - x: 140.75
+    height: 4.8637033
+  - x: 143.25
+    height: 4.8637033
+  - x: 145.75
+    height: 3.828427
+  - x: 148.25
+    height: 2.0352757
+  - x: 162.51
+    height: 1.5694019
+  - x: 166.51
+    height: 2.555635
+  - x: 170.51
+    height: 3.1250367
+  - x: 174.51
+    height: 3.1250367
+  - x: 178.51
+    height: 2.555635
+  - x: 182.51
+    height: 1.5694016
+  - x: 186.71
+    height: 1.5
+  - x: 189.21
+    height: 1.5
+  - x: 191.71
+    height: 1.5
+  - x: 233.99573
+    height: 2.1126046
+  - x: 236.56715
+    height: 4.1174493
+  - x: 239.13858
+    height: 5.5048447
+  - x: 241.71
+    height: 6
+  - x: 244.28143
+    height: 5.504844
+  - x: 246.85286
+    height: 4.117449
+  - x: 249.42429
+    height: 2.1126046
+  - x: 263.72
+    height: 2
+  - x: 271.72
+    height: 2
+  - x: 279.72
+    height: 2
+  bonusFirstCompletionCoins: 200

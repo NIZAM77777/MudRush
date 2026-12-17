@@ -1,0 +1,55 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 63940e73e6f8ccd4db857e3c12bf530f, type: 3}
+  m_Name: Bike_ExtremeRider
+  m_EditorClassIdentifier: Assembly-CSharp::MudRider.Bike.BikeSpecification
+  id: extreme_rider
+  displayName: Extreme Rider
+  description: Factory freestyle machine. Massive power and air control, but it punishes
+    mistakes.
+  sortOrder: 2
+  unlockedByDefault: 0
+  priceCoins: 4200
+  starsRequired: 30
+  visualPrefab: {fileID: 3692897357760655477, guid: e01a58028f8f24142aab670b77b00c95, type: 3}
+  bodyColor: {r: 0.2, g: 0.8, b: 0.3, a: 1}
+  accentColor: {r: 0.08, g: 0.08, b: 0.08, a: 1}
+  riderColor: {r: 0.1, g: 0.1, b: 0.12, a: 1}
+  wheelRadius: 0.38
+  rearWheelOffset: {x: -0.72, y: -0.32}
+  frontWheelOffset: {x: 0.78, y: -0.32}
+  centerOfMassOffset: {x: 0, y: -0.08}
+  chassisMass: 33
+  wheelMass: 3.6
+  gravityScale: 1
+  motorTorque: 1350
+  maxWheelSpeed: 2900
+  brakeTorque: 1900
+  wheelAngularDrag: 0.5
+  suspensionFrequency: 5.4
+  suspensionDamping: 0.65
+  grip: 1.2
+  groundLeanTorque: 380
+  airControlTorque: 700
+  maxAngularVelocity: 320
+  airAutoLevelStrength: 0.35
+  landingImpactThreshold: 18
+  engineUpgradeStep: 0.07
+  speedUpgradeStep: 0.06
+  suspensionUpgradeStep: 0.06
+  gripUpgradeStep: 0.06
+  brakeUpgradeStep: 0.08
+  ratingAcceleration: 0.85
+  ratingSpeed: 0.85
+  ratingSuspension: 0.7
+  ratingGrip: 0.5
+  ratingBrakes: 0.75

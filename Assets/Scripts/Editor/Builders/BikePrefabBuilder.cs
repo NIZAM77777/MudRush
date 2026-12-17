@@ -142,6 +142,8 @@ namespace MudRider.EditorTools
             var root = new GameObject($"BikeVisual_{spec.id}");
             var rig = root.AddComponent<BikeVisualRig>();
             var instance = (GameObject)PrefabUtility.InstantiatePrefab(model);
+            // Unpack so the moving parts can be re-parented under the rig root.
+            PrefabUtility.UnpackPrefabInstance(instance, PrefabUnpackMode.Completely, InteractionMode.AutomatedAction);
             instance.transform.SetParent(root.transform, false);
             instance.transform.localPosition = Vector3.zero;
             instance.transform.localRotation = Quaternion.identity;
@@ -171,6 +173,11 @@ namespace MudRider.EditorTools
             if (wheelF != null) wheelF.SetParent(root.transform, true);
             if (wheelR != null) wheelR.SetParent(root.transform, true);
             if (rider != null) rider.SetParent(root.transform, true);
+            // The FBX is exported flat (nested children lose the axis conversion); rebuild the rider chain here.
+            var arms = Find(instance.transform, "RiderArms");
+            if (torso != null && rider != null) torso.SetParent(rider, true);
+            if (arms != null && torso != null) arms.SetParent(torso, true);
+            if (head != null && torso != null) head.SetParent(torso, true);
             if (exhaust == null)
             {
                 var ex = new GameObject("ExhaustPoint");

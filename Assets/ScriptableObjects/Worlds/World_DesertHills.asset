@@ -1,0 +1,115 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fb9f1d62a90cb6344b20ea027c5d4a12, type: 3}
+  m_Name: World_DesertHills
+  m_EditorClassIdentifier: Assembly-CSharp::MudRider.World.WorldData
+  id: desert_hills
+  displayName: Desert Hills
+  description: Scorching dunes, canyon drops and sun-baked rock.
+  theme: 1
+  sortOrder: 1
+  comingSoon: 0
+  unlockedByDefault: 0
+  starsToUnlock: 15
+  requiresWorldCompleted: 
+  levels:
+  - {fileID: 11400000, guid: 2f5b3ad5f7784554fa0b212c7137bc95, type: 2}
+  - {fileID: 11400000, guid: 8df884dbec2265d4f95babdb410fd8f2, type: 2}
+  - {fileID: 11400000, guid: 9ccf2eddf0ce00b4097004a132cb183f, type: 2}
+  - {fileID: 11400000, guid: 2884aef1d33bea641840b365232b994b, type: 2}
+  - {fileID: 11400000, guid: 01cb5421f247f754ca6bde180f41e9b3, type: 2}
+  - {fileID: 11400000, guid: c2d50645ef8773b46b1acdfffbebeae1, type: 2}
+  - {fileID: 11400000, guid: d12399da5fba09242bc736c819b57e26, type: 2}
+  - {fileID: 11400000, guid: 2aabddcd41bb6b4498a737a6a963a974, type: 2}
+  - {fileID: 11400000, guid: 9c795a432ed58d44a9e5250dafbc824f, type: 2}
+  - {fileID: 11400000, guid: f68349572e5498841880809171e12edf, type: 2}
+  artwork: {fileID: 21300000, guid: a52ac2fece3891b479fb1a972668d2f8, type: 3}
+  primaryColor: {r: 0.78, g: 0.52, b: 0.3, a: 1}
+  accentColor: {r: 0.95, g: 0.7, b: 0.3, a: 1}
+  skyTopColor: {r: 0.3, g: 0.52, b: 0.88, a: 1}
+  skyBottomColor: {r: 0.98, g: 0.84, b: 0.62, a: 1}
+  fogColor: {r: 0.92, g: 0.78, b: 0.6, a: 1}
+  fogStart: 35
+  fogEnd: 130
+  sunColor: {r: 1, g: 0.93, b: 0.78, a: 1}
+  sunIntensity: 1.5
+  sunRotation: {x: 55, y: -20, z: 0}
+  ambientColor: {r: 0.62, g: 0.55, b: 0.48, a: 1}
+  skyMaterial: {fileID: 0}
+  waterMaterial: {fileID: 2100000, guid: be38a81db40f59e4181462d3793b60b8, type: 2}
+  surfaceMaterials:
+  - surface: 3
+    topMaterial: {fileID: 2100000, guid: 30c641b837ab73849bd5696946975e7c, type: 2}
+    sideMaterial: {fileID: 2100000, guid: 597d05dd947f10649a39bf5d69dcf9c1, type: 2}
+  - surface: 2
+    topMaterial: {fileID: 2100000, guid: 4ce483852c8ba9b4da38d513a54f4c82, type: 2}
+    sideMaterial: {fileID: 2100000, guid: 624a659019a9ceb42a427c43725828a2, type: 2}
+  - surface: 0
+    topMaterial: {fileID: 2100000, guid: 4ce483852c8ba9b4da38d513a54f4c82, type: 2}
+    sideMaterial: {fileID: 2100000, guid: 624a659019a9ceb42a427c43725828a2, type: 2}
+  parallaxLayers: []
+  decorations:
+  - propId: cactus_tall
+    spacing: 13
+    zMin: 4
+    zMax: 10
+    scaleMin: 0.8
+    scaleMax: 1.3
+    allowedSurfaces: 
+    maxSlope: 30
+    foreground: 0
+  - propId: cactus_small
+    spacing: 9
+    zMin: 2.2
+    zMax: 5
+    scaleMin: 0.7
+    scaleMax: 1.2
+    allowedSurfaces: 
+    maxSlope: 35
+    foreground: 0
+  - propId: mesa_rock
+    spacing: 22
+    zMin: 10
+    zMax: 16
+    scaleMin: 1
+    scaleMax: 1.8
+    allowedSurfaces: 
+    maxSlope: 25
+    foreground: 0
+  - propId: mesa_rock_large
+    spacing: 40
+    zMin: 14
+    zMax: 20
+    scaleMin: 1
+    scaleMax: 1.6
+    allowedSurfaces: 
+    maxSlope: 25
+    foreground: 0
+  - propId: rock_desert_small
+    spacing: 12
+    zMin: 2.5
+    zMax: 5
+    scaleMin: 0.6
+    scaleMax: 1.1
+    allowedSurfaces: 
+    maxSlope: 35
+    foreground: 0
+  - propId: cactus_small
+    spacing: 18
+    zMin: 2.5
+    zMax: 3.5
+    scaleMin: 0.6
+    scaleMax: 0.9
+    allowedSurfaces: 
+    maxSlope: 35
+    foreground: 1
+  gameplayMusic: {fileID: 8300000, guid: 47f5794f9da7350468c93e0ffc85a2cd, type: 3}

@@ -1,0 +1,240 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d9b3bd09c8dcade408da42b1629c0553, type: 3}
+  m_Name: Level_15_desert_05
+  m_EditorClassIdentifier: Assembly-CSharp::MudRider.Level.LevelData
+  id: desert_05
+  levelNumber: 15
+  displayName: Oasis
+  description: Palm shade and cool water. Keep speed through the pools or you will
+    sink.
+  worldId: desert_hills
+  difficulty: 3
+  isAvailable: 1
+  targetTime: 56
+  threeStarCoinRequirement: 0
+  startX: 4
+  finishX: 202.01
+  checkpointX: 88
+  terrain:
+  - x: 0
+    y: 0
+    surface: 0
+    sharp: 0
+  - x: 14
+    y: 0
+    surface: 2
+    sharp: 0
+  - x: 21
+    y: 0.09702981
+    surface: 2
+    sharp: 0
+  - x: 28
+    y: 0.09702981
+    surface: 2
+    sharp: 0
+  - x: 37
+    y: 2.29703
+    surface: 2
+    sharp: 0
+  - x: 46
+    y: 0.097029924
+    surface: 2
+    sharp: 0
+  - x: 52
+    y: 0.097029924
+    surface: 2
+    sharp: 0
+  - x: 55
+    y: -0.5029701
+    surface: 5
+    sharp: 0
+  - x: 69
+    y: -0.5029701
+    surface: 5
+    sharp: 0
+  - x: 69.5
+    y: -0.6029701
+    surface: 2
+    sharp: 0
+  - x: 72.5
+    y: 0.097029865
+    surface: 2
+    sharp: 0
+  - x: 80.5
+    y: 0.097029865
+    surface: 8
+    sharp: 0
+  - x: 86.5
+    y: 0.23747246
+    surface: 8
+    sharp: 0
+  - x: 92.5
+    y: 0.23747246
+    surface: 2
+    sharp: 0
+  - x: 103.5
+    y: 3.6374726
+    surface: 2
+    sharp: 0
+  - x: 114.5
+    y: 0.23747253
+    surface: 2
+    sharp: 0
+  - x: 117.5
+    y: -0.4825275
+    surface: 5
+    sharp: 0
+  - x: 135.5
+    y: -0.4825275
+    surface: 5
+    sharp: 0
+  - x: 136
+    y: -0.6025275
+    surface: 2
+    sharp: 0
+  - x: 139
+    y: 0.23747253
+    surface: 2
+    sharp: 0
+  - x: 147
+    y: 0.23747253
+    surface: 2
+    sharp: 0
+  - x: 154
+    y: 1.3574725
+    surface: 2
+    sharp: 0
+  - x: 157
+    y: 1.8374726
+    surface: 2
+    sharp: 1
+  - x: 157.01
+    y: 1.8374726
+    surface: 99
+    sharp: 1
+  - x: 164.01
+    y: 0.23747253
+    surface: 2
+    sharp: 1
+  - x: 168.01
+    y: -0.06252748
+    surface: 2
+    sharp: 0
+  - x: 173.01
+    y: -0.19435926
+    surface: 2
+    sharp: 0
+  - x: 178.01
+    y: -0.19435926
+    surface: 2
+    sharp: 0
+  - x: 185.01
+    y: 1.6056406
+    surface: 2
+    sharp: 0
+  - x: 192.01
+    y: -0.1943593
+    surface: 2
+    sharp: 0
+  - x: 198.01
+    y: -0.2129631
+    surface: 2
+    sharp: 0
+  - x: 204.01
+    y: -0.18690212
+    surface: 2
+    sharp: 0
+  - x: 210.01
+    y: -0.18690212
+    surface: 2
+    sharp: 0
+  props:
+  - propId: palm_tree
+    x: 48
+    yOffset: 0
+    snapToGround: 1
+    rotation: 0
+    scale: 1
+    z: 3
+    decorative: 1
+    alignToSlope: 0
+  - propId: palm_tree
+    x: 77.5
+    yOffset: 0
+    snapToGround: 1
+    rotation: 0
+    scale: 1.1
+    z: -2.5
+    decorative: 1
+    alignToSlope: 0
+  - propId: rock_desert_small
+    x: 144
+    yOffset: 0
+    snapToGround: 1
+    rotation: 0
+    scale: 1
+    z: 0
+    decorative: 0
+    alignToSlope: 0
+  coins:
+  - x: 20
+    height: 1.2
+  - x: 23
+    height: 1.2
+  - x: 26
+    height: 1.2
+  - x: 58.5
+    height: 1.4
+  - x: 62
+    height: 1.4
+  - x: 65.5
+    height: 1.4
+  - x: 69
+    height: 1.4
+  - x: 82.5
+    height: 1.2
+  - x: 85.5
+    height: 1.2
+  - x: 88.5
+    height: 1.2
+  - x: 91.5
+    height: 1.2
+  - x: 94.333336
+    height: 1.5176381
+  - x: 98
+    height: 2.4142137
+  - x: 101.666664
+    height: 2.9318516
+  - x: 105.333336
+    height: 2.9318516
+  - x: 109
+    height: 2.4142137
+  - x: 112.666664
+    height: 1.5176378
+  - x: 121
+    height: 1.6
+  - x: 125.5
+    height: 1.6
+  - x: 130
+    height: 1.6
+  - x: 134.5
+    height: 1.6
+  - x: 156.25
+    height: 2.1480503
+  - x: 158.75
+    height: 3.7716384
+  - x: 161.25
+    height: 3.7716384
+  - x: 163.75
+    height: 2.1480498
+  bonusFirstCompletionCoins: 0

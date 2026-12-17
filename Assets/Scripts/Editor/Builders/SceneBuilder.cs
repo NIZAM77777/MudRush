@@ -187,10 +187,10 @@ namespace MudRider.EditorTools
         private static void BuildMainMenu()
         {
             var scene = NewScene("MainMenu");
-            var cam = MenuCamera(Theme.background, new Vector3(-0.6f, 0.9f, -5.2f), new Vector3(-0.2f, 0.25f, 0f), 34f);
+            var cam = MenuCamera(Theme.background, new Vector3(-1.2f, 1.1f, -7.6f), new Vector3(-1.6f, 0.2f, 0f), 32f);
             Sun(new Vector3(40f, -35f, 0f));
             BackdropQuad(Art("MuddyForest"), new Vector3(0f, 1.2f, 7f), new Vector2(26f, 14.6f));
-            PreviewStage(new Vector3(-0.9f, 0.1f, 0f), -28f);
+            PreviewStage(new Vector3(-2.2f, 0.1f, 0f), -28f);
             var preview = Object.FindFirstObjectByType<BikePreview>();
 
             var canvas = K.CreateCanvas("Canvas");
@@ -473,16 +473,16 @@ namespace MudRider.EditorTools
             var progress = K.Label("ProgressLabel", bg.transform, "0 / 10 levels", 26f, Theme.text);
             UIKit.Place(progress.rectTransform, new Vector2(0.5f, 0f), new Vector2(0f, 150f), new Vector2(350f, 36f));
             var starsIcon = K.Icon("StarIcon", bg.transform, Theme.starIcon, Theme.starOn, new Vector2(34f, 34f));
-            UIKit.Place(starsIcon.rectTransform, new Vector2(0.5f, 0f), new Vector2(-60f, 60f), new Vector2(34f, 34f));
+            UIKit.PlaceCentered(starsIcon.rectTransform, new Vector2(0.5f, 0f), new Vector2(-50f, 70f), new Vector2(34f, 34f));
             var starsLabel = K.Label("Stars", bg.transform, "0 / 30", 30f, Theme.text, TextAlignmentOptions.MidlineLeft, true);
-            UIKit.Place(starsLabel.rectTransform, new Vector2(0.5f, 0f), new Vector2(40f, 60f), new Vector2(200f, 40f));
+            UIKit.PlaceCentered(starsLabel.rectTransform, new Vector2(0.5f, 0f), new Vector2(75f, 70f), new Vector2(200f, 40f));
 
             var lockOverlay = K.Image("LockOverlay", bg.transform, Theme.roundedRect, new Color(0.03f, 0.05f, 0.03f, 0.82f));
             UIKit.Stretch(lockOverlay.rectTransform);
-            var lockIcon = K.Icon("LockIcon", lockOverlay.transform, Theme.lockIcon, Theme.textMuted, new Vector2(120f, 120f));
-            UIKit.PlaceCentered(lockIcon.rectTransform, new Vector2(0.5f, 0.5f), new Vector2(0f, 60f), new Vector2(120f, 120f));
-            var lockLabel = K.Label("LockLabel", lockOverlay.transform, "Earn 15 stars to unlock", 28f, Theme.text);
-            UIKit.PlaceCentered(lockLabel.rectTransform, new Vector2(0.5f, 0.5f), new Vector2(0f, -60f), new Vector2(340f, 100f));
+            var lockIcon = K.Icon("LockIcon", lockOverlay.transform, Theme.lockIcon, Theme.textMuted, new Vector2(110f, 110f));
+            UIKit.PlaceCentered(lockIcon.rectTransform, new Vector2(0.5f, 0.5f), new Vector2(0f, -40f), new Vector2(110f, 110f));
+            var lockLabel = K.Label("LockLabel", lockOverlay.transform, "Earn 15 stars to unlock", 28f, Theme.secondary, TextAlignmentOptions.Center, true);
+            UIKit.PlaceCentered(lockLabel.rectTransform, new Vector2(0.5f, 0.5f), new Vector2(0f, -150f), new Vector2(340f, 80f));
 
             var soon = K.Image("ComingSoon", bg.transform, Theme.roundedRectSmall, Theme.secondary);
             UIKit.PlaceCentered(soon.rectTransform, new Vector2(0.5f, 1f), new Vector2(0f, -126f), new Vector2(300f, 60f));
@@ -570,8 +570,8 @@ namespace MudRider.EditorTools
                 UIKit.Fixed(pip, 16f, 16f);
                 pips[i] = pip;
             }
-            var lockIcon = K.Icon("Lock", bg.transform, Theme.lockIcon, Theme.textMuted, new Vector2(110f, 110f));
-            UIKit.PlaceCentered(lockIcon.rectTransform, new Vector2(0.5f, 0.5f), new Vector2(0f, 10f), new Vector2(110f, 110f));
+            var lockIcon = K.Icon("Lock", bg.transform, Theme.lockIcon, Theme.textMuted, new Vector2(80f, 80f));
+            UIKit.PlaceCentered(lockIcon.rectTransform, new Vector2(0.5f, 0f), new Vector2(0f, 120f), new Vector2(80f, 80f));
             var soon = K.Label("ComingSoon", bg.transform, "COMING\nSOON", 30f, Theme.secondary, TextAlignmentOptions.Center, true);
             UIKit.PlaceCentered(soon.rectTransform, new Vector2(0.5f, 0.5f), new Vector2(0f, -20f), new Vector2(300f, 90f));
 
@@ -595,10 +595,10 @@ namespace MudRider.EditorTools
         private static void BuildGarage()
         {
             var scene = NewScene("Garage");
-            MenuCamera(Theme.background, new Vector3(-0.9f, 0.8f, -5.4f), new Vector3(-1.0f, 0.2f, 0f), 34f);
+            MenuCamera(Theme.background, new Vector3(-1.6f, 1.0f, -7.8f), new Vector3(-2.3f, 0.2f, 0f), 32f);
             Sun(new Vector3(38f, -30f, 0f), 1.3f);
             BackdropQuad(Art("DesertHills"), new Vector3(0f, 1.2f, 7f), new Vector2(26f, 14.6f));
-            PreviewStage(new Vector3(-1.6f, 0.1f, 0f), -32f);
+            PreviewStage(new Vector3(-2.9f, 0.1f, 0f), -32f);
             var preview = Object.FindFirstObjectByType<BikePreview>();
 
             var canvas = K.CreateCanvas("Canvas");

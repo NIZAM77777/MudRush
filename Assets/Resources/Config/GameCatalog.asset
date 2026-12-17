@@ -1,0 +1,124 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ed16958e440a1514e9a2f933602ab6d2, type: 3}
+  m_Name: GameCatalog
+  m_EditorClassIdentifier: Assembly-CSharp::MudRider.World.GameCatalog
+  worlds:
+  - {fileID: 11400000, guid: 51b7b640d4d4519458d69e6574d077b7, type: 2}
+  - {fileID: 11400000, guid: 3a4de64b4723e634bbee2b415e1e6043, type: 2}
+  - {fileID: 11400000, guid: 688379641488b3b4cae603ac9ed057ea, type: 2}
+  - {fileID: 11400000, guid: 702120a326e42f04b8290793cdd752d2, type: 2}
+  bikes:
+  - {fileID: 11400000, guid: c154fd2a91f428448b2d2b7fab6490e7, type: 2}
+  - {fileID: 11400000, guid: 54f4b3dad8b44c246b942416571a778b, type: 2}
+  - {fileID: 11400000, guid: b543b4b417719e34798f34cc25cbbd6e, type: 2}
+  upgrades:
+  - {fileID: 11400000, guid: 964660e4aa4b1c5438b8ec00e5abaa5e, type: 2}
+  - {fileID: 11400000, guid: c08dd9a499b703e4688fd7c877e949b8, type: 2}
+  - {fileID: 11400000, guid: e433aba4f713b9441af481dc77ca4ba7, type: 2}
+  - {fileID: 11400000, guid: 6fc6eaa6a4847ea439b96ca6a970e7e7, type: 2}
+  - {fileID: 11400000, guid: eccad14088da22f41a0ed4aeb17ec92c, type: 2}
+  surfaces:
+  - {fileID: 11400000, guid: 4e9edd9c8e7a83044a0896ca3c9fe446, type: 2}
+  - {fileID: 11400000, guid: 324d51a31ad5a964889fd65e70d01575, type: 2}
+  - {fileID: 11400000, guid: 0d0622885b1abee44b44f2a371627090, type: 2}
+  - {fileID: 11400000, guid: e89c9ce1de40e1f4faee45f9018ec495, type: 2}
+  - {fileID: 11400000, guid: e4663ce84a0773944a13ddb7d738f268, type: 2}
+  - {fileID: 11400000, guid: 853d5341144270b468be6394725df59e, type: 2}
+  - {fileID: 11400000, guid: 2763bbf5bf466df4aae58263c2c22931, type: 2}
+  - {fileID: 11400000, guid: d2693eb0338ea3544ad4b47c0e3fdb59, type: 2}
+  - {fileID: 11400000, guid: 5db6f333fdcc85a44889dfb32535dc75, type: 2}
+  props:
+  - id: rock_small
+    prefab: {fileID: 5904982808062124448, guid: 42a639333b68b794295bf89cc6c62dc7, type: 3}
+  - id: rock_medium
+    prefab: {fileID: 2117621256800414349, guid: 1cd39110ba364f94f8e11cecb7cb2193, type: 3}
+  - id: rock_large
+    prefab: {fileID: 3965093118250366624, guid: aee24fb53acb0e248b6d2cc986ddb1ea, type: 3}
+  - id: rock_desert_small
+    prefab: {fileID: 6948688385249176763, guid: 3e3a18c6d35600a48a7aee84cf082a04, type: 3}
+  - id: rock_desert_large
+    prefab: {fileID: 7759059251169016128, guid: bb3635e7f320e4c4faa4695fea86ff84, type: 3}
+  - id: rock_spiky
+    prefab: {fileID: 1303096897853704008, guid: 01b228448fff7fe4db29b97916ab8cc5, type: 3}
+  - id: log_small
+    prefab: {fileID: 3355225533917151073, guid: 1874ec61fbd4e7c4da19b3b8e5eea343, type: 3}
+  - id: log_large
+    prefab: {fileID: 81143671922463580, guid: 656c1ca91e5e15442a04f8cc1a626b80, type: 3}
+  - id: ramp_small
+    prefab: {fileID: 4928542928211693428, guid: 0c58ab67c5dd5604282be7a82cfec3cb, type: 3}
+  - id: ramp_medium
+    prefab: {fileID: 8796067060443257804, guid: 299feb7ef3c07ae4e935acabc21c3e29, type: 3}
+  - id: ramp_large
+    prefab: {fileID: 3219062769779740704, guid: a7980dfbb5712754eb9128be880352c1, type: 3}
+  - id: bridge_segment
+    prefab: {fileID: 347989410487880960, guid: ef666f30024c9124c8f37be4367d3d26, type: 3}
+  - id: bridge_post
+    prefab: {fileID: 6989918149761361678, guid: 8a06aa6f6e3849240b8802583984c018, type: 3}
+  - id: tire_stack
+    prefab: {fileID: 827483496807149014, guid: a95dbb26d563bf440b233edb0936e376, type: 3}
+  - id: barrel
+    prefab: {fileID: 2568739168109180770, guid: 253b1ce9c340bf14e8afb8e8ffedc636, type: 3}
+  - id: snow_rock
+    prefab: {fileID: 2445626577965439173, guid: 3eeffa73b61d7614a8737ff192a1626e, type: 3}
+  - id: tree_pine
+    prefab: {fileID: 6316248794513882036, guid: 5320fd701f47e034bb8632c4c4104f6b, type: 3}
+  - id: tree_pine_tall
+    prefab: {fileID: 4850942738797738840, guid: a7794c72038903345be98858d97a3ddd, type: 3}
+  - id: tree_snow
+    prefab: {fileID: 452052117513347690, guid: 6a798805342e29d4ab7c8c654563f391, type: 3}
+  - id: tree_round
+    prefab: {fileID: 2145063490002673706, guid: 1cd066e3c3ee47f4fa032a41fde8df48, type: 3}
+  - id: bush
+    prefab: {fileID: 787650127002069907, guid: 541eb4ebdca0e3f48840be28ed5b64d0, type: 3}
+  - id: cactus_tall
+    prefab: {fileID: 8658771042841308245, guid: 2e3edf72c8f404347b1fc2653176ba98, type: 3}
+  - id: cactus_small
+    prefab: {fileID: 6491752146376130968, guid: 4a209bdb50d64ca4fa47085ca61c2fbb, type: 3}
+  - id: mesa_rock
+    prefab: {fileID: 3886854196142673931, guid: 8f6ccab54dc1d484caff4c1ca20ae81c, type: 3}
+  - id: mesa_rock_large
+    prefab: {fileID: 8717535702953075480, guid: 497df8a86ac264a4794db21d4a1f6370, type: 3}
+  - id: sign_arrow
+    prefab: {fileID: 2714970940537987173, guid: e89c5c32da06e3844a3109da559e52ad, type: 3}
+  - id: palm_tree
+    prefab: {fileID: 4566856574002906223, guid: 2d86ebc2a42ee274fba92149050dbee6, type: 3}
+  - id: fern
+    prefab: {fileID: 7578651895528621337, guid: 66d36a629cf593440b4a6d3302705faa, type: 3}
+  effects:
+  - id: dust
+    prefab: {fileID: 637159058690226748, guid: 1898ddeb6be26ea44bd391ff17ef33c1, type: 3}
+  - id: mud
+    prefab: {fileID: 481847503051394681, guid: 98b867c4bf3f72645bfef9deb5050dcc, type: 3}
+  - id: sand
+    prefab: {fileID: 6197773080943689448, guid: 971719db001d73c48a7ea2abc79cafae, type: 3}
+  - id: snow
+    prefab: {fileID: 7488509198402187007, guid: fc0ed319dfeb53e45981c819ba9ba860, type: 3}
+  - id: splash
+    prefab: {fileID: 3936447393372833079, guid: 42d2d6399628a0f479e331ac2f6d6969, type: 3}
+  - id: crash
+    prefab: {fileID: 3618957421425945356, guid: 8d62ca14932e7c849a9aaa63c9165acb, type: 3}
+  - id: coin
+    prefab: {fileID: 3350437401334599569, guid: d2d4f10989f7d544893d7f4b1d45a77d, type: 3}
+  - id: sparkle
+    prefab: {fileID: 2507097713263260191, guid: cdd497af0978d984983c2b43a8843688, type: 3}
+  - id: exhaust
+    prefab: {fileID: 2619730766897602962, guid: f2739228810cb6541ae94377abaf0df4, type: 3}
+  - id: spray
+    prefab: {fileID: 7935494933661876658, guid: bc2a215b42242d146b22a6a89e354168, type: 3}
+  bikeChassisPrefab: {fileID: 5111746806816166973, guid: cd1b2d8431a3f154d831ce339220e2a0, type: 3}
+  coinPrefab: {fileID: 3925873702492507221, guid: 962bf6561c7d3a146998661f6e42ed86, type: 3}
+  checkpointPrefab: {fileID: 304067427075909057, guid: cf4187e791ff6b144941c9b78fdc5736, type: 3}
+  finishLinePrefab: {fileID: 4335816503567309850, guid: cccbcbec84ba5ca4ea3fa41868be22cd, type: 3}
+  audioLibrary: {fileID: 11400000, guid: 8befe0798144fdb438ec3b09e650f3f5, type: 2}
+  adConfig: {fileID: 11400000, guid: 71397a489c1899d439440eb95318e3c7, type: 2}
+  uiTheme: {fileID: 11400000, guid: 387919a662ebbbf40b23b95bbd4807c9, type: 2}

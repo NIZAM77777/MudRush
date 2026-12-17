@@ -43,11 +43,14 @@ namespace MudRider.EditorTools
         {
             if (!assetPath.StartsWith("Assets/Art/")) return null;
             string path = $"{PropMaterialFolder}/{material.name}.mat";
+            string fallbackPath = $"{PropMaterialFolder}/MR_Rock.mat";
+            // Register the dependency so the import is re-run (and stays deterministic) when the materials appear.
+            context.DependsOnSourceAsset(path);
+            context.DependsOnSourceAsset(fallbackPath);
             var existing = AssetDatabase.LoadAssetAtPath<Material>(path);
             if (existing != null) return existing;
             // Fall back to a generic prop material so nothing renders magenta before generation runs.
-            var fallback = AssetDatabase.LoadAssetAtPath<Material>($"{PropMaterialFolder}/MR_Rock.mat");
-            return fallback;
+            return AssetDatabase.LoadAssetAtPath<Material>(fallbackPath);
         }
     }
 }

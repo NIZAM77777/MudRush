@@ -1,0 +1,28 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 116d1140122f2ff4f8d615010a1ec2fc, type: 3}
+  m_Name: Surface_Mud
+  m_EditorClassIdentifier: Assembly-CSharp::MudRider.Terrain.TerrainSurfaceDefinition
+  surfaceType: 1
+  displayName: Mud
+  gripMultiplier: 0.62
+  accelerationMultiplier: 0.72
+  rollingResistance: 2.2
+  wheelSpinFactor: 0.8
+  physicsMaterial: {fileID: 6200000, guid: 3dd81d43df9c79147a9bb004a6b4d678, type: 2}
+  topMaterial: {fileID: 2100000, guid: 51ae9e27f8b1dbb45b6c8e60de8f7729, type: 2}
+  sideMaterial: {fileID: 2100000, guid: 6671333899bbeb74484e356f837b0d6b, type: 2}
+  particleColor: {r: 0.32, g: 0.21, b: 0.11, a: 1}
+  particleRate: 34
+  particleEffectId: mud
+  rollingLoop: {fileID: 8300000, guid: d8db41e784aa2dd4a809baea4739fdd4, type: 3}
+  enterSound: {fileID: 8300000, guid: 32e2db6e14278d04285770b7965ff2c2, type: 3}

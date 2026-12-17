@@ -1,0 +1,177 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d9b3bd09c8dcade408da42b1629c0553, type: 3}
+  m_Name: Level_25_snow_05
+  m_EditorClassIdentifier: Assembly-CSharp::MudRider.Level.LevelData
+  id: snow_05
+  levelNumber: 25
+  displayName: Glacier Gap
+  description: Coming soon in the next update.
+  worldId: snow_mountain
+  difficulty: 3
+  isAvailable: 0
+  targetTime: 65
+  threeStarCoinRequirement: 0
+  startX: 4
+  finishX: 171.01
+  checkpointX: 101.5
+  terrain:
+  - x: 0
+    y: 0
+    surface: 0
+    sharp: 0
+  - x: 14
+    y: 0
+    surface: 7
+    sharp: 0
+  - x: 21
+    y: 0.013061644
+    surface: 7
+    sharp: 0
+  - x: 28
+    y: 0.013061644
+    surface: 7
+    sharp: 0
+  - x: 40
+    y: 3.2130618
+    surface: 7
+    sharp: 0
+  - x: 52
+    y: 0.013061762
+    surface: 4
+    sharp: 0
+  - x: 58.666668
+    y: -0.08362122
+    surface: 4
+    sharp: 0
+  - x: 65.333336
+    y: -0.13154685
+    surface: 4
+    sharp: 0
+  - x: 72
+    y: -0.13154685
+    surface: 7
+    sharp: 0
+  - x: 80
+    y: -0.13154685
+    surface: 7
+    sharp: 0
+  - x: 86
+    y: 1.2184532
+    surface: 7
+    sharp: 0
+  - x: 94
+    y: 3.9184532
+    surface: 7
+    sharp: 0
+  - x: 100
+    y: 5.268453
+    surface: 7
+    sharp: 0
+  - x: 106
+    y: 5.268453
+    surface: 7
+    sharp: 0
+  - x: 110.8
+    y: 4.018453
+    surface: 7
+    sharp: 0
+  - x: 117.200005
+    y: 1.5184531
+    surface: 7
+    sharp: 0
+  - x: 122.00001
+    y: 0.26845312
+    surface: 7
+    sharp: 0
+  - x: 129
+    y: 1.6684531
+    surface: 7
+    sharp: 0
+  - x: 132
+    y: 2.2684531
+    surface: 7
+    sharp: 1
+  - x: 132.01
+    y: 2.2684531
+    surface: 99
+    sharp: 1
+  - x: 141.01
+    y: 0.26845312
+    surface: 7
+    sharp: 1
+  - x: 145.01
+    y: -0.03154689
+    surface: 7
+    sharp: 0
+  - x: 153.01
+    y: 1.9684532
+    surface: 7
+    sharp: 0
+  - x: 161.01
+    y: -0.03154683
+    surface: 7
+    sharp: 0
+  - x: 167.01
+    y: -0.03706562
+    surface: 7
+    sharp: 0
+  - x: 173.01
+    y: -0.041295815
+    surface: 7
+    sharp: 0
+  - x: 179.01
+    y: -0.041295815
+    surface: 7
+    sharp: 0
+  props:
+  - propId: snow_rock
+    x: 77
+    yOffset: 0
+    snapToGround: 1
+    rotation: 0
+    scale: 1
+    z: 0
+    decorative: 0
+    alignToSlope: 0
+  coins:
+  - x: 20
+    height: 1.2
+  - x: 23
+    height: 1.2
+  - x: 26
+    height: 1.2
+  - x: 30.4
+    height: 1.5562305
+  - x: 35.2
+    height: 2.4562306
+  - x: 40
+    height: 2.8
+  - x: 44.8
+    height: 2.4562306
+  - x: 49.6
+    height: 1.5562307
+  - x: 101
+    height: 1.2
+  - x: 103.5
+    height: 1.2
+  - x: 106
+    height: 1.2
+  - x: 131.25
+    height: 2.1480503
+  - x: 133.75
+    height: 3.7716384
+  - x: 136.25
+    height: 3.7716384
+  - x: 138.75
+    height: 2.1480498
+  bonusFirstCompletionCoins: 0

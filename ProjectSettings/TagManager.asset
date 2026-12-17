@@ -2,8 +2,17 @@
 %TAG !u! tag:unity3d.com,2011:
 --- !u!78 &1
 TagManager:
-  serializedVersion: 2
-  tags: []
+  serializedVersion: 3
+  tags:
+  - Ground
+  - Obstacle
+  - Hazard
+  - Coin
+  - Checkpoint
+  - Finish
+  - Water
+  - KillZone
+  - Bike
   layers:
   - Default
   - TransparentFX
@@ -11,16 +20,16 @@ TagManager:
   - 
   - Water
   - UI
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
+  - Ground
+  - BikeChassis
+  - Wheel
+  - Rider
+  - Obstacle
+  - Collectible
+  - Trigger
+  - Water
+  - Props
+  - Debris
   - 
   - 
   - 
@@ -50,27 +59,3 @@ TagManager:
   - Light Layer 5
   - Light Layer 6
   - Light Layer 7
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 

@@ -1,0 +1,137 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d9b3bd09c8dcade408da42b1629c0553, type: 3}
+  m_Name: Level_21_snow_01
+  m_EditorClassIdentifier: Assembly-CSharp::MudRider.Level.LevelData
+  id: snow_01
+  levelNumber: 21
+  displayName: Frozen Trail
+  description: Coming soon in the next update.
+  worldId: snow_mountain
+  difficulty: 1
+  isAvailable: 0
+  targetTime: 45
+  threeStarCoinRequirement: 0
+  startX: 4
+  finishX: 120
+  checkpointX: 73.5
+  terrain:
+  - x: 0
+    y: 0
+    surface: 0
+    sharp: 0
+  - x: 14
+    y: 0
+    surface: 7
+    sharp: 0
+  - x: 21
+    y: -0.013848746
+    surface: 7
+    sharp: 0
+  - x: 28
+    y: -0.013848746
+    surface: 7
+    sharp: 0
+  - x: 38
+    y: 2.3861513
+    surface: 7
+    sharp: 0
+  - x: 48
+    y: -0.013848782
+    surface: 7
+    sharp: 0
+  - x: 56
+    y: -0.013848782
+    surface: 7
+    sharp: 0
+  - x: 60.8
+    y: 0.7361512
+    surface: 7
+    sharp: 0
+  - x: 67.2
+    y: 2.2361512
+    surface: 7
+    sharp: 0
+  - x: 72
+    y: 2.9861512
+    surface: 7
+    sharp: 0
+  - x: 78
+    y: 2.9861512
+    surface: 7
+    sharp: 0
+  - x: 82.8
+    y: 2.2361512
+    surface: 7
+    sharp: 0
+  - x: 89.200005
+    y: 0.7361512
+    surface: 7
+    sharp: 0
+  - x: 94.00001
+    y: -0.013848782
+    surface: 7
+    sharp: 0
+  - x: 102.00001
+    y: 1.9861512
+    surface: 7
+    sharp: 0
+  - x: 110.00001
+    y: -0.013848782
+    surface: 7
+    sharp: 0
+  - x: 116.00001
+    y: 0.020442285
+    surface: 7
+    sharp: 0
+  - x: 122.00001
+    y: 0.01688427
+    surface: 7
+    sharp: 0
+  - x: 128
+    y: 0.01688427
+    surface: 7
+    sharp: 0
+  props:
+  - propId: snow_rock
+    x: 53
+    yOffset: 0
+    snapToGround: 1
+    rotation: 0
+    scale: 1
+    z: 0
+    decorative: 0
+    alignToSlope: 0
+  coins:
+  - x: 20
+    height: 1.2
+  - x: 23
+    height: 1.2
+  - x: 26
+    height: 1.2
+  - x: 30
+    height: 1.5562305
+  - x: 34
+    height: 2.4562306
+  - x: 38
+    height: 2.8
+  - x: 42
+    height: 2.4562306
+  - x: 46
+    height: 1.5562307
+  - x: 73
+    height: 1.2
+  - x: 75.5
+    height: 1.2
+  - x: 78
+    height: 1.2
+  bonusFirstCompletionCoins: 0

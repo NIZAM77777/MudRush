@@ -1,0 +1,295 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d9b3bd09c8dcade408da42b1629c0553, type: 3}
+  m_Name: Level_09_forest_09
+  m_EditorClassIdentifier: Assembly-CSharp::MudRider.Level.LevelData
+  id: forest_09
+  levelNumber: 9
+  displayName: Boulder Field
+  description: Sharp rocks end your run instantly. Pick your line and hop the boulders.
+  worldId: muddy_forest
+  difficulty: 4
+  isAvailable: 1
+  targetTime: 66
+  threeStarCoinRequirement: 0
+  startX: 4
+  finishX: 206.51
+  checkpointX: 115.50001
+  terrain:
+  - x: 0
+    y: 0
+    surface: 0
+    sharp: 0
+  - x: 14
+    y: 0
+    surface: 0
+    sharp: 0
+  - x: 20
+    y: 0.051180754
+    surface: 0
+    sharp: 0
+  - x: 26
+    y: 0.051180754
+    surface: 0
+    sharp: 0
+  - x: 34
+    y: 0.051180754
+    surface: 0
+    sharp: 0
+  - x: 43
+    y: 2.6511807
+    surface: 0
+    sharp: 0
+  - x: 52
+    y: 0.05118084
+    surface: 0
+    sharp: 0
+  - x: 57
+    y: 0.14116724
+    surface: 0
+    sharp: 0
+  - x: 62
+    y: 0.14116724
+    surface: 0
+    sharp: 0
+  - x: 65.5
+    y: 1.2411673
+    surface: 0
+    sharp: 0
+  - x: 69
+    y: 0.14116728
+    surface: 0
+    sharp: 0
+  - x: 72.5
+    y: 1.2411673
+    surface: 0
+    sharp: 0
+  - x: 76
+    y: 0.14116728
+    surface: 0
+    sharp: 0
+  - x: 79.5
+    y: 1.2411673
+    surface: 0
+    sharp: 0
+  - x: 83
+    y: 0.14116728
+    surface: 0
+    sharp: 0
+  - x: 86.5
+    y: 1.2411673
+    surface: 0
+    sharp: 0
+  - x: 90
+    y: 0.14116728
+    surface: 0
+    sharp: 0
+  - x: 98
+    y: 0.14116728
+    surface: 0
+    sharp: 0
+  - x: 102.8
+    y: 1.1411673
+    surface: 0
+    sharp: 0
+  - x: 109.200005
+    y: 3.1411672
+    surface: 0
+    sharp: 0
+  - x: 114.00001
+    y: 4.141167
+    surface: 0
+    sharp: 0
+  - x: 122.00001
+    y: 4.141167
+    surface: 0
+    sharp: 0
+  - x: 129
+    y: 5.261167
+    surface: 0
+    sharp: 0
+  - x: 132
+    y: 5.741167
+    surface: 0
+    sharp: 1
+  - x: 132.01
+    y: 5.741167
+    surface: 99
+    sharp: 1
+  - x: 140.01
+    y: 4.141167
+    surface: 0
+    sharp: 1
+  - x: 144.01
+    y: 3.8411672
+    surface: 0
+    sharp: 0
+  - x: 152.01
+    y: 3.8411672
+    surface: 0
+    sharp: 0
+  - x: 155.01
+    y: 3.4811673
+    surface: 1
+    sharp: 0
+  - x: 167.01
+    y: 3.4811673
+    surface: 1
+    sharp: 0
+  - x: 167.51
+    y: 3.4211674
+    surface: 0
+    sharp: 0
+  - x: 170.51
+    y: 3.8411674
+    surface: 0
+    sharp: 0
+  - x: 176.51
+    y: 3.8411674
+    surface: 0
+    sharp: 0
+  - x: 186.51
+    y: 6.8411674
+    surface: 0
+    sharp: 0
+  - x: 196.51
+    y: 3.8411674
+    surface: 0
+    sharp: 0
+  - x: 202.51
+    y: 3.8869388
+    surface: 0
+    sharp: 0
+  - x: 208.51
+    y: 3.919283
+    surface: 0
+    sharp: 0
+  - x: 214.51
+    y: 3.919283
+    surface: 0
+    sharp: 0
+  props:
+  - propId: rock_large
+    x: 31
+    yOffset: 0
+    snapToGround: 1
+    rotation: 0
+    scale: 0.8
+    z: 0
+    decorative: 0
+    alignToSlope: 0
+  - propId: rock_spiky
+    x: 58
+    yOffset: 0
+    snapToGround: 1
+    rotation: 0
+    scale: 0.9
+    z: 0
+    decorative: 0
+    alignToSlope: 0
+  - propId: log_large
+    x: 95
+    yOffset: 0
+    snapToGround: 1
+    rotation: 0
+    scale: 1
+    z: 0
+    decorative: 0
+    alignToSlope: 0
+  - propId: rock_spiky
+    x: 118.00001
+    yOffset: 0
+    snapToGround: 1
+    rotation: 0
+    scale: 0.8
+    z: 0
+    decorative: 0
+    alignToSlope: 0
+  - propId: rock_medium
+    x: 149.01
+    yOffset: 0
+    snapToGround: 1
+    rotation: 0
+    scale: 1
+    z: 0
+    decorative: 0
+    alignToSlope: 0
+  - propId: rock_small
+    x: 146.01
+    yOffset: 0
+    snapToGround: 1
+    rotation: 0
+    scale: 1
+    z: 0
+    decorative: 0
+    alignToSlope: 0
+  - propId: rock_spiky
+    x: 174.51
+    yOffset: 0
+    snapToGround: 1
+    rotation: 0
+    scale: 1
+    z: 0
+    decorative: 0
+    alignToSlope: 0
+  coins:
+  - x: 18
+    height: 1.2
+  - x: 21
+    height: 1.2
+  - x: 24
+    height: 1.2
+  - x: 35.8
+    height: 1.5562305
+  - x: 39.4
+    height: 2.4562306
+  - x: 43
+    height: 2.8
+  - x: 46.6
+    height: 2.4562306
+  - x: 50.2
+    height: 1.5562307
+  - x: 66
+    height: 2
+  - x: 73
+    height: 2
+  - x: 80
+    height: 2
+  - x: 87
+    height: 2
+  - x: 115.00001
+    height: 1.8
+  - x: 117.00001
+    height: 1.8
+  - x: 119.00001
+    height: 1.8
+  - x: 131.1
+    height: 1.9270511
+  - x: 133.3
+    height: 3.427051
+  - x: 135.5
+    height: 4
+  - x: 137.7
+    height: 3.427051
+  - x: 139.9
+    height: 1.9270511
+  - x: 178.51
+    height: 1.618034
+  - x: 182.51
+    height: 2.6180341
+  - x: 186.51
+    height: 3
+  - x: 190.51
+    height: 2.618034
+  - x: 194.51
+    height: 1.6180341
+  bonusFirstCompletionCoins: 0

@@ -1,0 +1,73 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fb9f1d62a90cb6344b20ea027c5d4a12, type: 3}
+  m_Name: World_SnowMountain
+  m_EditorClassIdentifier: Assembly-CSharp::MudRider.World.WorldData
+  id: snow_mountain
+  displayName: Snow Mountain
+  description: Ice, powder and glacier gaps high above the clouds. Coming soon.
+  theme: 2
+  sortOrder: 2
+  comingSoon: 1
+  unlockedByDefault: 0
+  starsToUnlock: 36
+  requiresWorldCompleted: desert_hills
+  levels:
+  - {fileID: 11400000, guid: a2ddc9c197f87fb418531c01e8d0d4f4, type: 2}
+  - {fileID: 11400000, guid: c17beae108acc3b43a383b1dd7e30ed2, type: 2}
+  - {fileID: 11400000, guid: 0d16138df0176d04daad6ca9399e4c07, type: 2}
+  - {fileID: 11400000, guid: a02c0df87cbbd7f4aa008ad58169e7b7, type: 2}
+  - {fileID: 11400000, guid: 01f8aaae37540d44bac33f47a933c368, type: 2}
+  - {fileID: 11400000, guid: ede6d288234d1cd43be1c185540dab57, type: 2}
+  - {fileID: 11400000, guid: f546a05a1dc628448a419d2dfb8b7a5e, type: 2}
+  - {fileID: 11400000, guid: 5ec9bcc9b0b0fb54b84fc907687d0724, type: 2}
+  - {fileID: 11400000, guid: 8e2152e91bc88af45a46aabd67895c6b, type: 2}
+  - {fileID: 11400000, guid: 154f0061ab512d645a2b59df1af2a658, type: 2}
+  artwork: {fileID: 21300000, guid: 8b90b9bb1ba86044587f38a2d1d61624, type: 3}
+  primaryColor: {r: 0.55, g: 0.65, b: 0.8, a: 1}
+  accentColor: {r: 0.9, g: 0.95, b: 1, a: 1}
+  skyTopColor: {r: 0.4, g: 0.55, b: 0.85, a: 1}
+  skyBottomColor: {r: 0.88, g: 0.92, b: 0.98, a: 1}
+  fogColor: {r: 0.85, g: 0.9, b: 0.96, a: 1}
+  fogStart: 25
+  fogEnd: 100
+  sunColor: {r: 0.95, g: 0.97, b: 1, a: 1}
+  sunIntensity: 1.3
+  sunRotation: {x: 35, y: -40, z: 0}
+  ambientColor: {r: 0.6, g: 0.66, b: 0.76, a: 1}
+  skyMaterial: {fileID: 0}
+  waterMaterial: {fileID: 2100000, guid: 86e2ee5b6329dcc40b848b93b503fbb3, type: 2}
+  surfaceMaterials:
+  - surface: 0
+    topMaterial: {fileID: 2100000, guid: d106cb4253f42d14f84fa324e2d1f560, type: 2}
+    sideMaterial: {fileID: 2100000, guid: 6e5cfe1de479df34ba9e52fad5f8ce29, type: 2}
+  parallaxLayers: []
+  decorations:
+  - propId: tree_snow
+    spacing: 10
+    zMin: 5
+    zMax: 12
+    scaleMin: 0.9
+    scaleMax: 1.4
+    allowedSurfaces: 
+    maxSlope: 35
+    foreground: 0
+  - propId: snow_rock
+    spacing: 14
+    zMin: 2.5
+    zMax: 6
+    scaleMin: 0.6
+    scaleMax: 1.2
+    allowedSurfaces: 
+    maxSlope: 35
+    foreground: 0
+  gameplayMusic: {fileID: 8300000, guid: 47f5794f9da7350468c93e0ffc85a2cd, type: 3}

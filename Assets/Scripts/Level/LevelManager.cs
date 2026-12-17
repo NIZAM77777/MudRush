@@ -1,3 +1,4 @@
+using MudRider.Utilities;
 using System.Collections;
 using MudRider.Ads;
 using MudRider.Audio;
@@ -231,6 +232,13 @@ namespace MudRider.Level
 
         private void Update()
         {
+            if (BackInput.Pressed)
+            {
+                if (pauseMenu != null && pauseMenu.SettingsOpen) pauseMenu.CloseSettings();
+                else if (_state.Current == GameState.Playing) Pause();
+                else if (_state.Current == GameState.Paused) Resume();
+            }
+
             if (_bike == null) return;
 
             if (gameplayUI != null)

@@ -1,0 +1,206 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d9b3bd09c8dcade408da42b1629c0553, type: 3}
+  m_Name: Level_29_snow_09
+  m_EditorClassIdentifier: Assembly-CSharp::MudRider.Level.LevelData
+  id: snow_09
+  levelNumber: 29
+  displayName: Whiteout
+  description: Coming soon in the next update.
+  worldId: snow_mountain
+  difficulty: 5
+  isAvailable: 0
+  targetTime: 85
+  threeStarCoinRequirement: 0
+  startX: 4
+  finishX: 205.00996
+  checkpointX: 117.499985
+  terrain:
+  - x: 0
+    y: 0
+    surface: 0
+    sharp: 0
+  - x: 14
+    y: 0
+    surface: 7
+    sharp: 0
+  - x: 21
+    y: 0.039972015
+    surface: 7
+    sharp: 0
+  - x: 28
+    y: 0.039972015
+    surface: 7
+    sharp: 0
+  - x: 42
+    y: 4.039972
+    surface: 7
+    sharp: 0
+  - x: 56
+    y: 0.03997183
+    surface: 4
+    sharp: 0
+  - x: 61.6
+    y: -0.021976259
+    surface: 4
+    sharp: 0
+  - x: 67.2
+    y: -0.110711515
+    surface: 4
+    sharp: 0
+  - x: 72.799995
+    y: -0.15099475
+    surface: 4
+    sharp: 0
+  - x: 78.399994
+    y: -0.19826655
+    surface: 4
+    sharp: 0
+  - x: 83.99999
+    y: -0.19826655
+    surface: 7
+    sharp: 0
+  - x: 91.99999
+    y: -0.19826655
+    surface: 7
+    sharp: 0
+  - x: 99.19999
+    y: 1.7517335
+    surface: 7
+    sharp: 0
+  - x: 108.79999
+    y: 5.6517334
+    surface: 7
+    sharp: 0
+  - x: 115.999985
+    y: 7.601733
+    surface: 7
+    sharp: 0
+  - x: 121.999985
+    y: 7.601733
+    surface: 7
+    sharp: 0
+  - x: 126.79999
+    y: 5.851733
+    surface: 7
+    sharp: 0
+  - x: 133.19998
+    y: 2.3517332
+    surface: 7
+    sharp: 0
+  - x: 137.99998
+    y: 0.6017332
+    surface: 7
+    sharp: 0
+  - x: 144.99998
+    y: 2.2817333
+    surface: 7
+    sharp: 0
+  - x: 147.99998
+    y: 3.0017333
+    surface: 7
+    sharp: 1
+  - x: 148.00998
+    y: 3.0017333
+    surface: 99
+    sharp: 1
+  - x: 159.00998
+    y: 0.6017332
+    surface: 7
+    sharp: 1
+  - x: 163.00998
+    y: 0.3017332
+    surface: 4
+    sharp: 0
+  - x: 168.3433
+    y: 0.34561503
+    surface: 4
+    sharp: 0
+  - x: 173.67664
+    y: 0.427113
+    surface: 4
+    sharp: 0
+  - x: 179.00996
+    y: 0.427113
+    surface: 7
+    sharp: 0
+  - x: 187.00996
+    y: 2.427113
+    surface: 7
+    sharp: 0
+  - x: 195.00996
+    y: 0.42711306
+    surface: 7
+    sharp: 0
+  - x: 201.00996
+    y: 0.47321045
+    surface: 7
+    sharp: 0
+  - x: 207.00996
+    y: 0.43143982
+    surface: 7
+    sharp: 0
+  - x: 213.00996
+    y: 0.43143982
+    surface: 7
+    sharp: 0
+  props:
+  - propId: snow_rock
+    x: 88.99999
+    yOffset: 0
+    snapToGround: 1
+    rotation: 0
+    scale: 1
+    z: 0
+    decorative: 0
+    alignToSlope: 0
+  - propId: snow_rock
+    x: 175.00996
+    yOffset: 0
+    snapToGround: 1
+    rotation: 0
+    scale: 0.8
+    z: 0
+    decorative: 0
+    alignToSlope: 0
+  coins:
+  - x: 20
+    height: 1.2
+  - x: 23
+    height: 1.2
+  - x: 26
+    height: 1.2
+  - x: 30.8
+    height: 1.5562305
+  - x: 36.4
+    height: 2.4562306
+  - x: 42
+    height: 2.8
+  - x: 47.6
+    height: 2.4562306
+  - x: 53.2
+    height: 1.5562307
+  - x: 116.999985
+    height: 1.2
+  - x: 119.499985
+    height: 1.2
+  - x: 121.999985
+    height: 1.2
+  - x: 147.24998
+    height: 2.1480503
+  - x: 149.74998
+    height: 3.7716384
+  - x: 152.24998
+    height: 3.7716384
+  - x: 154.74998
+    height: 2.1480498
+  bonusFirstCompletionCoins: 0

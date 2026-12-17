@@ -1,0 +1,202 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d9b3bd09c8dcade408da42b1629c0553, type: 3}
+  m_Name: Level_28_snow_08
+  m_EditorClassIdentifier: Assembly-CSharp::MudRider.Level.LevelData
+  id: snow_08
+  levelNumber: 28
+  displayName: Frostbite Ridge
+  description: Coming soon in the next update.
+  worldId: snow_mountain
+  difficulty: 4
+  isAvailable: 0
+  targetTime: 80
+  threeStarCoinRequirement: 0
+  startX: 4
+  finishX: 200.50998
+  checkpointX: 113.5
+  terrain:
+  - x: 0
+    y: 0
+    surface: 0
+    sharp: 0
+  - x: 14
+    y: 0
+    surface: 7
+    sharp: 0
+  - x: 21
+    y: -0.11675559
+    surface: 7
+    sharp: 0
+  - x: 28
+    y: -0.11675559
+    surface: 7
+    sharp: 0
+  - x: 41.5
+    y: 3.6832447
+    surface: 7
+    sharp: 0
+  - x: 55
+    y: -0.116755486
+    surface: 4
+    sharp: 0
+  - x: 61.5
+    y: -0.037387297
+    surface: 4
+    sharp: 0
+  - x: 68
+    y: -0.065920144
+    surface: 4
+    sharp: 0
+  - x: 74.5
+    y: -0.14889197
+    surface: 4
+    sharp: 0
+  - x: 81
+    y: -0.14889197
+    surface: 7
+    sharp: 0
+  - x: 89
+    y: -0.14889197
+    surface: 7
+    sharp: 0
+  - x: 95.9
+    y: 1.6511081
+    surface: 7
+    sharp: 0
+  - x: 105.1
+    y: 5.251108
+    surface: 7
+    sharp: 0
+  - x: 112
+    y: 7.0511084
+    surface: 7
+    sharp: 0
+  - x: 118
+    y: 7.0511084
+    surface: 7
+    sharp: 0
+  - x: 122.8
+    y: 5.4261084
+    surface: 7
+    sharp: 0
+  - x: 129.2
+    y: 2.1761084
+    surface: 7
+    sharp: 0
+  - x: 134
+    y: 0.55110836
+    surface: 7
+    sharp: 0
+  - x: 141
+    y: 2.1611083
+    surface: 7
+    sharp: 0
+  - x: 144
+    y: 2.8511083
+    surface: 7
+    sharp: 1
+  - x: 144.01
+    y: 2.8511083
+    surface: 99
+    sharp: 1
+  - x: 154.51
+    y: 0.55110836
+    surface: 7
+    sharp: 1
+  - x: 158.51
+    y: 0.25110835
+    surface: 4
+    sharp: 0
+  - x: 163.84332
+    y: 0.3135394
+    surface: 4
+    sharp: 0
+  - x: 169.17665
+    y: 0.38264167
+    surface: 4
+    sharp: 0
+  - x: 174.50998
+    y: 0.38264167
+    surface: 7
+    sharp: 0
+  - x: 182.50998
+    y: 2.3826418
+    surface: 7
+    sharp: 0
+  - x: 190.50998
+    y: 0.3826418
+    surface: 7
+    sharp: 0
+  - x: 196.50998
+    y: 0.3785851
+    surface: 7
+    sharp: 0
+  - x: 202.50998
+    y: 0.37451404
+    surface: 7
+    sharp: 0
+  - x: 208.50998
+    y: 0.37451404
+    surface: 7
+    sharp: 0
+  props:
+  - propId: snow_rock
+    x: 86
+    yOffset: 0
+    snapToGround: 1
+    rotation: 0
+    scale: 1
+    z: 0
+    decorative: 0
+    alignToSlope: 0
+  - propId: snow_rock
+    x: 170.50998
+    yOffset: 0
+    snapToGround: 1
+    rotation: 0
+    scale: 0.8
+    z: 0
+    decorative: 0
+    alignToSlope: 0
+  coins:
+  - x: 20
+    height: 1.2
+  - x: 23
+    height: 1.2
+  - x: 26
+    height: 1.2
+  - x: 30.7
+    height: 1.5562305
+  - x: 36.1
+    height: 2.4562306
+  - x: 41.5
+    height: 2.8
+  - x: 46.9
+    height: 2.4562306
+  - x: 52.3
+    height: 1.5562307
+  - x: 113
+    height: 1.2
+  - x: 115.5
+    height: 1.2
+  - x: 118
+    height: 1.2
+  - x: 143.25
+    height: 2.1480503
+  - x: 145.75
+    height: 3.7716384
+  - x: 148.25
+    height: 3.7716384
+  - x: 150.75
+    height: 2.1480498
+  bonusFirstCompletionCoins: 0

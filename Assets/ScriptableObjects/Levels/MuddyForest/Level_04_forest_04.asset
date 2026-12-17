@@ -1,0 +1,249 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d9b3bd09c8dcade408da42b1629c0553, type: 3}
+  m_Name: Level_04_forest_04
+  m_EditorClassIdentifier: Assembly-CSharp::MudRider.Level.LevelData
+  id: forest_04
+  levelNumber: 4
+  displayName: Creek Crossing
+  description: Shallow water drags the wheels. Cross the old plank bridge without
+    stopping.
+  worldId: muddy_forest
+  difficulty: 2
+  isAvailable: 1
+  targetTime: 46
+  threeStarCoinRequirement: 0
+  startX: 4
+  finishX: 199.01001
+  checkpointX: 108
+  terrain:
+  - x: 0
+    y: 0
+    surface: 0
+    sharp: 0
+  - x: 14
+    y: 0
+    surface: 0
+    sharp: 0
+  - x: 19.333334
+    y: -0.13245723
+    surface: 0
+    sharp: 0
+  - x: 24.666668
+    y: -0.18259874
+    surface: 0
+    sharp: 0
+  - x: 30.000002
+    y: -0.18259874
+    surface: 0
+    sharp: 0
+  - x: 39
+    y: 1.8174013
+    surface: 0
+    sharp: 0
+  - x: 48
+    y: -0.18259871
+    surface: 0
+    sharp: 0
+  - x: 54
+    y: -0.18259871
+    surface: 0
+    sharp: 0
+  - x: 57
+    y: -0.78259873
+    surface: 5
+    sharp: 0
+  - x: 71
+    y: -0.78259873
+    surface: 5
+    sharp: 0
+  - x: 71.5
+    y: -0.88259876
+    surface: 0
+    sharp: 0
+  - x: 74.5
+    y: -0.18259877
+    surface: 0
+    sharp: 0
+  - x: 79.5
+    y: -0.19376665
+    surface: 0
+    sharp: 0
+  - x: 84.5
+    y: -0.19376665
+    surface: 0
+    sharp: 0
+  - x: 89.9
+    y: 0.55623335
+    surface: 0
+    sharp: 0
+  - x: 97.1
+    y: 2.0562334
+    surface: 0
+    sharp: 0
+  - x: 102.5
+    y: 2.8062334
+    surface: 0
+    sharp: 0
+  - x: 106.5
+    y: 2.8062334
+    surface: 0
+    sharp: 0
+  - x: 109.3
+    y: 2.9462335
+    surface: 0
+    sharp: 0
+  - x: 110.5
+    y: 3.0062335
+    surface: 0
+    sharp: 1
+  - x: 110.51
+    y: 3.0062335
+    surface: 99
+    sharp: 1
+  - x: 118.51
+    y: 2.6062334
+    surface: 0
+    sharp: 1
+  - x: 122.51
+    y: 2.3062334
+    surface: 0
+    sharp: 0
+  - x: 127.51
+    y: 2.3831012
+    surface: 0
+    sharp: 0
+  - x: 132.51001
+    y: 2.3831012
+    surface: 0
+    sharp: 0
+  - x: 137.31001
+    y: 1.6331012
+    surface: 0
+    sharp: 0
+  - x: 143.71
+    y: 0.13310122
+    surface: 0
+    sharp: 0
+  - x: 148.51001
+    y: -0.6168988
+    surface: 0
+    sharp: 0
+  - x: 151.51001
+    y: -1.0968988
+    surface: 5
+    sharp: 0
+  - x: 161.51001
+    y: -1.0968988
+    surface: 5
+    sharp: 0
+  - x: 162.01001
+    y: -1.1768988
+    surface: 0
+    sharp: 0
+  - x: 165.01001
+    y: -0.61689883
+    surface: 0
+    sharp: 0
+  - x: 173.01001
+    y: -0.61689883
+    surface: 0
+    sharp: 0
+  - x: 181.01001
+    y: 1.3831012
+    surface: 0
+    sharp: 0
+  - x: 189.01001
+    y: -0.6168988
+    surface: 0
+    sharp: 0
+  - x: 195.01001
+    y: -0.65084374
+    surface: 0
+    sharp: 0
+  - x: 201.01001
+    y: -0.6564181
+    surface: 0
+    sharp: 0
+  - x: 207.01001
+    y: -0.6564181
+    surface: 0
+    sharp: 0
+  props:
+  - propId: log_small
+    x: 80.5
+    yOffset: 0
+    snapToGround: 1
+    rotation: 0
+    scale: 1
+    z: 0
+    decorative: 0
+    alignToSlope: 0
+  - propId: bridge_segment
+    x: 112.5
+    yOffset: 0.2
+    snapToGround: 1
+    rotation: 0
+    scale: 1
+    z: 0
+    decorative: 0
+    alignToSlope: 0
+  - propId: bridge_post
+    x: 111.3
+    yOffset: 0.15
+    snapToGround: 1
+    rotation: 0
+    scale: 1
+    z: 0
+    decorative: 0
+    alignToSlope: 0
+  - propId: bridge_post
+    x: 113.7
+    yOffset: 0.15
+    snapToGround: 1
+    rotation: 0
+    scale: 1
+    z: 0
+    decorative: 0
+    alignToSlope: 0
+  coins:
+  - x: 20.000002
+    height: 1.2
+  - x: 23.000002
+    height: 1.2
+  - x: 26.000002
+    height: 1.2
+  - x: 58.5
+    height: 1.4
+  - x: 62
+    height: 1.4
+  - x: 65.5
+    height: 1.4
+  - x: 69
+    height: 1.4
+  - x: 109.5
+    height: 1.4
+  - x: 111.5
+    height: 1.4
+  - x: 113.5
+    height: 1.4
+  - x: 115.5
+    height: 1.4
+  - x: 134.51001
+    height: 1.4592202
+  - x: 138.51001
+    height: 2.1086555
+  - x: 142.51001
+    height: 2.1086555
+  - x: 146.51001
+    height: 1.4592199
+  bonusFirstCompletionCoins: 0

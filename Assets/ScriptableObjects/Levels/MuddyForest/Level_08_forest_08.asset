@@ -1,0 +1,287 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d9b3bd09c8dcade408da42b1629c0553, type: 3}
+  m_Name: Level_08_forest_08
+  m_EditorClassIdentifier: Assembly-CSharp::MudRider.Level.LevelData
+  id: forest_08
+  levelNumber: 8
+  displayName: Broken Bridge
+  description: Half the bridge is gone. Hit the ramps with speed and commit.
+  worldId: muddy_forest
+  difficulty: 4
+  isAvailable: 1
+  targetTime: 64
+  threeStarCoinRequirement: 0
+  startX: 4
+  finishX: 209.02998
+  checkpointX: 109.50999
+  terrain:
+  - x: 0
+    y: 0
+    surface: 0
+    sharp: 0
+  - x: 14
+    y: 0
+    surface: 0
+    sharp: 0
+  - x: 21
+    y: -0.10554684
+    surface: 0
+    sharp: 0
+  - x: 28
+    y: -0.10554684
+    surface: 0
+    sharp: 0
+  - x: 37
+    y: 2.2944531
+    surface: 0
+    sharp: 0
+  - x: 46
+    y: -0.10554695
+    surface: 0
+    sharp: 0
+  - x: 53
+    y: 1.154453
+    surface: 0
+    sharp: 0
+  - x: 56
+    y: 1.694453
+    surface: 0
+    sharp: 1
+  - x: 56.01
+    y: 1.694453
+    surface: 99
+    sharp: 1
+  - x: 64.009995
+    y: -0.10554695
+    surface: 0
+    sharp: 1
+  - x: 68.009995
+    y: -0.40554696
+    surface: 0
+    sharp: 0
+  - x: 76.009995
+    y: -0.40554696
+    surface: 1
+    sharp: 0
+  - x: 82.009995
+    y: -0.40423974
+    surface: 1
+    sharp: 0
+  - x: 88.009995
+    y: -0.40423974
+    surface: 0
+    sharp: 0
+  - x: 92.20999
+    y: 0.34576026
+    surface: 0
+    sharp: 0
+  - x: 97.80999
+    y: 1.8457602
+    surface: 0
+    sharp: 0
+  - x: 102.00999
+    y: 2.5957603
+    surface: 0
+    sharp: 0
+  - x: 106.209984
+    y: 2.8057604
+    surface: 0
+    sharp: 0
+  - x: 108.00999
+    y: 2.8957603
+    surface: 0
+    sharp: 1
+  - x: 108.01999
+    y: 2.8957603
+    surface: 99
+    sharp: 1
+  - x: 118.01999
+    y: 2.2957602
+    surface: 0
+    sharp: 1
+  - x: 122.01999
+    y: 1.9957602
+    surface: 0
+    sharp: 0
+  - x: 127.01999
+    y: 1.9233779
+    surface: 0
+    sharp: 0
+  - x: 132.01999
+    y: 1.9233779
+    surface: 0
+    sharp: 0
+  - x: 136.21999
+    y: 1.1733779
+    surface: 0
+    sharp: 0
+  - x: 141.81999
+    y: -0.32662213
+    surface: 0
+    sharp: 0
+  - x: 146.01999
+    y: -1.0766221
+    surface: 0
+    sharp: 0
+  - x: 154.41998
+    y: 0.60337794
+    surface: 0
+    sharp: 0
+  - x: 158.01999
+    y: 1.323378
+    surface: 0
+    sharp: 1
+  - x: 158.02998
+    y: 1.323378
+    surface: 99
+    sharp: 1
+  - x: 169.02998
+    y: -1.5766221
+    surface: 0
+    sharp: 1
+  - x: 173.02998
+    y: -1.8766222
+    surface: 0
+    sharp: 0
+  - x: 178.02998
+    y: -1.8436229
+    surface: 0
+    sharp: 0
+  - x: 183.02998
+    y: -1.8436229
+    surface: 0
+    sharp: 0
+  - x: 191.02998
+    y: 0.15637708
+    surface: 0
+    sharp: 0
+  - x: 199.02998
+    y: -1.8436229
+    surface: 0
+    sharp: 0
+  - x: 205.02998
+    y: -1.7969736
+    surface: 0
+    sharp: 0
+  - x: 211.02998
+    y: -1.7529888
+    surface: 0
+    sharp: 0
+  - x: 217.02998
+    y: -1.7529888
+    surface: 0
+    sharp: 0
+  props:
+  - propId: bridge_post
+    x: 72.009995
+    yOffset: 0
+    snapToGround: 1
+    rotation: 0
+    scale: 1
+    z: 0
+    decorative: 0
+    alignToSlope: 0
+  - propId: log_small
+    x: 74.009995
+    yOffset: 0
+    snapToGround: 1
+    rotation: 0
+    scale: 1
+    z: 0
+    decorative: 0
+    alignToSlope: 0
+  - propId: bridge_segment
+    x: 106.00999
+    yOffset: 0.25
+    snapToGround: 1
+    rotation: 0
+    scale: 1
+    z: 0
+    decorative: 0
+    alignToSlope: 0
+  - propId: bridge_segment
+    x: 110.00999
+    yOffset: 0.25
+    snapToGround: 1
+    rotation: 0
+    scale: 1
+    z: 0
+    decorative: 0
+    alignToSlope: 0
+  - propId: bridge_post
+    x: 105.00999
+    yOffset: 0.2
+    snapToGround: 1
+    rotation: 0
+    scale: 1
+    z: 0
+    decorative: 0
+    alignToSlope: 0
+  - propId: bridge_post
+    x: 111.00999
+    yOffset: 0.2
+    snapToGround: 1
+    rotation: 0
+    scale: 1
+    z: 0
+    decorative: 0
+    alignToSlope: 0
+  - propId: rock_medium
+    x: 179.02998
+    yOffset: 0
+    snapToGround: 1
+    rotation: 0
+    scale: 1
+    z: 0
+    decorative: 0
+    alignToSlope: 0
+  coins:
+  - x: 20
+    height: 1.2
+  - x: 23
+    height: 1.2
+  - x: 26
+    height: 1.2
+  - x: 55.2
+    height: 1.9888544
+  - x: 57.6
+    height: 3.5888546
+  - x: 60
+    height: 4.2
+  - x: 62.4
+    height: 3.5888546
+  - x: 64.8
+    height: 1.9888545
+  - x: 104.00999
+    height: 1.5
+  - x: 106.00999
+    height: 1.5
+  - x: 108.00999
+    height: 1.5
+  - x: 110.00999
+    height: 1.5
+  - x: 112.00999
+    height: 1.5
+  - x: 157.18666
+    height: 2.0352762
+  - x: 159.51999
+    height: 3.828427
+  - x: 161.85332
+    height: 4.8637033
+  - x: 164.18666
+    height: 4.8637033
+  - x: 166.51999
+    height: 3.828427
+  - x: 168.85332
+    height: 2.0352757
+  bonusFirstCompletionCoins: 0

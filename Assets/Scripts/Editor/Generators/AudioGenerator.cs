@@ -400,8 +400,8 @@ namespace MudRider.EditorTools
             {
                 float t = i / (float)SampleRate;
                 int bar = Mathf.FloorToInt(t / barLen) % bars;
-                float tb = t - Mathf.Floor(t / barLen) * barLen; // time in bar
-                int beatIndex = Mathf.FloorToInt(tb / beat);
+                float tb = Mathf.Clamp(t - Mathf.Floor(t / barLen) * barLen, 0f, barLen - 1e-5f); // time in bar
+                int beatIndex = Mathf.Clamp(Mathf.FloorToInt(tb / beat), 0, 3);
                 float tBeat = tb - beatIndex * beat;
                 int[] chord = chords[bar % chords.Length];
 
@@ -418,7 +418,7 @@ namespace MudRider.EditorTools
                 float padEnv = 0.75f + 0.25f * Mathf.Sin(tb / barLen * Mathf.PI);
 
                 // Bass: root note pattern per 8th.
-                int eighth = Mathf.FloorToInt(tb / (beat * 0.5f));
+                int eighth = Mathf.Clamp(Mathf.FloorToInt(tb / (beat * 0.5f)), 0, 7);
                 int bassNote = chord[0] - 24 + bassPattern[eighth % bassPattern.Length];
                 float tEighth = tb - eighth * beat * 0.5f;
                 float bass = (Saw(t * NoteHz(bassNote)) * 0.6f + Sine(t * NoteHz(bassNote)) * 0.8f) * Env(tEighth, 0.005f, energetic ? 0.14f : 0.3f, 10f);
@@ -442,7 +442,7 @@ namespace MudRider.EditorTools
                 }
 
                 // Lead
-                int step = Mathf.FloorToInt(t / (beat * 0.5f)) % steps;
+                int step = Mathf.Clamp(Mathf.FloorToInt(t / (beat * 0.5f)), 0, steps - 1);
                 float ld = 0f;
                 if (lead[step] >= 0)
                 {

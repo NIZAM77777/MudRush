@@ -1,0 +1,292 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d9b3bd09c8dcade408da42b1629c0553, type: 3}
+  m_Name: Level_19_desert_09
+  m_EditorClassIdentifier: Assembly-CSharp::MudRider.Level.LevelData
+  id: desert_09
+  levelNumber: 19
+  displayName: Scorpion Ridge
+  description: Spiked rocks guard every landing. Precision beats speed.
+  worldId: desert_hills
+  difficulty: 4
+  isAvailable: 1
+  targetTime: 66
+  threeStarCoinRequirement: 0
+  startX: 4
+  finishX: 221.02
+  checkpointX: 126.509995
+  terrain:
+  - x: 0
+    y: 0
+    surface: 0
+    sharp: 0
+  - x: 14
+    y: 0
+    surface: 3
+    sharp: 0
+  - x: 20
+    y: 0.12394018
+    surface: 3
+    sharp: 0
+  - x: 26
+    y: 0.12394018
+    surface: 3
+    sharp: 0
+  - x: 34
+    y: 0.12394018
+    surface: 3
+    sharp: 0
+  - x: 43
+    y: 2.7239401
+    surface: 3
+    sharp: 0
+  - x: 52
+    y: 0.12394023
+    surface: 3
+    sharp: 0
+  - x: 59
+    y: 1.3839402
+    surface: 3
+    sharp: 0
+  - x: 62
+    y: 1.9239402
+    surface: 3
+    sharp: 1
+  - x: 62.01
+    y: 1.9239402
+    surface: 99
+    sharp: 1
+  - x: 71.009995
+    y: 0.12394023
+    surface: 3
+    sharp: 1
+  - x: 75.009995
+    y: -0.17605978
+    surface: 3
+    sharp: 0
+  - x: 81.009995
+    y: -0.17605978
+    surface: 2
+    sharp: 0
+  - x: 85.009995
+    y: 1.2239401
+    surface: 2
+    sharp: 0
+  - x: 89.009995
+    y: -0.17605984
+    surface: 2
+    sharp: 0
+  - x: 93.009995
+    y: 1.2239401
+    surface: 2
+    sharp: 0
+  - x: 97.009995
+    y: -0.17605984
+    surface: 2
+    sharp: 0
+  - x: 101.009995
+    y: 1.2239401
+    surface: 2
+    sharp: 0
+  - x: 105.009995
+    y: -0.17605984
+    surface: 3
+    sharp: 0
+  - x: 111.009995
+    y: 1.5739402
+    surface: 3
+    sharp: 0
+  - x: 119.009995
+    y: 5.0739403
+    surface: 3
+    sharp: 0
+  - x: 125.009995
+    y: 6.8239403
+    surface: 3
+    sharp: 0
+  - x: 133.01
+    y: 6.8239403
+    surface: 3
+    sharp: 0
+  - x: 141.40999
+    y: 8.503941
+    surface: 3
+    sharp: 0
+  - x: 145.01
+    y: 9.223941
+    surface: 3
+    sharp: 1
+  - x: 145.01999
+    y: 9.223941
+    surface: 99
+    sharp: 1
+  - x: 157.01999
+    y: 5.8239408
+    surface: 3
+    sharp: 1
+  - x: 161.01999
+    y: 5.5239406
+    surface: 3
+    sharp: 0
+  - x: 167.01999
+    y: 5.5239406
+    surface: 3
+    sharp: 0
+  - x: 173.62
+    y: 3.2739406
+    surface: 3
+    sharp: 0
+  - x: 182.42
+    y: -1.2260594
+    surface: 3
+    sharp: 0
+  - x: 189.02
+    y: -3.4760594
+    surface: 3
+    sharp: 0
+  - x: 195.02
+    y: -3.4760594
+    surface: 2
+    sharp: 0
+  - x: 203.02
+    y: -1.4760594
+    surface: 2
+    sharp: 0
+  - x: 211.02
+    y: -3.4760594
+    surface: 2
+    sharp: 0
+  - x: 217.02
+    y: -3.5118778
+    surface: 2
+    sharp: 0
+  - x: 223.02
+    y: -3.4762266
+    surface: 2
+    sharp: 0
+  - x: 229.02
+    y: -3.4762266
+    surface: 2
+    sharp: 0
+  props:
+  - propId: rock_spiky
+    x: 31
+    yOffset: 0
+    snapToGround: 1
+    rotation: 0
+    scale: 0.9
+    z: 0
+    decorative: 0
+    alignToSlope: 0
+  - propId: rock_spiky
+    x: 79.009995
+    yOffset: 0
+    snapToGround: 1
+    rotation: 0
+    scale: 0.8
+    z: 0
+    decorative: 0
+    alignToSlope: 0
+  - propId: rock_spiky
+    x: 129.01
+    yOffset: 0
+    snapToGround: 1
+    rotation: 0
+    scale: 0.9
+    z: 0
+    decorative: 0
+    alignToSlope: 0
+  - propId: barrel
+    x: 165.01999
+    yOffset: 0
+    snapToGround: 1
+    rotation: 0
+    scale: 1
+    z: 0
+    decorative: 0
+    alignToSlope: 0
+  - propId: rock_spiky
+    x: 193.02
+    yOffset: 0
+    snapToGround: 1
+    rotation: 0
+    scale: 1
+    z: 0
+    decorative: 0
+    alignToSlope: 0
+  - propId: rock_spiky
+    x: 190.02
+    yOffset: 0
+    snapToGround: 1
+    rotation: 0
+    scale: 0.9
+    z: 0
+    decorative: 0
+    alignToSlope: 0
+  coins:
+  - x: 18
+    height: 1.2
+  - x: 21
+    height: 1.2
+  - x: 24
+    height: 1.2
+  - x: 35.8
+    height: 1.5562305
+  - x: 39.4
+    height: 2.4562306
+  - x: 43
+    height: 2.8
+  - x: 46.6
+    height: 2.4562306
+  - x: 50.2
+    height: 1.5562307
+  - x: 61.2
+    height: 2.0506577
+  - x: 63.6
+    height: 3.750658
+  - x: 66
+    height: 4.4
+  - x: 68.4
+    height: 3.7506578
+  - x: 70.8
+    height: 2.050658
+  - x: 126.009995
+    height: 1.8
+  - x: 128.51
+    height: 1.8
+  - x: 131.01
+    height: 1.8
+  - x: 144.26
+    height: 2.0352762
+  - x: 146.76
+    height: 3.828427
+  - x: 149.26
+    height: 4.8637033
+  - x: 151.76
+    height: 4.8637033
+  - x: 154.26
+    height: 3.828427
+  - x: 156.76
+    height: 2.0352757
+  - x: 168.85333
+    height: 1.5176381
+  - x: 172.52
+    height: 2.4142137
+  - x: 176.18668
+    height: 2.9318516
+  - x: 179.85333
+    height: 2.9318516
+  - x: 183.52
+    height: 2.4142137
+  - x: 187.18668
+    height: 1.5176378
+  bonusFirstCompletionCoins: 0

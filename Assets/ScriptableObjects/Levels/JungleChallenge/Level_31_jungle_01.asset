@@ -1,0 +1,157 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d9b3bd09c8dcade408da42b1629c0553, type: 3}
+  m_Name: Level_31_jungle_01
+  m_EditorClassIdentifier: Assembly-CSharp::MudRider.Level.LevelData
+  id: jungle_01
+  levelNumber: 31
+  displayName: Canopy Path
+  description: Coming soon in the next update.
+  worldId: jungle_challenge
+  difficulty: 1
+  isAvailable: 0
+  targetTime: 48
+  threeStarCoinRequirement: 0
+  startX: 4
+  finishX: 130.00002
+  checkpointX: 81.50001
+  terrain:
+  - x: 0
+    y: 0
+    surface: 0
+    sharp: 0
+  - x: 14
+    y: 0
+    surface: 8
+    sharp: 0
+  - x: 21
+    y: 0.058910683
+    surface: 8
+    sharp: 0
+  - x: 28
+    y: 0.058910683
+    surface: 8
+    sharp: 0
+  - x: 31
+    y: 0.8589107
+    surface: 8
+    sharp: 0
+  - x: 34
+    y: 0.058910668
+    surface: 8
+    sharp: 0
+  - x: 37
+    y: 0.8589107
+    surface: 8
+    sharp: 0
+  - x: 40
+    y: 0.058910668
+    surface: 8
+    sharp: 0
+  - x: 43
+    y: 0.8589107
+    surface: 8
+    sharp: 0
+  - x: 46
+    y: 0.058910668
+    surface: 1
+    sharp: 0
+  - x: 52
+    y: -0.004134856
+    surface: 1
+    sharp: 0
+  - x: 58
+    y: -0.004134856
+    surface: 8
+    sharp: 0
+  - x: 64
+    y: -0.004134856
+    surface: 8
+    sharp: 0
+  - x: 68.8
+    y: 0.74586517
+    surface: 8
+    sharp: 0
+  - x: 75.200005
+    y: 2.245865
+    surface: 8
+    sharp: 0
+  - x: 80.00001
+    y: 2.995865
+    surface: 3
+    sharp: 0
+  - x: 88.00001
+    y: 2.995865
+    surface: 8
+    sharp: 0
+  - x: 92.80001
+    y: 2.245865
+    surface: 8
+    sharp: 0
+  - x: 99.20001
+    y: 0.7458651
+    surface: 8
+    sharp: 0
+  - x: 104.000015
+    y: -0.0041348934
+    surface: 8
+    sharp: 0
+  - x: 112.000015
+    y: 1.9958651
+    surface: 8
+    sharp: 0
+  - x: 120.000015
+    y: -0.0041348934
+    surface: 8
+    sharp: 0
+  - x: 126.000015
+    y: -0.017813006
+    surface: 8
+    sharp: 0
+  - x: 132.00002
+    y: 0.025720337
+    surface: 8
+    sharp: 0
+  - x: 138.00002
+    y: 0.025720337
+    surface: 8
+    sharp: 0
+  props:
+  - propId: log_large
+    x: 61
+    yOffset: 0
+    snapToGround: 1
+    rotation: 0
+    scale: 1
+    z: 0
+    decorative: 0
+    alignToSlope: 0
+  coins:
+  - x: 20
+    height: 1.2
+  - x: 23
+    height: 1.2
+  - x: 26
+    height: 1.2
+  - x: 28
+    height: 1.5
+  - x: 34
+    height: 1.5
+  - x: 40
+    height: 1.5
+  - x: 82.00001
+    height: 1.2
+  - x: 84.50001
+    height: 1.2
+  - x: 87.00001
+    height: 1.2
+  bonusFirstCompletionCoins: 0

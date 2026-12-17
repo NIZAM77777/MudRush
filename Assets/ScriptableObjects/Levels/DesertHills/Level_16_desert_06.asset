@@ -1,0 +1,263 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d9b3bd09c8dcade408da42b1629c0553, type: 3}
+  m_Name: Level_16_desert_06
+  m_EditorClassIdentifier: Assembly-CSharp::MudRider.Level.LevelData
+  id: desert_06
+  levelNumber: 16
+  displayName: Barrel Run
+  description: Loose barrels roll when you hit them. Push through or bunny-hop over.
+  worldId: desert_hills
+  difficulty: 3
+  isAvailable: 1
+  targetTime: 58
+  threeStarCoinRequirement: 0
+  startX: 4
+  finishX: 184.01
+  checkpointX: 97.5
+  terrain:
+  - x: 0
+    y: 0
+    surface: 0
+    sharp: 0
+  - x: 14
+    y: 0
+    surface: 2
+    sharp: 0
+  - x: 20
+    y: -0.0462426
+    surface: 2
+    sharp: 0
+  - x: 26
+    y: -0.0462426
+    surface: 2
+    sharp: 0
+  - x: 34
+    y: -0.0462426
+    surface: 2
+    sharp: 0
+  - x: 43
+    y: 2.3537574
+    surface: 2
+    sharp: 0
+  - x: 52
+    y: -0.046242714
+    surface: 2
+    sharp: 0
+  - x: 57
+    y: -0.11777454
+    surface: 2
+    sharp: 0
+  - x: 62
+    y: -0.11777454
+    surface: 3
+    sharp: 0
+  - x: 67
+    y: -0.03990992
+    surface: 3
+    sharp: 0
+  - x: 72
+    y: -0.03990992
+    surface: 2
+    sharp: 0
+  - x: 76
+    y: 1.26009
+    surface: 2
+    sharp: 0
+  - x: 80
+    y: -0.03990996
+    surface: 2
+    sharp: 0
+  - x: 84
+    y: 1.26009
+    surface: 2
+    sharp: 0
+  - x: 88
+    y: -0.03990996
+    surface: 2
+    sharp: 0
+  - x: 92
+    y: 1.26009
+    surface: 2
+    sharp: 0
+  - x: 96
+    y: -0.03990996
+    surface: 2
+    sharp: 0
+  - x: 104
+    y: -0.03990996
+    surface: 2
+    sharp: 0
+  - x: 108.8
+    y: 0.96009004
+    surface: 2
+    sharp: 0
+  - x: 115.200005
+    y: 2.9600902
+    surface: 2
+    sharp: 0
+  - x: 120.00001
+    y: 3.9600902
+    surface: 2
+    sharp: 0
+  - x: 128
+    y: 3.9600902
+    surface: 2
+    sharp: 0
+  - x: 135
+    y: 5.22009
+    surface: 2
+    sharp: 0
+  - x: 138
+    y: 5.76009
+    surface: 2
+    sharp: 1
+  - x: 138.01
+    y: 5.76009
+    surface: 99
+    sharp: 1
+  - x: 146.01
+    y: 3.96009
+    surface: 2
+    sharp: 1
+  - x: 150.01
+    y: 3.66009
+    surface: 2
+    sharp: 0
+  - x: 158.01
+    y: 3.66009
+    surface: 2
+    sharp: 0
+  - x: 166.01
+    y: 5.66009
+    surface: 2
+    sharp: 0
+  - x: 174.01
+    y: 3.66009
+    surface: 2
+    sharp: 0
+  - x: 180.01
+    y: 3.6628304
+    surface: 2
+    sharp: 0
+  - x: 186.01
+    y: 3.6340399
+    surface: 2
+    sharp: 0
+  - x: 192.01
+    y: 3.6340399
+    surface: 2
+    sharp: 0
+  props:
+  - propId: barrel
+    x: 31
+    yOffset: 0
+    snapToGround: 1
+    rotation: 0
+    scale: 1
+    z: 0
+    decorative: 0
+    alignToSlope: 0
+  - propId: tire_stack
+    x: 58
+    yOffset: 0
+    snapToGround: 1
+    rotation: 0
+    scale: 1
+    z: 0
+    decorative: 0
+    alignToSlope: 0
+  - propId: barrel
+    x: 54
+    yOffset: 0
+    snapToGround: 1
+    rotation: 0
+    scale: 1
+    z: 0
+    decorative: 0
+    alignToSlope: 0
+  - propId: barrel
+    x: 101
+    yOffset: 0
+    snapToGround: 1
+    rotation: 0
+    scale: 1
+    z: 0
+    decorative: 0
+    alignToSlope: 0
+  - propId: barrel
+    x: 98.5
+    yOffset: 0
+    snapToGround: 1
+    rotation: 0
+    scale: 1
+    z: 0
+    decorative: 0
+    alignToSlope: 0
+  - propId: tire_stack
+    x: 124
+    yOffset: 0
+    snapToGround: 1
+    rotation: 0
+    scale: 1
+    z: 0
+    decorative: 0
+    alignToSlope: 0
+  - propId: barrel
+    x: 156.01
+    yOffset: 0
+    snapToGround: 1
+    rotation: 0
+    scale: 1
+    z: 0
+    decorative: 0
+    alignToSlope: 0
+  coins:
+  - x: 18
+    height: 1.2
+  - x: 21
+    height: 1.2
+  - x: 24
+    height: 1.2
+  - x: 35.8
+    height: 1.4944272
+  - x: 39.4
+    height: 2.2944274
+  - x: 43
+    height: 2.6
+  - x: 46.6
+    height: 2.2944272
+  - x: 50.2
+    height: 1.4944272
+  - x: 76
+    height: 2
+  - x: 84
+    height: 2
+  - x: 92
+    height: 2
+  - x: 122
+    height: 1.8
+  - x: 124.5
+    height: 1.8
+  - x: 127
+    height: 1.8
+  - x: 137.1
+    height: 1.9888544
+  - x: 139.3
+    height: 3.5888546
+  - x: 141.5
+    height: 4.2
+  - x: 143.7
+    height: 3.5888546
+  - x: 145.9
+    height: 1.9888545
+  bonusFirstCompletionCoins: 0

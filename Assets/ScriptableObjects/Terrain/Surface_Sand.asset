@@ -1,0 +1,28 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 116d1140122f2ff4f8d615010a1ec2fc, type: 3}
+  m_Name: Surface_Sand
+  m_EditorClassIdentifier: Assembly-CSharp::MudRider.Terrain.TerrainSurfaceDefinition
+  surfaceType: 2
+  displayName: Sand
+  gripMultiplier: 0.8
+  accelerationMultiplier: 0.78
+  rollingResistance: 1.6
+  wheelSpinFactor: 0.6
+  physicsMaterial: {fileID: 6200000, guid: 6aeca8e0d3223ec4db6f68cd64af690b, type: 2}
+  topMaterial: {fileID: 2100000, guid: 4ce483852c8ba9b4da38d513a54f4c82, type: 2}
+  sideMaterial: {fileID: 2100000, guid: 624a659019a9ceb42a427c43725828a2, type: 2}
+  particleColor: {r: 0.86, g: 0.72, b: 0.48, a: 1}
+  particleRate: 36
+  particleEffectId: sand
+  rollingLoop: {fileID: 8300000, guid: d8db41e784aa2dd4a809baea4739fdd4, type: 3}
+  enterSound: {fileID: 0}

@@ -1,0 +1,244 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d9b3bd09c8dcade408da42b1629c0553, type: 3}
+  m_Name: Level_06_forest_06
+  m_EditorClassIdentifier: Assembly-CSharp::MudRider.Level.LevelData
+  id: forest_06
+  levelNumber: 6
+  displayName: Swamp Run
+  description: Mud, pools and more mud. Momentum is everything out here.
+  worldId: muddy_forest
+  difficulty: 3
+  isAvailable: 1
+  targetTime: 58
+  threeStarCoinRequirement: 0
+  startX: 4
+  finishX: 224.99998
+  checkpointX: 114
+  terrain:
+  - x: 0
+    y: 0
+    surface: 0
+    sharp: 0
+  - x: 14
+    y: 0
+    surface: 0
+    sharp: 0
+  - x: 20
+    y: -0.11900203
+    surface: 0
+    sharp: 0
+  - x: 26
+    y: -0.11900203
+    surface: 1
+    sharp: 0
+  - x: 31.5
+    y: -0.03506226
+    surface: 1
+    sharp: 0
+  - x: 37
+    y: 0.03708767
+    surface: 1
+    sharp: 0
+  - x: 42.5
+    y: -0.026289962
+    surface: 1
+    sharp: 0
+  - x: 48
+    y: -0.026289962
+    surface: 0
+    sharp: 0
+  - x: 56
+    y: 2.3737102
+    surface: 0
+    sharp: 0
+  - x: 64
+    y: -0.02628994
+    surface: 0
+    sharp: 0
+  - x: 67
+    y: -0.62628996
+    surface: 5
+    sharp: 0
+  - x: 79
+    y: -0.62628996
+    surface: 5
+    sharp: 0
+  - x: 79.5
+    y: -0.72629
+    surface: 0
+    sharp: 0
+  - x: 82.5
+    y: -0.02629
+    surface: 1
+    sharp: 0
+  - x: 87.5
+    y: -0.15723354
+    surface: 1
+    sharp: 0
+  - x: 92.5
+    y: -0.15723354
+    surface: 1
+    sharp: 0
+  - x: 102.5
+    y: 3.2427666
+    surface: 1
+    sharp: 0
+  - x: 112.5
+    y: -0.15723348
+    surface: 0
+    sharp: 0
+  - x: 118.5
+    y: -0.15723348
+    surface: 0
+    sharp: 0
+  - x: 121.5
+    y: -0.8772335
+    surface: 5
+    sharp: 0
+  - x: 137.5
+    y: -0.8772335
+    surface: 5
+    sharp: 0
+  - x: 138
+    y: -0.9972335
+    surface: 0
+    sharp: 0
+  - x: 141
+    y: -0.15723348
+    surface: 1
+    sharp: 0
+  - x: 147
+    y: -0.21882302
+    surface: 1
+    sharp: 0
+  - x: 153
+    y: -0.2388156
+    surface: 1
+    sharp: 0
+  - x: 159
+    y: -0.2388156
+    surface: 0
+    sharp: 0
+  - x: 164.4
+    y: 0.7611844
+    surface: 0
+    sharp: 0
+  - x: 171.59999
+    y: 2.7611845
+    surface: 0
+    sharp: 0
+  - x: 176.99998
+    y: 3.7611845
+    surface: 0
+    sharp: 0
+  - x: 182.99998
+    y: 3.7611845
+    surface: 0
+    sharp: 0
+  - x: 187.19998
+    y: 3.0111845
+    surface: 0
+    sharp: 0
+  - x: 192.79999
+    y: 1.5111845
+    surface: 0
+    sharp: 0
+  - x: 196.99998
+    y: 0.76118445
+    surface: 1
+    sharp: 0
+  - x: 201.99998
+    y: 0.78532934
+    surface: 1
+    sharp: 0
+  - x: 206.99998
+    y: 0.78532934
+    surface: 0
+    sharp: 0
+  - x: 214.99998
+    y: 0.78532934
+    surface: 0
+    sharp: 0
+  - x: 220.99998
+    y: 0.7444813
+    surface: 0
+    sharp: 0
+  - x: 226.99998
+    y: 0.7306134
+    surface: 0
+    sharp: 0
+  - x: 232.99998
+    y: 0.7306134
+    surface: 0
+    sharp: 0
+  props:
+  - propId: rock_small
+    x: 116.5
+    yOffset: 0
+    snapToGround: 1
+    rotation: 0
+    scale: 1
+    z: 0
+    decorative: 0
+    alignToSlope: 0
+  - propId: log_small
+    x: 153
+    yOffset: 0
+    snapToGround: 1
+    rotation: 0
+    scale: 1
+    z: 0
+    decorative: 0
+    alignToSlope: 0
+  coins:
+  - x: 18
+    height: 1.2
+  - x: 21
+    height: 1.2
+  - x: 24
+    height: 1.2
+  - x: 30
+    height: 1
+  - x: 34
+    height: 1
+  - x: 38
+    height: 1
+  - x: 42
+    height: 1
+  - x: 94.166664
+    height: 1.5694019
+  - x: 97.5
+    height: 2.555635
+  - x: 100.833336
+    height: 3.1250367
+  - x: 104.166664
+    height: 3.1250367
+  - x: 107.5
+    height: 2.555635
+  - x: 110.833336
+    height: 1.5694016
+  - x: 125
+    height: 1.6
+  - x: 129
+    height: 1.6
+  - x: 133
+    height: 1.6
+  - x: 137
+    height: 1.6
+  - x: 177.99998
+    height: 1.2
+  - x: 180.49998
+    height: 1.2
+  - x: 182.99998
+    height: 1.2
+  bonusFirstCompletionCoins: 0

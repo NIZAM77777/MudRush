@@ -24,6 +24,13 @@ namespace MudRider.UI
             if (settingsPanel != null) settingsPanel.Hide(true);
         }
 
+        public bool SettingsOpen => settingsPanel != null && settingsPanel.IsVisible;
+
+        public void CloseSettings()
+        {
+            if (settingsPanel != null) settingsPanel.Hide();
+        }
+
         protected override void OnShown()
         {
             if (settingsPanel != null) settingsPanel.Hide(true);

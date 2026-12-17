@@ -1,0 +1,28 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 116d1140122f2ff4f8d615010a1ec2fc, type: 3}
+  m_Name: Surface_Water
+  m_EditorClassIdentifier: Assembly-CSharp::MudRider.Terrain.TerrainSurfaceDefinition
+  surfaceType: 5
+  displayName: Water
+  gripMultiplier: 0.5
+  accelerationMultiplier: 0.6
+  rollingResistance: 3.5
+  wheelSpinFactor: 0.7
+  physicsMaterial: {fileID: 6200000, guid: 731f94cba29d2f149a771b071cc91e73, type: 2}
+  topMaterial: {fileID: 2100000, guid: be38a81db40f59e4181462d3793b60b8, type: 2}
+  sideMaterial: {fileID: 2100000, guid: 8872771ed3eb80549b1f8648b0f2f1db, type: 2}
+  particleColor: {r: 0.7, g: 0.85, b: 0.95, a: 1}
+  particleRate: 40
+  particleEffectId: splash
+  rollingLoop: {fileID: 8300000, guid: d8db41e784aa2dd4a809baea4739fdd4, type: 3}
+  enterSound: {fileID: 8300000, guid: f838fe51804c74446ad332c66f98829d, type: 3}

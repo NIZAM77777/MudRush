@@ -1,0 +1,109 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fb9f1d62a90cb6344b20ea027c5d4a12, type: 3}
+  m_Name: World_MuddyForest
+  m_EditorClassIdentifier: Assembly-CSharp::MudRider.World.WorldData
+  id: muddy_forest
+  displayName: Muddy Forest
+  description: Mud, roots and rickety bridges deep in the woods.
+  theme: 0
+  sortOrder: 0
+  comingSoon: 0
+  unlockedByDefault: 1
+  starsToUnlock: 0
+  requiresWorldCompleted: 
+  levels:
+  - {fileID: 11400000, guid: 710fd6a8937d4f241bc316e331752088, type: 2}
+  - {fileID: 11400000, guid: 974195d19c61fb54c9f7557c63b830d5, type: 2}
+  - {fileID: 11400000, guid: 95d0d7edeca0ed245b630d0a3380fcd2, type: 2}
+  - {fileID: 11400000, guid: 3428281d3b452f640a6aa9e900637630, type: 2}
+  - {fileID: 11400000, guid: 67fb51ecfb3e6f84e97078b0bd1d8fa5, type: 2}
+  - {fileID: 11400000, guid: 39a6176aaf6643047bba315d50f1bf66, type: 2}
+  - {fileID: 11400000, guid: 4246bb0cdb700d34da3dfcab8df06332, type: 2}
+  - {fileID: 11400000, guid: a45418d6cbb067645bf86f8100422ed1, type: 2}
+  - {fileID: 11400000, guid: dd59d80c621633b479b0ad4e107e9313, type: 2}
+  - {fileID: 11400000, guid: df2c31fed5ccad74c84c3ff6a24077a0, type: 2}
+  artwork: {fileID: 21300000, guid: 1a1cc9fa640162944afc5373a74a1ac2, type: 3}
+  primaryColor: {r: 0.22, g: 0.42, b: 0.18, a: 1}
+  accentColor: {r: 0.55, g: 0.36, b: 0.18, a: 1}
+  skyTopColor: {r: 0.32, g: 0.52, b: 0.78, a: 1}
+  skyBottomColor: {r: 0.78, g: 0.86, b: 0.82, a: 1}
+  fogColor: {r: 0.62, g: 0.74, b: 0.7, a: 1}
+  fogStart: 30
+  fogEnd: 110
+  sunColor: {r: 1, g: 0.95, b: 0.82, a: 1}
+  sunIntensity: 1.25
+  sunRotation: {x: 42, y: -30, z: 0}
+  ambientColor: {r: 0.48, g: 0.55, b: 0.5, a: 1}
+  skyMaterial: {fileID: 0}
+  waterMaterial: {fileID: 2100000, guid: abe7731c2743e2b48beb22f9b43697b0, type: 2}
+  surfaceMaterials:
+  - surface: 0
+    topMaterial: {fileID: 2100000, guid: fd754113fe97e7f468223bfab19d40ad, type: 2}
+    sideMaterial: {fileID: 2100000, guid: 2343edcbe32089b489c4475c1ecd399a, type: 2}
+  parallaxLayers: []
+  decorations:
+  - propId: tree_pine
+    spacing: 9
+    zMin: 5
+    zMax: 11
+    scaleMin: 0.9
+    scaleMax: 1.4
+    allowedSurfaces: 
+    maxSlope: 35
+    foreground: 0
+  - propId: tree_pine_tall
+    spacing: 16
+    zMin: 9
+    zMax: 14
+    scaleMin: 0.9
+    scaleMax: 1.2
+    allowedSurfaces: 
+    maxSlope: 35
+    foreground: 0
+  - propId: tree_round
+    spacing: 14
+    zMin: 4
+    zMax: 9
+    scaleMin: 0.8
+    scaleMax: 1.2
+    allowedSurfaces: 
+    maxSlope: 35
+    foreground: 0
+  - propId: bush
+    spacing: 7
+    zMin: 2.2
+    zMax: 4
+    scaleMin: 0.7
+    scaleMax: 1.3
+    allowedSurfaces: 
+    maxSlope: 40
+    foreground: 0
+  - propId: bush
+    spacing: 15
+    zMin: 2.5
+    zMax: 3.5
+    scaleMin: 0.6
+    scaleMax: 1
+    allowedSurfaces: 
+    maxSlope: 40
+    foreground: 1
+  - propId: fern
+    spacing: 11
+    zMin: 2
+    zMax: 3.5
+    scaleMin: 0.8
+    scaleMax: 1.2
+    allowedSurfaces: 
+    maxSlope: 45
+    foreground: 0
+  gameplayMusic: {fileID: 8300000, guid: 47f5794f9da7350468c93e0ffc85a2cd, type: 3}

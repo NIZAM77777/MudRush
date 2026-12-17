@@ -1,0 +1,198 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d9b3bd09c8dcade408da42b1629c0553, type: 3}
+  m_Name: Level_02_forest_02
+  m_EditorClassIdentifier: Assembly-CSharp::MudRider.Level.LevelData
+  id: forest_02
+  levelNumber: 2
+  displayName: First Mud
+  description: Mud slows you down and spins the rear wheel. Keep the throttle steady.
+  worldId: muddy_forest
+  difficulty: 1
+  isAvailable: 1
+  targetTime: 38
+  threeStarCoinRequirement: 0
+  startX: 4
+  finishX: 174
+  checkpointX: -1
+  terrain:
+  - x: 0
+    y: 0
+    surface: 0
+    sharp: 0
+  - x: 14
+    y: 0
+    surface: 0
+    sharp: 0
+  - x: 19.333334
+    y: -0.14591241
+    surface: 0
+    sharp: 0
+  - x: 24.666668
+    y: -0.072105095
+    surface: 0
+    sharp: 0
+  - x: 30.000002
+    y: -0.072105095
+    surface: 0
+    sharp: 0
+  - x: 40
+    y: 2.327895
+    surface: 0
+    sharp: 0
+  - x: 50
+    y: -0.07210517
+    surface: 0
+    sharp: 0
+  - x: 58
+    y: -0.07210517
+    surface: 1
+    sharp: 0
+  - x: 64
+    y: -0.15914562
+    surface: 1
+    sharp: 0
+  - x: 70
+    y: -0.1932776
+    surface: 1
+    sharp: 0
+  - x: 76
+    y: -0.1932776
+    surface: 0
+    sharp: 0
+  - x: 81
+    y: -0.26600403
+    surface: 0
+    sharp: 0
+  - x: 86
+    y: -0.26600403
+    surface: 0
+    sharp: 0
+  - x: 95
+    y: 1.7339959
+    surface: 0
+    sharp: 0
+  - x: 104
+    y: -0.2660041
+    surface: 0
+    sharp: 0
+  - x: 110
+    y: -0.20706576
+    surface: 0
+    sharp: 0
+  - x: 116
+    y: -0.20706576
+    surface: 0
+    sharp: 0
+  - x: 120.8
+    y: 0.54293424
+    surface: 0
+    sharp: 0
+  - x: 127.200005
+    y: 2.0429342
+    surface: 0
+    sharp: 0
+  - x: 132
+    y: 2.7929342
+    surface: 0
+    sharp: 0
+  - x: 140
+    y: 2.7929342
+    surface: 0
+    sharp: 0
+  - x: 144.8
+    y: 2.0429342
+    surface: 0
+    sharp: 0
+  - x: 151.2
+    y: 0.5429342
+    surface: 0
+    sharp: 0
+  - x: 156
+    y: -0.20706582
+    surface: 0
+    sharp: 0
+  - x: 164
+    y: -0.20706582
+    surface: 0
+    sharp: 0
+  - x: 170
+    y: -0.1962848
+    surface: 0
+    sharp: 0
+  - x: 176
+    y: -0.1848861
+    surface: 0
+    sharp: 0
+  - x: 182
+    y: -0.1848861
+    surface: 0
+    sharp: 0
+  props:
+  - propId: log_small
+    x: 83
+    yOffset: 0
+    snapToGround: 1
+    rotation: 0
+    scale: 1
+    z: 0
+    decorative: 0
+    alignToSlope: 0
+  - propId: log_small
+    x: 112
+    yOffset: 0
+    snapToGround: 1
+    rotation: 0
+    scale: 1
+    z: 0
+    decorative: 0
+    alignToSlope: 0
+  coins:
+  - x: 20.000002
+    height: 1.2
+  - x: 23.000002
+    height: 1.2
+  - x: 26.000002
+    height: 1.2
+  - x: 32
+    height: 1.4635255
+  - x: 36
+    height: 2.2135255
+  - x: 40
+    height: 2.5
+  - x: 44
+    height: 2.2135255
+  - x: 48
+    height: 1.4635255
+  - x: 61
+    height: 1
+  - x: 64.5
+    height: 1
+  - x: 68
+    height: 1
+  - x: 71.5
+    height: 1
+  - x: 106
+    height: 1.6
+  - x: 108.5
+    height: 1.6
+  - x: 111
+    height: 1.6
+  - x: 113.5
+    height: 1.6
+  - x: 134
+    height: 1.2
+  - x: 136.5
+    height: 1.2
+  - x: 139
+    height: 1.2
+  bonusFirstCompletionCoins: 0

@@ -1,0 +1,55 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 63940e73e6f8ccd4db857e3c12bf530f, type: 3}
+  m_Name: Bike_DirtPro
+  m_EditorClassIdentifier: Assembly-CSharp::MudRider.Bike.BikeSpecification
+  id: dirt_pro
+  displayName: Dirt Pro
+  description: A competition motocross bike. Quicker, stiffer and more responsive
+    in the air.
+  sortOrder: 1
+  unlockedByDefault: 0
+  priceCoins: 1800
+  starsRequired: 12
+  visualPrefab: {fileID: 5186536122548374815, guid: d88f293e01d86c04e9e9ac6e1b432a15, type: 3}
+  bodyColor: {r: 0.12, g: 0.55, b: 0.85, a: 1}
+  accentColor: {r: 0.95, g: 0.85, b: 0.15, a: 1}
+  riderColor: {r: 0.9, g: 0.2, b: 0.2, a: 1}
+  wheelRadius: 0.38
+  rearWheelOffset: {x: -0.72, y: -0.32}
+  frontWheelOffset: {x: 0.78, y: -0.32}
+  centerOfMassOffset: {x: -0.02, y: -0.1}
+  chassisMass: 34
+  wheelMass: 3.8
+  gravityScale: 1
+  motorTorque: 1100
+  maxWheelSpeed: 2500
+  brakeTorque: 1600
+  wheelAngularDrag: 0.55
+  suspensionFrequency: 4.8
+  suspensionDamping: 0.68
+  grip: 1.25
+  groundLeanTorque: 340
+  airControlTorque: 600
+  maxAngularVelocity: 280
+  airAutoLevelStrength: 0.5
+  landingImpactThreshold: 17.5
+  engineUpgradeStep: 0.07
+  speedUpgradeStep: 0.06
+  suspensionUpgradeStep: 0.06
+  gripUpgradeStep: 0.06
+  brakeUpgradeStep: 0.08
+  ratingAcceleration: 0.6
+  ratingSpeed: 0.6
+  ratingSuspension: 0.6
+  ratingGrip: 0.55
+  ratingBrakes: 0.6

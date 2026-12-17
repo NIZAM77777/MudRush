@@ -1,0 +1,59 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 53b48ff4fa7bca949b0c8f5aefacf93f, type: 3}
+  m_Name: UITheme
+  m_EditorClassIdentifier: Assembly-CSharp::MudRider.UI.UITheme
+  background: {r: 0.07, g: 0.11, b: 0.07, a: 1}
+  panel: {r: 0.12, g: 0.18, b: 0.11, a: 0.96}
+  panelLight: {r: 0.18, g: 0.26, b: 0.16, a: 1}
+  primary: {r: 0.96, g: 0.55, b: 0.11, a: 1}
+  primaryDark: {r: 0.75, g: 0.38, b: 0.05, a: 1}
+  secondary: {r: 0.98, g: 0.82, b: 0.2, a: 1}
+  success: {r: 0.45, g: 0.78, b: 0.3, a: 1}
+  danger: {r: 0.86, g: 0.25, b: 0.2, a: 1}
+  text: {r: 0.97, g: 0.96, b: 0.9, a: 1}
+  textMuted: {r: 0.7, g: 0.72, b: 0.62, a: 1}
+  locked: {r: 0.35, g: 0.38, b: 0.33, a: 1}
+  starOn: {r: 1, g: 0.85, b: 0.2, a: 1}
+  starOff: {r: 0.25, g: 0.28, b: 0.24, a: 1}
+  coin: {r: 1, g: 0.8, b: 0.15, a: 1}
+  titleFont: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  bodyFont: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  roundedRect: {fileID: 21300000, guid: ca1db155a0aa5544fb41f101b86f58e7, type: 3}
+  roundedRectSmall: {fileID: 21300000, guid: 975795124f676b64bacb68a494313612, type: 3}
+  circle: {fileID: 21300000, guid: 27f89091c0b50f54bb1d56cdde9b315e, type: 3}
+  coinIcon: {fileID: 21300000, guid: 092af43e989b0a14b998b158941c8af2, type: 3}
+  starIcon: {fileID: 21300000, guid: f9f873063a86bb94788f6840d1e86cfd, type: 3}
+  lockIcon: {fileID: 21300000, guid: 3dac5670e164bf64e8e2e0505ae14101, type: 3}
+  playIcon: {fileID: 21300000, guid: ecda921c1e6c83f4ab25374fa67393c3, type: 3}
+  pauseIcon: {fileID: 21300000, guid: 22c33e500943d1440a5227cc7bdcbb29, type: 3}
+  restartIcon: {fileID: 21300000, guid: 6f9fe8c11eca26c4f965cdf69e1e4361, type: 3}
+  homeIcon: {fileID: 21300000, guid: b404aa60648ce9c488a993fe39816f1c, type: 3}
+  settingsIcon: {fileID: 21300000, guid: fb1410d000ee52648bfb1b33d0a91b62, type: 3}
+  garageIcon: {fileID: 21300000, guid: fdde752e2cdab304c8c1848de5325ea0, type: 3}
+  giftIcon: {fileID: 21300000, guid: a91c4e2320a4a754ca56d4e3021263d6, type: 3}
+  arrowLeftIcon: {fileID: 21300000, guid: 4155b9c22e8332f438b85d7b686bda2c, type: 3}
+  arrowRightIcon: {fileID: 21300000, guid: e0044a79a21662947bcc2206aa6282b6, type: 3}
+  throttleIcon: {fileID: 21300000, guid: 69f065c1fac8c504aaf6f1911a27bb19, type: 3}
+  brakeIcon: {fileID: 21300000, guid: b8366406cf94e8d4db889296a99b1ae3, type: 3}
+  leanBackIcon: {fileID: 21300000, guid: 2c05da873ac24684bbaf34428a533a49, type: 3}
+  leanForwardIcon: {fileID: 21300000, guid: 73922eec0af2ea149a9fd04f1b0cddf5, type: 3}
+  clockIcon: {fileID: 21300000, guid: 8cf692dce40d8a3439b241b11f44a013, type: 3}
+  flagIcon: {fileID: 21300000, guid: 9fa5e1a78b1d76c43b206d7b2cb65a39, type: 3}
+  musicIcon: {fileID: 21300000, guid: ee88c34b96108ad4aaa7804a7d5fd464, type: 3}
+  soundIcon: {fileID: 21300000, guid: fd4220a21605aa242b04c6e03cc37d7c, type: 3}
+  logo: {fileID: 21300000, guid: cd0f4a72eefaa604fb9dcc3c658f147c, type: 3}
+  bikeIcon: {fileID: 21300000, guid: d42ba2f52fdc873478c9acb5d6f892d8, type: 3}
+  checkIcon: {fileID: 21300000, guid: 3df61ed3b847c0447841ed1fc693098c, type: 3}
+  closeIcon: {fileID: 21300000, guid: 1ff6a057a1fcf884fa3cde51fcd9ccb9, type: 3}
+  videoIcon: {fileID: 21300000, guid: 23684ae7a04dda74393a41b9fd4de744, type: 3}
+  trophyIcon: {fileID: 21300000, guid: 3f585bbfaa4649b4bbe64daebb88b5fb, type: 3}

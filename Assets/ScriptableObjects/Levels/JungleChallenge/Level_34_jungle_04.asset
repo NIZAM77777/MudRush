@@ -1,0 +1,185 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d9b3bd09c8dcade408da42b1629c0553, type: 3}
+  m_Name: Level_34_jungle_04
+  m_EditorClassIdentifier: Assembly-CSharp::MudRider.Level.LevelData
+  id: jungle_04
+  levelNumber: 34
+  displayName: Temple Steps
+  description: Coming soon in the next update.
+  worldId: jungle_challenge
+  difficulty: 2
+  isAvailable: 0
+  targetTime: 63
+  threeStarCoinRequirement: 0
+  startX: 4
+  finishX: 166.49998
+  checkpointX: 93
+  terrain:
+  - x: 0
+    y: 0
+    surface: 0
+    sharp: 0
+  - x: 14
+    y: 0
+    surface: 8
+    sharp: 0
+  - x: 21
+    y: -0.07090654
+    surface: 8
+    sharp: 0
+  - x: 28
+    y: -0.07090654
+    surface: 8
+    sharp: 0
+  - x: 31
+    y: 1.0290935
+    surface: 8
+    sharp: 0
+  - x: 34
+    y: -0.07090652
+    surface: 8
+    sharp: 0
+  - x: 37
+    y: 1.0290935
+    surface: 8
+    sharp: 0
+  - x: 40
+    y: -0.07090652
+    surface: 8
+    sharp: 0
+  - x: 43
+    y: 1.0290935
+    surface: 8
+    sharp: 0
+  - x: 46
+    y: -0.07090652
+    surface: 8
+    sharp: 0
+  - x: 49
+    y: 1.0290935
+    surface: 8
+    sharp: 0
+  - x: 52
+    y: -0.07090652
+    surface: 1
+    sharp: 0
+  - x: 58
+    y: -0.15790087
+    surface: 1
+    sharp: 0
+  - x: 64
+    y: -0.1658643
+    surface: 1
+    sharp: 0
+  - x: 70
+    y: -0.1658643
+    surface: 8
+    sharp: 0
+  - x: 73
+    y: -0.7658643
+    surface: 5
+    sharp: 0
+  - x: 88
+    y: -0.7658643
+    surface: 5
+    sharp: 0
+  - x: 88.5
+    y: -0.86586434
+    surface: 8
+    sharp: 0
+  - x: 91.5
+    y: -0.16586435
+    surface: 8
+    sharp: 0
+  - x: 97.5
+    y: -0.16586435
+    surface: 8
+    sharp: 0
+  - x: 103.2
+    y: 0.95913565
+    surface: 8
+    sharp: 0
+  - x: 110.799995
+    y: 3.2091355
+    surface: 8
+    sharp: 0
+  - x: 116.49999
+    y: 4.3341355
+    surface: 3
+    sharp: 0
+  - x: 124.49999
+    y: 4.3341355
+    surface: 8
+    sharp: 0
+  - x: 129.29999
+    y: 3.2841356
+    surface: 8
+    sharp: 0
+  - x: 135.69998
+    y: 1.1841357
+    surface: 8
+    sharp: 0
+  - x: 140.49998
+    y: 0.13413572
+    surface: 8
+    sharp: 0
+  - x: 148.49998
+    y: 2.1341357
+    surface: 8
+    sharp: 0
+  - x: 156.49998
+    y: 0.13413572
+    surface: 8
+    sharp: 0
+  - x: 162.49998
+    y: 0.14170194
+    surface: 8
+    sharp: 0
+  - x: 168.49998
+    y: 0.107180566
+    surface: 8
+    sharp: 0
+  - x: 174.49998
+    y: 0.107180566
+    surface: 8
+    sharp: 0
+  props:
+  - propId: log_large
+    x: 94.5
+    yOffset: 0
+    snapToGround: 1
+    rotation: 0
+    scale: 1
+    z: 0
+    decorative: 0
+    alignToSlope: 0
+  coins:
+  - x: 20
+    height: 1.2
+  - x: 23
+    height: 1.2
+  - x: 26
+    height: 1.2
+  - x: 34
+    height: 1.5
+  - x: 40
+    height: 1.5
+  - x: 46
+    height: 1.5
+  - x: 118.49999
+    height: 1.2
+  - x: 120.99999
+    height: 1.2
+  - x: 123.49999
+    height: 1.2
+  bonusFirstCompletionCoins: 0

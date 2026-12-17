@@ -1,0 +1,149 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d9b3bd09c8dcade408da42b1629c0553, type: 3}
+  m_Name: Level_23_snow_03
+  m_EditorClassIdentifier: Assembly-CSharp::MudRider.Level.LevelData
+  id: snow_03
+  levelNumber: 23
+  displayName: Ice Bridge
+  description: Coming soon in the next update.
+  worldId: snow_mountain
+  difficulty: 2
+  isAvailable: 0
+  targetTime: 55
+  threeStarCoinRequirement: 0
+  startX: 4
+  finishX: 140
+  checkpointX: 67.5
+  terrain:
+  - x: 0
+    y: 0
+    surface: 0
+    sharp: 0
+  - x: 14
+    y: 0
+    surface: 7
+    sharp: 0
+  - x: 21
+    y: -0.0003935516
+    surface: 7
+    sharp: 0
+  - x: 28
+    y: -0.0003935516
+    surface: 7
+    sharp: 0
+  - x: 39
+    y: 2.7996066
+    surface: 7
+    sharp: 0
+  - x: 50
+    y: -0.00039362907
+    surface: 4
+    sharp: 0
+  - x: 55.333332
+    y: -0.014444053
+    surface: 4
+    sharp: 0
+  - x: 60.666664
+    y: 0.058035113
+    surface: 4
+    sharp: 0
+  - x: 66
+    y: 0.058035113
+    surface: 7
+    sharp: 0
+  - x: 74
+    y: 0.058035113
+    surface: 7
+    sharp: 0
+  - x: 79.4
+    y: 1.1080351
+    surface: 7
+    sharp: 0
+  - x: 86.6
+    y: 3.208035
+    surface: 7
+    sharp: 0
+  - x: 92
+    y: 4.2580347
+    surface: 7
+    sharp: 0
+  - x: 98
+    y: 4.2580347
+    surface: 7
+    sharp: 0
+  - x: 102.8
+    y: 3.2580347
+    surface: 7
+    sharp: 0
+  - x: 109.200005
+    y: 1.2580347
+    surface: 7
+    sharp: 0
+  - x: 114.00001
+    y: 0.2580347
+    surface: 7
+    sharp: 0
+  - x: 122.00001
+    y: 2.2580347
+    surface: 7
+    sharp: 0
+  - x: 130
+    y: 0.2580347
+    surface: 7
+    sharp: 0
+  - x: 136
+    y: 0.20982733
+    surface: 7
+    sharp: 0
+  - x: 142
+    y: 0.2153
+    surface: 7
+    sharp: 0
+  - x: 148
+    y: 0.2153
+    surface: 7
+    sharp: 0
+  props:
+  - propId: snow_rock
+    x: 71
+    yOffset: 0
+    snapToGround: 1
+    rotation: 0
+    scale: 1
+    z: 0
+    decorative: 0
+    alignToSlope: 0
+  coins:
+  - x: 20
+    height: 1.2
+  - x: 23
+    height: 1.2
+  - x: 26
+    height: 1.2
+  - x: 30.2
+    height: 1.5562305
+  - x: 34.6
+    height: 2.4562306
+  - x: 39
+    height: 2.8
+  - x: 43.4
+    height: 2.4562306
+  - x: 47.8
+    height: 1.5562307
+  - x: 93
+    height: 1.2
+  - x: 95.5
+    height: 1.2
+  - x: 98
+    height: 1.2
+  bonusFirstCompletionCoins: 0

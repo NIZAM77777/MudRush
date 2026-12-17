@@ -1,0 +1,149 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d9b3bd09c8dcade408da42b1629c0553, type: 3}
+  m_Name: Level_24_snow_04
+  m_EditorClassIdentifier: Assembly-CSharp::MudRider.Level.LevelData
+  id: snow_04
+  levelNumber: 24
+  displayName: Avalanche Run
+  description: Coming soon in the next update.
+  worldId: snow_mountain
+  difficulty: 2
+  isAvailable: 0
+  targetTime: 60
+  threeStarCoinRequirement: 0
+  startX: 4
+  finishX: 144
+  checkpointX: 70.5
+  terrain:
+  - x: 0
+    y: 0
+    surface: 0
+    sharp: 0
+  - x: 14
+    y: 0
+    surface: 7
+    sharp: 0
+  - x: 21
+    y: -0.14366597
+    surface: 7
+    sharp: 0
+  - x: 28
+    y: -0.14366597
+    surface: 7
+    sharp: 0
+  - x: 39.5
+    y: 2.856334
+    surface: 7
+    sharp: 0
+  - x: 51
+    y: -0.14366603
+    surface: 4
+    sharp: 0
+  - x: 57
+    y: -0.09903273
+    surface: 4
+    sharp: 0
+  - x: 63
+    y: -0.086755976
+    surface: 4
+    sharp: 0
+  - x: 69
+    y: -0.086755976
+    surface: 7
+    sharp: 0
+  - x: 77
+    y: -0.086755976
+    surface: 7
+    sharp: 0
+  - x: 82.7
+    y: 1.113244
+    surface: 7
+    sharp: 0
+  - x: 90.299995
+    y: 3.5132442
+    surface: 7
+    sharp: 0
+  - x: 95.99999
+    y: 4.7132444
+    surface: 7
+    sharp: 0
+  - x: 101.99999
+    y: 4.7132444
+    surface: 7
+    sharp: 0
+  - x: 106.799995
+    y: 3.5882444
+    surface: 7
+    sharp: 0
+  - x: 113.2
+    y: 1.3382444
+    surface: 7
+    sharp: 0
+  - x: 118
+    y: 0.21324444
+    surface: 7
+    sharp: 0
+  - x: 126
+    y: 2.2132444
+    surface: 7
+    sharp: 0
+  - x: 134
+    y: 0.21324444
+    surface: 7
+    sharp: 0
+  - x: 140
+    y: 0.18638135
+    surface: 7
+    sharp: 0
+  - x: 146
+    y: 0.13700259
+    surface: 7
+    sharp: 0
+  - x: 152
+    y: 0.13700259
+    surface: 7
+    sharp: 0
+  props:
+  - propId: snow_rock
+    x: 74
+    yOffset: 0
+    snapToGround: 1
+    rotation: 0
+    scale: 1
+    z: 0
+    decorative: 0
+    alignToSlope: 0
+  coins:
+  - x: 20
+    height: 1.2
+  - x: 23
+    height: 1.2
+  - x: 26
+    height: 1.2
+  - x: 30.3
+    height: 1.5562305
+  - x: 34.9
+    height: 2.4562306
+  - x: 39.5
+    height: 2.8
+  - x: 44.1
+    height: 2.4562306
+  - x: 48.7
+    height: 1.5562307
+  - x: 96.99999
+    height: 1.2
+  - x: 99.49999
+    height: 1.2
+  - x: 101.99999
+    height: 1.2
+  bonusFirstCompletionCoins: 0

@@ -140,8 +140,6 @@ namespace MudRider.EditorTools
         public TextMeshProUGUI Title(string name, Transform parent, string text, float size = 72f)
         {
             var t = Label(name, parent, text, size, Theme.text, TextAlignmentOptions.Center, true);
-            t.outlineWidth = 0.2f;
-            t.outlineColor = new Color32(20, 30, 20, 255);
             return t;
         }
 
@@ -372,6 +370,9 @@ namespace MudRider.EditorTools
             le.minWidth = width;
             le.preferredHeight = height;
             le.minHeight = height;
+            // Layout groups here do not control child sizes, so the rect itself must carry the size too.
+            var rt = c.GetComponent<RectTransform>();
+            if (rt != null) rt.sizeDelta = new Vector2(width, height);
             return le;
         }
 

@@ -1,0 +1,82 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fb9f1d62a90cb6344b20ea027c5d4a12, type: 3}
+  m_Name: World_JungleChallenge
+  m_EditorClassIdentifier: Assembly-CSharp::MudRider.World.WorldData
+  id: jungle_challenge
+  displayName: Jungle Challenge
+  description: Rapids, temple steps and tangled roots. Coming soon.
+  theme: 3
+  sortOrder: 3
+  comingSoon: 1
+  unlockedByDefault: 0
+  starsToUnlock: 60
+  requiresWorldCompleted: snow_mountain
+  levels:
+  - {fileID: 11400000, guid: 5861d9f09db8cab40ae3883cf9b84dbe, type: 2}
+  - {fileID: 11400000, guid: 526330ce3aa52de449d3ca7a817cd3a2, type: 2}
+  - {fileID: 11400000, guid: 23d3d686c028aab48b94eaf2d32ebbbb, type: 2}
+  - {fileID: 11400000, guid: c24f6481706c06147818a73813f1752f, type: 2}
+  - {fileID: 11400000, guid: 9b44d8dbfdc03a34d92532deec717b92, type: 2}
+  - {fileID: 11400000, guid: cd22e627c97e8684a8c38c601bb2f8f2, type: 2}
+  - {fileID: 11400000, guid: 7781d3fa6adce534bbbd9239a2bf1d9f, type: 2}
+  - {fileID: 11400000, guid: a989413b396e5d6469537f5bc276df2f, type: 2}
+  - {fileID: 11400000, guid: d0a48a64aac3c0a4dad15e27e14e7080, type: 2}
+  - {fileID: 11400000, guid: dd41019ea2abd484db2c7eafa41f87b9, type: 2}
+  artwork: {fileID: 21300000, guid: 852faf3a58ce911448f018ff96c408ed, type: 3}
+  primaryColor: {r: 0.15, g: 0.4, b: 0.2, a: 1}
+  accentColor: {r: 0.95, g: 0.6, b: 0.2, a: 1}
+  skyTopColor: {r: 0.25, g: 0.55, b: 0.62, a: 1}
+  skyBottomColor: {r: 0.8, g: 0.9, b: 0.72, a: 1}
+  fogColor: {r: 0.55, g: 0.72, b: 0.58, a: 1}
+  fogStart: 20
+  fogEnd: 90
+  sunColor: {r: 1, g: 0.97, b: 0.85, a: 1}
+  sunIntensity: 1.2
+  sunRotation: {x: 50, y: -25, z: 0}
+  ambientColor: {r: 0.42, g: 0.55, b: 0.45, a: 1}
+  skyMaterial: {fileID: 0}
+  waterMaterial: {fileID: 2100000, guid: be38a81db40f59e4181462d3793b60b8, type: 2}
+  surfaceMaterials:
+  - surface: 8
+    topMaterial: {fileID: 2100000, guid: 7ed1110eba3ef6a4db0ae518fa94ab42, type: 2}
+    sideMaterial: {fileID: 2100000, guid: 2343edcbe32089b489c4475c1ecd399a, type: 2}
+  parallaxLayers: []
+  decorations:
+  - propId: palm_tree
+    spacing: 10
+    zMin: 5
+    zMax: 12
+    scaleMin: 0.9
+    scaleMax: 1.4
+    allowedSurfaces: 
+    maxSlope: 35
+    foreground: 0
+  - propId: fern
+    spacing: 6
+    zMin: 2
+    zMax: 4
+    scaleMin: 0.8
+    scaleMax: 1.4
+    allowedSurfaces: 
+    maxSlope: 45
+    foreground: 0
+  - propId: tree_round
+    spacing: 14
+    zMin: 6
+    zMax: 10
+    scaleMin: 0.9
+    scaleMax: 1.3
+    allowedSurfaces: 
+    maxSlope: 35
+    foreground: 0
+  gameplayMusic: {fileID: 8300000, guid: 47f5794f9da7350468c93e0ffc85a2cd, type: 3}

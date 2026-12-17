@@ -109,6 +109,13 @@ namespace MudRider.Bike
             _airTime = 0f;
         }
 
+        /// <summary>Swaps the input source at runtime (used by the QA autopilot and demo mode).</summary>
+        public void SetInput(IBikeInput input)
+        {
+            _input = input;
+            if (_input != null) _input.Enabled = _active;
+        }
+
         public void SetActive(bool active)
         {
             _active = active;

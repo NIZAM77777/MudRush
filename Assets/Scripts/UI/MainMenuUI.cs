@@ -1,3 +1,4 @@
+using MudRider.Utilities;
 using MudRider.Ads;
 using MudRider.Audio;
 using MudRider.Core;
@@ -67,6 +68,14 @@ namespace MudRider.UI
             dailyRewardCloseButton?.onClick.AddListener(() => dailyRewardPanel?.SetActive(false));
             musicToggleButton?.onClick.AddListener(ToggleMusic);
             soundToggleButton?.onClick.AddListener(ToggleSound);
+        }
+
+        private void Update()
+        {
+            if (!BackInput.Pressed) return;
+            if (settingsPanel != null && settingsPanel.IsVisible) settingsPanel.Hide();
+            else if (dailyRewardPanel != null && dailyRewardPanel.activeSelf) dailyRewardPanel.SetActive(false);
+            else Application.Quit();
         }
 
         private void Start()

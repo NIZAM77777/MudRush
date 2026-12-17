@@ -49,9 +49,28 @@ namespace MudRider.EditorTools
             ApplyPhysics2D();
             ApplyQuality();
             ApplyAndroid();
+            ApplyDefines();
             ApplySceneList();
             AssetDatabase.SaveAssets();
             EditorHelpers.Log("Project settings applied.");
+        }
+
+        public const string AdMobDefine = "MUDRIDER_ADMOB";
+
+        /// <summary>Enables the AdMob code path only when the Google Mobile Ads plugin is present in the project.</summary>
+        public static void ApplyDefines()
+        {
+            bool hasPlugin = AssetDatabase.IsValidFolder("Assets/GoogleMobileAds");
+            foreach (var target in new[] { NamedBuildTarget.Android, NamedBuildTarget.Standalone })
+            {
+                PlayerSettings.GetScriptingDefineSymbols(target, out string[] current);
+                var set = new System.Collections.Generic.List<string>(current ?? new string[0]);
+                bool changed = false;
+                if (hasPlugin && !set.Contains(AdMobDefine)) { set.Add(AdMobDefine); changed = true; }
+                if (!hasPlugin && set.Remove(AdMobDefine)) changed = true;
+                if (changed) PlayerSettings.SetScriptingDefineSymbols(target, set.ToArray());
+            }
+            EditorHelpers.Log(hasPlugin ? "AdMob plugin detected: MUDRIDER_ADMOB enabled." : "AdMob plugin not present: MUDRIDER_ADMOB disabled (Mock ads).");
         }
 
         public static void ApplyIdentity()

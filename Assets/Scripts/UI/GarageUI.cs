@@ -1,3 +1,4 @@
+using MudRider.Utilities;
 using System.Collections.Generic;
 using MudRider.Audio;
 using MudRider.Bike;
@@ -61,6 +62,11 @@ namespace MudRider.UI
             prevBikeButton?.onClick.AddListener(() => Step(-1));
             nextBikeButton?.onClick.AddListener(() => Step(1));
             actionButton?.onClick.AddListener(PrimaryAction);
+        }
+
+        private void Update()
+        {
+            if (BackInput.Pressed && backButton != null && backButton.interactable) backButton.onClick.Invoke();
         }
 
         private void Start()
@@ -176,43 +182,6 @@ namespace MudRider.UI
             if (_garage.Upgrades.TryPurchase(bike, upgrade.category)) _audio.PlayPurchase();
             else _audio.PlayError();
             Refresh();
-        }
-    }
-
-    public class UpgradeRowView : MonoBehaviour
-    {
-        [SerializeField] private TextMeshProUGUI nameLabel;
-        [SerializeField] private TextMeshProUGUI levelLabel;
-        [SerializeField] private Image statFill;
-        [SerializeField] private Image[] pips;
-        [SerializeField] private Button buyButton;
-        [SerializeField] private TextMeshProUGUI costLabel;
-        [SerializeField] private Image buyBackground;
-        [SerializeField] private Color pipOn = new Color(0.98f, 0.82f, 0.2f);
-        [SerializeField] private Color pipOff = new Color(1f, 1f, 1f, 0.15f);
-        [SerializeField] private Color buyColor = new Color(0.96f, 0.55f, 0.11f);
-        [SerializeField] private Color disabledColor = new Color(0.35f, 0.38f, 0.33f);
-
-        public Button BuyButton => buyButton;
-        public UpgradeData Upgrade { get; set; }
-
-        public void Setup(UpgradeData upgrade, int level, int max, int cost, float rating, bool owned, bool affordable, bool maxed)
-        {
-            if (nameLabel != null) nameLabel.text = upgrade.displayName;
-            if (levelLabel != null) levelLabel.text = $"Lv {level}/{max}";
-            if (statFill != null) statFill.fillAmount = rating;
-            if (pips != null)
-            {
-                for (int i = 0; i < pips.Length; i++)
-                {
-                    if (pips[i] == null) continue;
-                    pips[i].gameObject.SetActive(i < max);
-                    pips[i].color = i < level ? pipOn : pipOff;
-                }
-            }
-            if (costLabel != null) costLabel.text = maxed ? "MAX" : (owned ? cost.ToString("N0") : "—");
-            if (buyBackground != null) buyBackground.color = affordable ? buyColor : disabledColor;
-            if (buyButton != null) buyButton.interactable = owned && !maxed;
         }
     }
 }

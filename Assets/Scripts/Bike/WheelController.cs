@@ -11,6 +11,9 @@ namespace MudRider.Bike
     [RequireComponent(typeof(Rigidbody2D), typeof(CircleCollider2D))]
     public class WheelController : MonoBehaviour
     {
+        /// <summary>Sign of WheelJoint2D.motorSpeed that rolls the wheel forward (clockwise).</summary>
+        public const float ForwardMotorSign = 1f;
+
         [SerializeField] private bool isDriveWheel;
         [SerializeField] private float groundedGraceTime = 0.08f;
 
@@ -168,7 +171,7 @@ namespace MudRider.Bike
                 if (allowReverse && isDriveWheel && IsGrounded && Mathf.Abs(_body.angularVelocity) < 60f)
                 {
                     // Standing still with brake held -> slow reverse so players can back out of ditches.
-                    _motor.motorSpeed = _maxMotorSpeed * 0.18f;
+                    _motor.motorSpeed = -ForwardMotorSign * _maxMotorSpeed * 0.18f;
                     _motor.maxMotorTorque = _maxMotorTorque * 0.5f * brake;
                 }
                 else
@@ -181,8 +184,9 @@ namespace MudRider.Bike
             }
             else if (isDriveWheel && throttle > 0.01f)
             {
-                // Forward is clockwise, which is negative angular velocity in Unity 2D.
-                _motor.motorSpeed = -_maxMotorSpeed * throttle;
+                // Forward is clockwise. WheelJoint2D's motorSpeed sign is opposite to Rigidbody2D.angularVelocity
+                // (verified empirically in 6000.3: motorSpeed > 0 spins the wheel clockwise), hence the constant.
+                _motor.motorSpeed = ForwardMotorSign * _maxMotorSpeed * throttle;
                 _motor.maxMotorTorque = _maxMotorTorque * throttle * accelMult;
                 _joint.motor = _motor;
                 _joint.useMotor = true;

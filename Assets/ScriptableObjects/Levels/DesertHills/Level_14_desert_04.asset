@@ -1,0 +1,228 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d9b3bd09c8dcade408da42b1629c0553, type: 3}
+  m_Name: Level_14_desert_04
+  m_EditorClassIdentifier: Assembly-CSharp::MudRider.Level.LevelData
+  id: desert_04
+  levelNumber: 14
+  displayName: Canyon Drop
+  description: Big climbs and long drops on bare rock. Brake before the edge, not
+    after.
+  worldId: desert_hills
+  difficulty: 2
+  isAvailable: 1
+  targetTime: 52
+  threeStarCoinRequirement: 0
+  startX: 4
+  finishX: 194.2
+  checkpointX: 99.7
+  terrain:
+  - x: 0
+    y: 0
+    surface: 0
+    sharp: 0
+  - x: 14
+    y: 0
+    surface: 3
+    sharp: 0
+  - x: 20
+    y: -0.059697796
+    surface: 3
+    sharp: 0
+  - x: 26
+    y: -0.059697796
+    surface: 3
+    sharp: 0
+  - x: 32
+    y: 1.4403023
+    surface: 3
+    sharp: 0
+  - x: 40
+    y: 4.4403024
+    surface: 3
+    sharp: 0
+  - x: 46
+    y: 5.9403024
+    surface: 3
+    sharp: 0
+  - x: 52
+    y: 5.9403024
+    surface: 3
+    sharp: 0
+  - x: 59.8
+    y: 3.1903024
+    surface: 3
+    sharp: 0
+  - x: 70.2
+    y: -2.3096976
+    surface: 3
+    sharp: 0
+  - x: 78
+    y: -5.0596976
+    surface: 2
+    sharp: 0
+  - x: 83
+    y: -5.007281
+    surface: 2
+    sharp: 0
+  - x: 88
+    y: -5.007281
+    surface: 3
+    sharp: 0
+  - x: 88.6
+    y: -4.007281
+    surface: 3
+    sharp: 1
+  - x: 90.1
+    y: -4.007281
+    surface: 3
+    sharp: 1
+  - x: 96.1
+    y: -4.007281
+    surface: 3
+    sharp: 0
+  - x: 96.7
+    y: -3.0072808
+    surface: 3
+    sharp: 1
+  - x: 98.2
+    y: -3.0072808
+    surface: 3
+    sharp: 1
+  - x: 104.2
+    y: -3.0072808
+    surface: 3
+    sharp: 0
+  - x: 110.799995
+    y: -1.0072808
+    surface: 3
+    sharp: 0
+  - x: 119.6
+    y: 2.9927192
+    surface: 3
+    sharp: 0
+  - x: 126.2
+    y: 4.992719
+    surface: 3
+    sharp: 0
+  - x: 132.2
+    y: 4.992719
+    surface: 3
+    sharp: 0
+  - x: 141.2
+    y: 1.4927192
+    surface: 3
+    sharp: 0
+  - x: 153.2
+    y: -5.507281
+    surface: 3
+    sharp: 0
+  - x: 162.2
+    y: -9.00728
+    surface: 2
+    sharp: 0
+  - x: 170.2
+    y: -9.00728
+    surface: 2
+    sharp: 0
+  - x: 177.2
+    y: -7.20728
+    surface: 2
+    sharp: 0
+  - x: 184.2
+    y: -9.00728
+    surface: 2
+    sharp: 0
+  - x: 190.2
+    y: -9.021123
+    surface: 2
+    sharp: 0
+  - x: 196.2
+    y: -9.061071
+    surface: 2
+    sharp: 0
+  - x: 202.2
+    y: -9.061071
+    surface: 2
+    sharp: 0
+  props:
+  - propId: rock_desert_small
+    x: 85
+    yOffset: 0
+    snapToGround: 1
+    rotation: 0
+    scale: 1
+    z: 0
+    decorative: 0
+    alignToSlope: 0
+  coins:
+  - x: 18
+    height: 1.2
+  - x: 21
+    height: 1.2
+  - x: 24
+    height: 1.2
+  - x: 28
+    height: 1.4635255
+  - x: 32
+    height: 2.2135255
+  - x: 36
+    height: 2.5
+  - x: 40
+    height: 2.2135255
+  - x: 44
+    height: 1.4635255
+  - x: 53.857143
+    height: 1.4895461
+  - x: 57.57143
+    height: 2.3716776
+  - x: 61.285713
+    height: 2.9821317
+  - x: 65
+    height: 3.2
+  - x: 68.71429
+    height: 2.9821315
+  - x: 72.42857
+    height: 2.3716774
+  - x: 76.14285
+    height: 1.4895461
+  - x: 94.2
+    height: 1.4
+  - x: 97.2
+    height: 1.4
+  - x: 100.2
+    height: 1.4
+  - x: 103.2
+    height: 1.4
+  - x: 127.2
+    height: 1.2
+  - x: 129.7
+    height: 1.2
+  - x: 132.2
+    height: 1.2
+  - x: 134.075
+    height: 1.4877259
+  - x: 137.825
+    height: 2.3889256
+  - x: 141.575
+    height: 3.078674
+  - x: 145.325
+    height: 3.4519632
+  - x: 149.075
+    height: 3.4519632
+  - x: 152.825
+    height: 3.0786738
+  - x: 156.575
+    height: 2.3889256
+  - x: 160.325
+    height: 1.4877257
+  bonusFirstCompletionCoins: 0

@@ -1,0 +1,240 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d9b3bd09c8dcade408da42b1629c0553, type: 3}
+  m_Name: Level_05_forest_05
+  m_EditorClassIdentifier: Assembly-CSharp::MudRider.Level.LevelData
+  id: forest_05
+  levelNumber: 5
+  displayName: Timber Yard
+  description: Rolling logs and your first gap jump. Lean back on take-off, level
+    out in the air.
+  worldId: muddy_forest
+  difficulty: 2
+  isAvailable: 1
+  targetTime: 50
+  threeStarCoinRequirement: 0
+  startX: 4
+  finishX: 185.01001
+  checkpointX: 97.51
+  terrain:
+  - x: 0
+    y: 0
+    surface: 0
+    sharp: 0
+  - x: 14
+    y: 0
+    surface: 0
+    sharp: 0
+  - x: 21
+    y: 0.02427038
+    surface: 0
+    sharp: 0
+  - x: 28
+    y: 0.02427038
+    surface: 0
+    sharp: 0
+  - x: 33
+    y: 0.062154435
+    surface: 0
+    sharp: 0
+  - x: 38
+    y: 0.062154435
+    surface: 0
+    sharp: 0
+  - x: 48
+    y: 2.6621544
+    surface: 0
+    sharp: 0
+  - x: 58
+    y: 0.06215453
+    surface: 0
+    sharp: 0
+  - x: 64
+    y: -0.039316967
+    surface: 0
+    sharp: 0
+  - x: 70
+    y: -0.039316967
+    surface: 0
+    sharp: 0
+  - x: 77
+    y: 1.080683
+    surface: 0
+    sharp: 0
+  - x: 80
+    y: 1.560683
+    surface: 0
+    sharp: 1
+  - x: 80.01
+    y: 1.560683
+    surface: 99
+    sharp: 1
+  - x: 87.01
+    y: -0.03931701
+    surface: 0
+    sharp: 1
+  - x: 91.01
+    y: -0.33931702
+    surface: 0
+    sharp: 0
+  - x: 96.01
+    y: -0.19841634
+    surface: 0
+    sharp: 0
+  - x: 101.01
+    y: -0.19841634
+    surface: 0
+    sharp: 0
+  - x: 105.810005
+    y: 0.67658365
+    surface: 0
+    sharp: 0
+  - x: 112.21001
+    y: 2.4265838
+    surface: 0
+    sharp: 0
+  - x: 117.01001
+    y: 3.3015838
+    surface: 0
+    sharp: 0
+  - x: 125.01001
+    y: 3.3015838
+    surface: 0
+    sharp: 0
+  - x: 128.01001
+    y: 2.8015838
+    surface: 0
+    sharp: 0
+  - x: 132.01001
+    y: 1.8015838
+    surface: 0
+    sharp: 0
+  - x: 135.01001
+    y: 1.3015838
+    surface: 1
+    sharp: 0
+  - x: 142.01001
+    y: 1.323991
+    surface: 1
+    sharp: 0
+  - x: 149.01001
+    y: 1.323991
+    surface: 0
+    sharp: 0
+  - x: 157.01001
+    y: 1.323991
+    surface: 0
+    sharp: 0
+  - x: 166.01001
+    y: 3.523991
+    surface: 0
+    sharp: 0
+  - x: 175.01001
+    y: 1.3239911
+    surface: 0
+    sharp: 0
+  - x: 181.01001
+    y: 1.3058065
+    surface: 0
+    sharp: 0
+  - x: 187.01001
+    y: 1.3510046
+    surface: 0
+    sharp: 0
+  - x: 193.01001
+    y: 1.3510046
+    surface: 0
+    sharp: 0
+  props:
+  - propId: log_large
+    x: 35
+    yOffset: 0
+    snapToGround: 1
+    rotation: 0
+    scale: 1
+    z: 0
+    decorative: 0
+    alignToSlope: 0
+  - propId: tire_stack
+    x: 66
+    yOffset: 0
+    snapToGround: 1
+    rotation: 0
+    scale: 1
+    z: 0
+    decorative: 0
+    alignToSlope: 0
+  - propId: log_small
+    x: 98.01
+    yOffset: 0
+    snapToGround: 1
+    rotation: 0
+    scale: 1
+    z: 0
+    decorative: 0
+    alignToSlope: 0
+  - propId: log_small
+    x: 94.01
+    yOffset: 0
+    snapToGround: 1
+    rotation: 0
+    scale: 1
+    z: 0
+    decorative: 0
+    alignToSlope: 0
+  - propId: log_large
+    x: 154.01001
+    yOffset: 0
+    snapToGround: 1
+    rotation: 0
+    scale: 1
+    z: 0
+    decorative: 0
+    alignToSlope: 0
+  coins:
+  - x: 20
+    height: 1.2
+  - x: 23
+    height: 1.2
+  - x: 26
+    height: 1.2
+  - x: 40
+    height: 1.5562305
+  - x: 44
+    height: 2.4562306
+  - x: 48
+    height: 2.8
+  - x: 52
+    height: 2.4562306
+  - x: 56
+    height: 1.5562307
+  - x: 79.25
+    height: 2.1480503
+  - x: 81.75
+    height: 3.7716384
+  - x: 84.25
+    height: 3.7716384
+  - x: 86.75
+    height: 2.1480498
+  - x: 118.01001
+    height: 1.2
+  - x: 120.51001
+    height: 1.2
+  - x: 123.01001
+    height: 1.2
+  - x: 137.01001
+    height: 1
+  - x: 141.01001
+    height: 1
+  - x: 145.01001
+    height: 1
+  bonusFirstCompletionCoins: 0

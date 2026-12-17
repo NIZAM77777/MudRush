@@ -1,0 +1,265 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d9b3bd09c8dcade408da42b1629c0553, type: 3}
+  m_Name: Level_03_forest_03
+  m_EditorClassIdentifier: Assembly-CSharp::MudRider.Level.LevelData
+  id: forest_03
+  levelNumber: 3
+  displayName: Rolling Roots
+  description: Whoops and loose rocks. Stay light on the front wheel over the bumps.
+  worldId: muddy_forest
+  difficulty: 1
+  isAvailable: 1
+  targetTime: 42
+  threeStarCoinRequirement: 0
+  startX: 4
+  finishX: 200
+  checkpointX: 97.5
+  terrain:
+  - x: 0
+    y: 0
+    surface: 0
+    sharp: 0
+  - x: 14
+    y: 0
+    surface: 0
+    sharp: 0
+  - x: 21
+    y: 0.0108151855
+    surface: 0
+    sharp: 0
+  - x: 28
+    y: 0.0108151855
+    surface: 0
+    sharp: 0
+  - x: 31
+    y: 0.7108152
+    surface: 0
+    sharp: 0
+  - x: 34
+    y: 0.010815203
+    surface: 0
+    sharp: 0
+  - x: 37
+    y: 0.7108152
+    surface: 0
+    sharp: 0
+  - x: 40
+    y: 0.010815203
+    surface: 0
+    sharp: 0
+  - x: 43
+    y: 0.7108152
+    surface: 0
+    sharp: 0
+  - x: 46
+    y: 0.010815203
+    surface: 0
+    sharp: 0
+  - x: 49
+    y: 0.7108152
+    surface: 0
+    sharp: 0
+  - x: 52
+    y: 0.010815203
+    surface: 0
+    sharp: 0
+  - x: 55
+    y: 0.7108152
+    surface: 0
+    sharp: 0
+  - x: 58
+    y: 0.010815203
+    surface: 0
+    sharp: 0
+  - x: 63
+    y: -0.12735191
+    surface: 0
+    sharp: 0
+  - x: 68
+    y: -0.12735191
+    surface: 0
+    sharp: 0
+  - x: 79
+    y: 3.072648
+    surface: 0
+    sharp: 0
+  - x: 90
+    y: -0.127352
+    surface: 0
+    sharp: 0
+  - x: 96
+    y: -0.048216283
+    surface: 0
+    sharp: 0
+  - x: 102
+    y: -0.048216283
+    surface: 0
+    sharp: 0
+  - x: 105.5
+    y: 0.9517837
+    surface: 0
+    sharp: 0
+  - x: 109
+    y: -0.048216283
+    surface: 0
+    sharp: 0
+  - x: 112.5
+    y: 0.9517837
+    surface: 0
+    sharp: 0
+  - x: 116
+    y: -0.048216283
+    surface: 0
+    sharp: 0
+  - x: 119.5
+    y: 0.9517837
+    surface: 0
+    sharp: 0
+  - x: 123
+    y: -0.048216283
+    surface: 0
+    sharp: 0
+  - x: 126.5
+    y: 0.9517837
+    surface: 0
+    sharp: 0
+  - x: 130
+    y: -0.048216283
+    surface: 1
+    sharp: 0
+  - x: 136
+    y: -0.03965968
+    surface: 1
+    sharp: 0
+  - x: 142
+    y: -0.03965968
+    surface: 0
+    sharp: 0
+  - x: 146.2
+    y: 0.5853403
+    surface: 0
+    sharp: 0
+  - x: 151.8
+    y: 1.8353403
+    surface: 0
+    sharp: 0
+  - x: 156
+    y: 2.4603403
+    surface: 0
+    sharp: 0
+  - x: 161
+    y: 2.5230596
+    surface: 0
+    sharp: 0
+  - x: 166
+    y: 2.5230596
+    surface: 0
+    sharp: 0
+  - x: 170.2
+    y: 1.8980596
+    surface: 0
+    sharp: 0
+  - x: 175.8
+    y: 0.6480596
+    surface: 0
+    sharp: 0
+  - x: 180
+    y: 0.023059607
+    surface: 0
+    sharp: 0
+  - x: 185
+    y: 0.04416727
+    surface: 0
+    sharp: 0
+  - x: 190
+    y: 0.04416727
+    surface: 0
+    sharp: 0
+  - x: 196
+    y: -0.00024604052
+    surface: 0
+    sharp: 0
+  - x: 202
+    y: -0.038678903
+    surface: 0
+    sharp: 0
+  - x: 208
+    y: -0.038678903
+    surface: 0
+    sharp: 0
+  props:
+  - propId: rock_small
+    x: 64
+    yOffset: 0
+    snapToGround: 1
+    rotation: 0
+    scale: 1
+    z: 0
+    decorative: 0
+    alignToSlope: 0
+  - propId: rock_medium
+    x: 97
+    yOffset: 0
+    snapToGround: 1
+    rotation: 0
+    scale: 0.9
+    z: 0
+    decorative: 0
+    alignToSlope: 0
+  - propId: rock_small
+    x: 161
+    yOffset: 0
+    snapToGround: 1
+    rotation: 0
+    scale: 1
+    z: 0
+    decorative: 0
+    alignToSlope: 0
+  coins:
+  - x: 20
+    height: 1.2
+  - x: 23
+    height: 1.2
+  - x: 26
+    height: 1.2
+  - x: 31
+    height: 1.4
+  - x: 37
+    height: 1.4
+  - x: 43
+    height: 1.4
+  - x: 49
+    height: 1.4
+  - x: 55
+    height: 1.4
+  - x: 69.833336
+    height: 1.5176381
+  - x: 73.5
+    height: 2.4142137
+  - x: 77.166664
+    height: 2.9318516
+  - x: 80.833336
+    height: 2.9318516
+  - x: 84.5
+    height: 2.4142137
+  - x: 88.166664
+    height: 1.5176378
+  - x: 106
+    height: 1.8
+  - x: 113
+    height: 1.8
+  - x: 120
+    height: 1.8
+  - x: 127
+    height: 1.8
+  bonusFirstCompletionCoins: 0

@@ -1,0 +1,202 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d9b3bd09c8dcade408da42b1629c0553, type: 3}
+  m_Name: Level_27_snow_07
+  m_EditorClassIdentifier: Assembly-CSharp::MudRider.Level.LevelData
+  id: snow_07
+  levelNumber: 27
+  displayName: Summit Push
+  description: Coming soon in the next update.
+  worldId: snow_mountain
+  difficulty: 4
+  isAvailable: 0
+  targetTime: 75
+  threeStarCoinRequirement: 0
+  startX: 4
+  finishX: 196.00998
+  checkpointX: 109.5
+  terrain:
+  - x: 0
+    y: 0
+    surface: 0
+    sharp: 0
+  - x: 14
+    y: 0
+    surface: 7
+    sharp: 0
+  - x: 21
+    y: 0.02651682
+    surface: 7
+    sharp: 0
+  - x: 28
+    y: 0.02651682
+    surface: 7
+    sharp: 0
+  - x: 41
+    y: 3.626517
+    surface: 7
+    sharp: 0
+  - x: 54
+    y: 0.026516914
+    surface: 4
+    sharp: 0
+  - x: 60
+    y: 0.047201384
+    surface: 4
+    sharp: 0
+  - x: 66
+    y: 0.07887094
+    surface: 4
+    sharp: 0
+  - x: 72
+    y: 0.15321052
+    surface: 4
+    sharp: 0
+  - x: 78
+    y: 0.15321052
+    surface: 7
+    sharp: 0
+  - x: 86
+    y: 0.15321052
+    surface: 7
+    sharp: 0
+  - x: 92.6
+    y: 1.8032106
+    surface: 7
+    sharp: 0
+  - x: 101.4
+    y: 5.103211
+    surface: 7
+    sharp: 0
+  - x: 108
+    y: 6.753211
+    surface: 7
+    sharp: 0
+  - x: 114
+    y: 6.753211
+    surface: 7
+    sharp: 0
+  - x: 118.8
+    y: 5.253211
+    surface: 7
+    sharp: 0
+  - x: 125.200005
+    y: 2.253211
+    surface: 7
+    sharp: 0
+  - x: 130
+    y: 0.753211
+    surface: 7
+    sharp: 0
+  - x: 137
+    y: 2.293211
+    surface: 7
+    sharp: 0
+  - x: 140
+    y: 2.953211
+    surface: 7
+    sharp: 1
+  - x: 140.01
+    y: 2.953211
+    surface: 99
+    sharp: 1
+  - x: 150.01
+    y: 0.753211
+    surface: 7
+    sharp: 1
+  - x: 154.01
+    y: 0.453211
+    surface: 4
+    sharp: 0
+  - x: 159.34332
+    y: 0.4253449
+    surface: 4
+    sharp: 0
+  - x: 164.67665
+    y: 0.5196676
+    surface: 4
+    sharp: 0
+  - x: 170.00998
+    y: 0.5196676
+    surface: 7
+    sharp: 0
+  - x: 178.00998
+    y: 2.5196676
+    surface: 7
+    sharp: 0
+  - x: 186.00998
+    y: 0.5196676
+    surface: 7
+    sharp: 0
+  - x: 192.00998
+    y: 0.4708053
+    surface: 7
+    sharp: 0
+  - x: 198.00998
+    y: 0.5165658
+    surface: 7
+    sharp: 0
+  - x: 204.00998
+    y: 0.5165658
+    surface: 7
+    sharp: 0
+  props:
+  - propId: snow_rock
+    x: 83
+    yOffset: 0
+    snapToGround: 1
+    rotation: 0
+    scale: 1
+    z: 0
+    decorative: 0
+    alignToSlope: 0
+  - propId: snow_rock
+    x: 166.00998
+    yOffset: 0
+    snapToGround: 1
+    rotation: 0
+    scale: 0.8
+    z: 0
+    decorative: 0
+    alignToSlope: 0
+  coins:
+  - x: 20
+    height: 1.2
+  - x: 23
+    height: 1.2
+  - x: 26
+    height: 1.2
+  - x: 30.6
+    height: 1.5562305
+  - x: 35.8
+    height: 2.4562306
+  - x: 41
+    height: 2.8
+  - x: 46.2
+    height: 2.4562306
+  - x: 51.399998
+    height: 1.5562307
+  - x: 109
+    height: 1.2
+  - x: 111.5
+    height: 1.2
+  - x: 114
+    height: 1.2
+  - x: 139.25
+    height: 2.1480503
+  - x: 141.75
+    height: 3.7716384
+  - x: 144.25
+    height: 3.7716384
+  - x: 146.75
+    height: 2.1480498
+  bonusFirstCompletionCoins: 0

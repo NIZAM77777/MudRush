@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d90f9973234c925408c2e14e90ced74b, type: 3}
+  m_Name: Upgrade_Engine
+  m_EditorClassIdentifier: Assembly-CSharp::MudRider.Garage.UpgradeData
+  category: 0
+  displayName: Engine
+  description: More torque for harder acceleration and steeper climbs.
+  icon: {fileID: 21300000, guid: 5a5ff4865c8dd9a4ea7866cfbc4a3aa1, type: 3}
+  maxLevel: 5
+  baseCost: 150
+  costGrowth: 1.55

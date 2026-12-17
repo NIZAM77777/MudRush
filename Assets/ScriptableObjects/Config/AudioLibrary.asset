@@ -1,0 +1,40 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3e1c88c72cf67f049acde34c69e31372, type: 3}
+  m_Name: AudioLibrary
+  m_EditorClassIdentifier: Assembly-CSharp::MudRider.Audio.AudioLibrary
+  menuMusic: {fileID: 8300000, guid: cc8890b140be0374ebce71b3acc3db7f, type: 3}
+  gameplayMusic: {fileID: 8300000, guid: 47f5794f9da7350468c93e0ffc85a2cd, type: 3}
+  engineLoop: {fileID: 8300000, guid: 49943eb04d1a2854598ed3e46eac9976, type: 3}
+  engineIdleLoop: {fileID: 8300000, guid: f884e8a4efbe6db47986272ae1d9fc4d, type: 3}
+  brakeSqueal: {fileID: 8300000, guid: 282049a90e550414597ed6c601795eb8, type: 3}
+  wheelRollLoop: {fileID: 8300000, guid: d8db41e784aa2dd4a809baea4739fdd4, type: 3}
+  jump: {fileID: 8300000, guid: 78a255c279269f248b69e3b00bc40e4c, type: 3}
+  landing: {fileID: 8300000, guid: c0f5fa5432704e34dadaf7eb09ca19a4, type: 3}
+  crash: {fileID: 8300000, guid: e39924bc59480d148a762081fdef8c84, type: 3}
+  suspensionThud: {fileID: 8300000, guid: edb2737c5f3d7ad4db2e01591935a824, type: 3}
+  mudSplash: {fileID: 8300000, guid: 32e2db6e14278d04285770b7965ff2c2, type: 3}
+  waterSplash: {fileID: 8300000, guid: f838fe51804c74446ad332c66f98829d, type: 3}
+  woodCreak: {fileID: 8300000, guid: d4a1ea361550d564ebde21e6d66d8394, type: 3}
+  rockHit: {fileID: 8300000, guid: 6089a46be4c1eed4085b495614888503, type: 3}
+  coinCollect: {fileID: 8300000, guid: 2ee18e5ca31e28945829119898849dcc, type: 3}
+  checkpoint: {fileID: 8300000, guid: 53c56e28c7843e64aa6c8f3f66e011a0, type: 3}
+  levelComplete: {fileID: 8300000, guid: 0fc486d61270a7242a7f55394c29b2d4, type: 3}
+  starEarned: {fileID: 8300000, guid: 1851f7bd1f7d24f4b9213c989562e25b, type: 3}
+  countdownTick: {fileID: 8300000, guid: 0b27e47ed47a7e94b85fe88220b431a9, type: 3}
+  countdownGo: {fileID: 8300000, guid: 62979910a3b36ae4baa91226bc6e70da, type: 3}
+  buttonClick: {fileID: 8300000, guid: e182d6af7e064834ba701b1f86f2154a, type: 3}
+  buttonBack: {fileID: 8300000, guid: 880f8c18dba4fb34c9b27313836edac1, type: 3}
+  purchase: {fileID: 8300000, guid: 3edfde8df8193204aa6f45b1ed6fcccb, type: 3}
+  unlock: {fileID: 8300000, guid: b1ee73dfb3c7e254e9c859afd67b7ab6, type: 3}
+  error: {fileID: 8300000, guid: 08bafe714a22c5e4b83998e9477b6949, type: 3}
+  rewardCoins: {fileID: 8300000, guid: 1b8ce6dd7bd1ac846b861408a398e6ea, type: 3}

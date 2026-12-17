@@ -1,4 +1,5 @@
 using System;
+using System.Collections.Generic;
 using UnityEditor;
 using UnityEngine;
 
@@ -214,6 +215,16 @@ namespace MudRider.EditorTools
             public readonly Color[] Px;
             public Canvas(int w, int h) { W = w; H = h; Px = new Color[w * h]; }
 
+            public void FlipVertical()
+            {
+                for (int y = 0; y < H / 2; y++)
+                for (int x = 0; x < W; x++)
+                {
+                    int a = y * W + x, b = (H - 1 - y) * W + x;
+                    (Px[a], Px[b]) = (Px[b], Px[a]);
+                }
+            }
+
             public void Fill(Func<float, float, float> sdf, Color color, float aa = 1.5f)
             {
                 for (int y = 0; y < H; y++)
@@ -405,12 +416,19 @@ namespace MudRider.EditorTools
             "engine", "speed", "suspension", "grip", "brakes"
         };
 
+        /// <summary>Icons authored with y pointing down (texture rows go bottom-up, so these are flipped after drawing).</summary>
+        private static readonly HashSet<string> YDownIcons = new HashSet<string>
+        {
+            "gift", "music", "trophy", "flag", "check", "throttle", "speed", "bike", "restart", "leanBack", "leanForward", "engine", "clock"
+        };
+
         public static void GenerateIcons(int size = 128)
         {
             foreach (var name in IconNames)
             {
                 var c = new Canvas(size, size);
                 DrawIcon(c, name, size);
+                if (YDownIcons.Contains(name)) c.FlipVertical();
                 Save(c, $"{IconFolder}/Icon_{Char.ToUpper(name[0])}{name.Substring(1)}.png");
             }
         }
@@ -454,19 +472,19 @@ namespace MudRider.EditorTools
                     break;
                 case "settings":
                 {
-                    var gear = Ring(m, m, 34 * u, 24 * u);
+                    var gear = Ring(m, m, 30 * u, 18 * u);
                     for (int i = 0; i < 8; i++)
                     {
-                        gear = Union(gear, Rotated(RoundBox(m, m, 10 * u, 56 * u, 4 * u), m, m, i * 22.5f));
+                        gear = Union(gear, Rotated(RoundBox(m, m, 11 * u, 56 * u, 3 * u), m, m, i * 22.5f));
                     }
-                    c.Fill(Subtract(gear, Circle(m, m, 16 * u)), w);
+                    c.Fill(Subtract(gear, Circle(m, m, 15 * u)), w);
                     break;
                 }
                 case "garage":
                 {
                     // Wrench
-                    var handle = Rotated(RoundBox(m, m + 10 * u, 11 * u, 48 * u, 5 * u), m, m, 45f);
-                    var head = Subtract(Circle(m - 30 * u, m - 30 * u, 24 * u), Rotated(RoundBox(m - 30 * u, m - 44 * u, 9 * u, 22 * u, 2 * u), m - 30 * u, m - 30 * u, 45f));
+                    var handle = Rotated(RoundBox(m + 12 * u, m - 12 * u, 13 * u, 50 * u, 6 * u), m + 12 * u, m - 12 * u, 45f);
+                    var head = Subtract(Circle(m - 24 * u, m + 24 * u, 28 * u), Rotated(RoundBox(m - 36 * u, m + 36 * u, 11 * u, 26 * u, 2 * u), m - 36 * u, m + 36 * u, 45f));
                     c.Fill(Union(handle, head), w);
                     break;
                 }

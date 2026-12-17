@@ -1,0 +1,227 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d9b3bd09c8dcade408da42b1629c0553, type: 3}
+  m_Name: Level_37_jungle_07
+  m_EditorClassIdentifier: Assembly-CSharp::MudRider.Level.LevelData
+  id: jungle_07
+  levelNumber: 37
+  displayName: Lost Bridge
+  description: Coming soon in the next update.
+  worldId: jungle_challenge
+  difficulty: 4
+  isAvailable: 0
+  targetTime: 78
+  threeStarCoinRequirement: 0
+  startX: 4
+  finishX: 208.90999
+  checkpointX: 108
+  terrain:
+  - x: 0
+    y: 0
+    surface: 0
+    sharp: 0
+  - x: 14
+    y: 0
+    surface: 8
+    sharp: 0
+  - x: 21
+    y: 0.09927625
+    surface: 8
+    sharp: 0
+  - x: 28
+    y: 0.09927625
+    surface: 8
+    sharp: 0
+  - x: 31
+    y: 1.4992763
+    surface: 8
+    sharp: 0
+  - x: 34
+    y: 0.099276304
+    surface: 8
+    sharp: 0
+  - x: 37
+    y: 1.4992763
+    surface: 8
+    sharp: 0
+  - x: 40
+    y: 0.099276304
+    surface: 8
+    sharp: 0
+  - x: 43
+    y: 1.4992763
+    surface: 8
+    sharp: 0
+  - x: 46
+    y: 0.099276304
+    surface: 8
+    sharp: 0
+  - x: 49
+    y: 1.4992763
+    surface: 8
+    sharp: 0
+  - x: 52
+    y: 0.099276304
+    surface: 8
+    sharp: 0
+  - x: 55
+    y: 1.4992763
+    surface: 8
+    sharp: 0
+  - x: 58
+    y: 0.099276304
+    surface: 1
+    sharp: 0
+  - x: 64
+    y: 0.18833312
+    surface: 1
+    sharp: 0
+  - x: 70
+    y: 0.1997625
+    surface: 1
+    sharp: 0
+  - x: 76
+    y: 0.1429607
+    surface: 1
+    sharp: 0
+  - x: 82
+    y: 0.1429607
+    surface: 8
+    sharp: 0
+  - x: 85
+    y: -0.45703933
+    surface: 5
+    sharp: 0
+  - x: 103
+    y: -0.45703933
+    surface: 5
+    sharp: 0
+  - x: 103.5
+    y: -0.5570393
+    surface: 8
+    sharp: 0
+  - x: 106.5
+    y: 0.14296067
+    surface: 8
+    sharp: 0
+  - x: 112.5
+    y: 0.14296067
+    surface: 8
+    sharp: 0
+  - x: 119.1
+    y: 1.6429607
+    surface: 8
+    sharp: 0
+  - x: 127.9
+    y: 4.6429605
+    surface: 8
+    sharp: 0
+  - x: 134.5
+    y: 6.1429605
+    surface: 3
+    sharp: 0
+  - x: 142.5
+    y: 6.1429605
+    surface: 8
+    sharp: 0
+  - x: 147.3
+    y: 4.7929606
+    surface: 8
+    sharp: 0
+  - x: 153.7
+    y: 2.0929606
+    surface: 8
+    sharp: 0
+  - x: 158.5
+    y: 0.7429606
+    surface: 8
+    sharp: 0
+  - x: 165.5
+    y: 2.0029607
+    surface: 8
+    sharp: 0
+  - x: 168.5
+    y: 2.5429606
+    surface: 8
+    sharp: 1
+  - x: 168.51
+    y: 2.5429606
+    surface: 99
+    sharp: 1
+  - x: 178.90999
+    y: 0.7429607
+    surface: 8
+    sharp: 1
+  - x: 182.90999
+    y: 0.44296068
+    surface: 8
+    sharp: 0
+  - x: 190.90999
+    y: 2.4429607
+    surface: 8
+    sharp: 0
+  - x: 198.90999
+    y: 0.44296074
+    surface: 8
+    sharp: 0
+  - x: 204.90999
+    y: 0.4438851
+    surface: 8
+    sharp: 0
+  - x: 210.90999
+    y: 0.4300245
+    surface: 8
+    sharp: 0
+  - x: 216.90999
+    y: 0.4300245
+    surface: 8
+    sharp: 0
+  props:
+  - propId: log_large
+    x: 109.5
+    yOffset: 0
+    snapToGround: 1
+    rotation: 0
+    scale: 1
+    z: 0
+    decorative: 0
+    alignToSlope: 0
+  coins:
+  - x: 20
+    height: 1.2
+  - x: 23
+    height: 1.2
+  - x: 26
+    height: 1.2
+  - x: 40
+    height: 1.5
+  - x: 46
+    height: 1.5
+  - x: 52
+    height: 1.5
+  - x: 136.5
+    height: 1.2
+  - x: 139
+    height: 1.2
+  - x: 141.5
+    height: 1.2
+  - x: 167.6
+    height: 1.9888544
+  - x: 169.8
+    height: 3.5888546
+  - x: 172
+    height: 4.2
+  - x: 174.2
+    height: 3.5888546
+  - x: 176.4
+    height: 1.9888545
+  bonusFirstCompletionCoins: 0

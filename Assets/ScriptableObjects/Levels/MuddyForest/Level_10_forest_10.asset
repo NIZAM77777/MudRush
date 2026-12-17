@@ -1,0 +1,428 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d9b3bd09c8dcade408da42b1629c0553, type: 3}
+  m_Name: Level_10_forest_10
+  m_EditorClassIdentifier: Assembly-CSharp::MudRider.Level.LevelData
+  id: forest_10
+  levelNumber: 10
+  displayName: Forest Finale
+  description: Everything the forest has thrown at you, back to back. Finish to unlock
+    the desert.
+  worldId: muddy_forest
+  difficulty: 5
+  isAvailable: 1
+  targetTime: 92
+  threeStarCoinRequirement: 0
+  startX: 4
+  finishX: 315.53
+  checkpointX: 165.01001
+  terrain:
+  - x: 0
+    y: 0
+    surface: 0
+    sharp: 0
+  - x: 14
+    y: 0
+    surface: 0
+    sharp: 0
+  - x: 21
+    y: -0.09209166
+    surface: 0
+    sharp: 0
+  - x: 28
+    y: -0.09209166
+    surface: 0
+    sharp: 0
+  - x: 31
+    y: 0.70790833
+    surface: 0
+    sharp: 0
+  - x: 34
+    y: -0.09209168
+    surface: 0
+    sharp: 0
+  - x: 37
+    y: 0.70790833
+    surface: 0
+    sharp: 0
+  - x: 40
+    y: -0.09209168
+    surface: 0
+    sharp: 0
+  - x: 43
+    y: 0.70790833
+    surface: 0
+    sharp: 0
+  - x: 46
+    y: -0.09209168
+    surface: 0
+    sharp: 0
+  - x: 49
+    y: 0.70790833
+    surface: 0
+    sharp: 0
+  - x: 52
+    y: -0.09209168
+    surface: 0
+    sharp: 0
+  - x: 55
+    y: 0.70790833
+    surface: 0
+    sharp: 0
+  - x: 58
+    y: -0.09209168
+    surface: 1
+    sharp: 0
+  - x: 63.333332
+    y: -0.17341703
+    surface: 1
+    sharp: 0
+  - x: 68.666664
+    y: -0.1420767
+    surface: 1
+    sharp: 0
+  - x: 74
+    y: -0.1420767
+    surface: 0
+    sharp: 0
+  - x: 80
+    y: 1.1079233
+    surface: 0
+    sharp: 0
+  - x: 88
+    y: 3.6079233
+    surface: 0
+    sharp: 0
+  - x: 94
+    y: 4.8579235
+    surface: 0
+    sharp: 0
+  - x: 101
+    y: 6.2579236
+    surface: 0
+    sharp: 0
+  - x: 104
+    y: 6.8579235
+    surface: 0
+    sharp: 1
+  - x: 104.01
+    y: 6.8579235
+    surface: 99
+    sharp: 1
+  - x: 113.01
+    y: 4.8579235
+    surface: 0
+    sharp: 1
+  - x: 117.01
+    y: 4.5579233
+    surface: 0
+    sharp: 0
+  - x: 125.01
+    y: 4.5579233
+    surface: 0
+    sharp: 0
+  - x: 128.01001
+    y: 3.8979232
+    surface: 5
+    sharp: 0
+  - x: 142.01001
+    y: 3.8979232
+    surface: 5
+    sharp: 0
+  - x: 142.51001
+    y: 3.7879233
+    surface: 0
+    sharp: 0
+  - x: 145.51001
+    y: 4.5579233
+    surface: 0
+    sharp: 0
+  - x: 154.51001
+    y: 7.5579233
+    surface: 0
+    sharp: 0
+  - x: 163.51001
+    y: 4.5579233
+    surface: 0
+    sharp: 0
+  - x: 169.51001
+    y: 4.5579233
+    surface: 0
+    sharp: 0
+  - x: 174.91
+    y: 5.8079233
+    surface: 0
+    sharp: 0
+  - x: 182.11
+    y: 8.307923
+    surface: 0
+    sharp: 0
+  - x: 187.51
+    y: 9.557923
+    surface: 3
+    sharp: 0
+  - x: 195.51
+    y: 9.557923
+    surface: 0
+    sharp: 0
+  - x: 202.70999
+    y: 7.3079233
+    surface: 0
+    sharp: 0
+  - x: 212.31
+    y: 2.8079233
+    surface: 0
+    sharp: 0
+  - x: 219.51
+    y: 0.5579233
+    surface: 0
+    sharp: 0
+  - x: 223.70999
+    y: 0.76792336
+    surface: 0
+    sharp: 0
+  - x: 225.51
+    y: 0.8579234
+    surface: 0
+    sharp: 1
+  - x: 225.51999
+    y: 0.8579234
+    surface: 99
+    sharp: 1
+  - x: 237.51999
+    y: 0.25792336
+    surface: 0
+    sharp: 1
+  - x: 241.51999
+    y: -0.042076647
+    surface: 0
+    sharp: 0
+  - x: 249.51999
+    y: -0.042076647
+    surface: 0
+    sharp: 0
+  - x: 257.91998
+    y: 1.7779233
+    surface: 0
+    sharp: 0
+  - x: 261.52
+    y: 2.5579233
+    surface: 0
+    sharp: 1
+  - x: 261.53
+    y: 2.5579233
+    surface: 99
+    sharp: 1
+  - x: 273.53
+    y: -0.5420766
+    surface: 0
+    sharp: 1
+  - x: 277.53
+    y: -0.8420766
+    surface: 1
+    sharp: 0
+  - x: 283.53
+    y: -0.9346999
+    surface: 1
+    sharp: 0
+  - x: 289.53
+    y: -0.9346999
+    surface: 0
+    sharp: 0
+  - x: 297.53
+    y: 1.0653001
+    surface: 0
+    sharp: 0
+  - x: 305.53
+    y: -0.9346999
+    surface: 0
+    sharp: 0
+  - x: 311.53
+    y: -0.8977534
+    surface: 0
+    sharp: 0
+  - x: 317.53
+    y: -0.87898904
+    surface: 0
+    sharp: 0
+  - x: 323.53
+    y: -0.87898904
+    surface: 0
+    sharp: 0
+  props:
+  - propId: log_small
+    x: 68
+    yOffset: 0
+    snapToGround: 1
+    rotation: 0
+    scale: 1
+    z: 0
+    decorative: 0
+    alignToSlope: 0
+  - propId: rock_spiky
+    x: 122.01
+    yOffset: 0
+    snapToGround: 1
+    rotation: 0
+    scale: 0.9
+    z: 0
+    decorative: 0
+    alignToSlope: 0
+  - propId: log_large
+    x: 167.51001
+    yOffset: 0
+    snapToGround: 1
+    rotation: 0
+    scale: 1
+    z: 0
+    decorative: 0
+    alignToSlope: 0
+  - propId: bridge_segment
+    x: 223.51
+    yOffset: 0.25
+    snapToGround: 1
+    rotation: 0
+    scale: 1
+    z: 0
+    decorative: 0
+    alignToSlope: 0
+  - propId: bridge_segment
+    x: 227.51
+    yOffset: 0.25
+    snapToGround: 1
+    rotation: 0
+    scale: 1
+    z: 0
+    decorative: 0
+    alignToSlope: 0
+  - propId: bridge_segment
+    x: 231.51
+    yOffset: 0.25
+    snapToGround: 1
+    rotation: 0
+    scale: 1
+    z: 0
+    decorative: 0
+    alignToSlope: 0
+  - propId: bridge_post
+    x: 222.51
+    yOffset: 0.2
+    snapToGround: 1
+    rotation: 0
+    scale: 1
+    z: 0
+    decorative: 0
+    alignToSlope: 0
+  - propId: bridge_post
+    x: 230.51
+    yOffset: 0.2
+    snapToGround: 1
+    rotation: 0
+    scale: 1
+    z: 0
+    decorative: 0
+    alignToSlope: 0
+  - propId: rock_large
+    x: 246.51999
+    yOffset: 0
+    snapToGround: 1
+    rotation: 0
+    scale: 0.85
+    z: 0
+    decorative: 0
+    alignToSlope: 0
+  coins:
+  - x: 20
+    height: 1.2
+  - x: 23
+    height: 1.2
+  - x: 26
+    height: 1.2
+  - x: 31
+    height: 1.5
+  - x: 37
+    height: 1.5
+  - x: 43
+    height: 1.5
+  - x: 49
+    height: 1.5
+  - x: 55
+    height: 1.5
+  - x: 76
+    height: 1.4635255
+  - x: 80
+    height: 2.2135255
+  - x: 84
+    height: 2.5
+  - x: 88
+    height: 2.2135255
+  - x: 92
+    height: 1.4635255
+  - x: 103.2
+    height: 2.0815594
+  - x: 105.6
+    height: 3.8315597
+  - x: 108
+    height: 4.5
+  - x: 110.4
+    height: 3.8315594
+  - x: 112.8
+    height: 2.0815597
+  - x: 131.51001
+    height: 1.6
+  - x: 135.01001
+    height: 1.6
+  - x: 138.51001
+    height: 1.6
+  - x: 142.01001
+    height: 1.6
+  - x: 188.51
+    height: 1.2
+  - x: 191.01
+    height: 1.2
+  - x: 193.51
+    height: 1.2
+  - x: 197.51
+    height: 1.5176381
+  - x: 201.51
+    height: 2.4142137
+  - x: 205.51
+    height: 2.9318516
+  - x: 209.51
+    height: 2.9318516
+  - x: 213.51
+    height: 2.4142137
+  - x: 217.51
+    height: 1.5176378
+  - x: 221.51
+    height: 1.5
+  - x: 224.01
+    height: 1.5
+  - x: 226.51
+    height: 1.5
+  - x: 229.01
+    height: 1.5
+  - x: 231.51
+    height: 1.5
+  - x: 260.77
+    height: 2.08704
+  - x: 263.27
+    height: 3.9698484
+  - x: 265.77
+    height: 5.056888
+  - x: 268.27
+    height: 5.056888
+  - x: 270.77
+    height: 3.9698484
+  - x: 273.27
+    height: 2.0870395
+  bonusFirstCompletionCoins: 150
