@@ -22,8 +22,8 @@ MonoBehaviour:
   targetTime: 96
   threeStarCoinRequirement: 0
   startX: 4
-  finishX: 311.72
-  checkpointX: 154.01
+  finishX: 294.00677
+  checkpointX: 146.25632
   terrain:
   - x: 0
     y: 0
@@ -42,7 +42,7 @@ MonoBehaviour:
     surface: 2
     sharp: 0
   - x: 33
-    y: 1.7806678
+    y: 1.3806678
     surface: 2
     sharp: 0
   - x: 38
@@ -50,7 +50,7 @@ MonoBehaviour:
     surface: 2
     sharp: 0
   - x: 43
-    y: 1.7806678
+    y: 1.3806678
     surface: 2
     sharp: 0
   - x: 48
@@ -58,7 +58,7 @@ MonoBehaviour:
     surface: 2
     sharp: 0
   - x: 53
-    y: 1.7806678
+    y: 1.3806678
     surface: 2
     sharp: 0
   - x: 58
@@ -66,7 +66,7 @@ MonoBehaviour:
     surface: 2
     sharp: 0
   - x: 63
-    y: 1.7806678
+    y: 1.3806678
     surface: 2
     sharp: 0
   - x: 68
@@ -110,143 +110,143 @@ MonoBehaviour:
     surface: 3
     sharp: 0
   - x: 132.9
-    y: 9.660668
+    y: 9.180668
     surface: 3
     sharp: 0
   - x: 136.5
-    y: 10.380669
+    y: 10.380668
     surface: 3
     sharp: 1
   - x: 136.51
-    y: 10.380669
+    y: 10.380668
     surface: 99
     sharp: 1
-  - x: 148.51
-    y: 6.9806685
+  - x: 140.75632
+    y: 6.9806676
     surface: 3
     sharp: 1
-  - x: 152.51
-    y: 6.6806684
+  - x: 144.75632
+    y: 6.6806674
     surface: 2
     sharp: 0
-  - x: 160.51
-    y: 6.6806684
+  - x: 152.75632
+    y: 6.6806674
     surface: 2
     sharp: 0
-  - x: 167.70999
-    y: 4.1806684
+  - x: 159.95631
+    y: 4.1806674
     surface: 2
     sharp: 0
-  - x: 177.31
-    y: -0.81933165
+  - x: 169.55632
+    y: -0.8193326
     surface: 2
     sharp: 0
-  - x: 184.51
-    y: -3.3193316
+  - x: 176.75632
+    y: -3.3193326
     surface: 3
     sharp: 0
-  - x: 185.11
-    y: -2.3193316
+  - x: 177.35632
+    y: -2.3193326
     surface: 3
     sharp: 1
-  - x: 186.61
-    y: -2.3193316
+  - x: 178.85632
+    y: -2.3193326
     surface: 3
     sharp: 1
-  - x: 192.61
-    y: -2.3193316
+  - x: 184.85632
+    y: -2.3193326
     surface: 3
     sharp: 0
-  - x: 193.21
-    y: -1.3193316
+  - x: 185.45633
+    y: -1.3193326
     surface: 3
     sharp: 1
-  - x: 194.71
-    y: -1.3193316
+  - x: 186.95633
+    y: -1.3193326
     surface: 3
     sharp: 1
-  - x: 200.71
-    y: 0.18066835
+  - x: 192.95633
+    y: 0.1806674
     surface: 3
     sharp: 0
-  - x: 208.71
-    y: 3.1806684
+  - x: 200.95633
+    y: 3.1806674
     surface: 3
     sharp: 0
-  - x: 214.71
-    y: 4.6806684
+  - x: 206.95633
+    y: 4.6806674
     surface: 3
     sharp: 0
-  - x: 220.71
-    y: 4.6806684
+  - x: 212.95633
+    y: 4.6806674
     surface: 3
     sharp: 0
-  - x: 230.51001
-    y: 6.7806683
+  - x: 222.75633
+    y: 6.1806674
     surface: 3
     sharp: 0
-  - x: 234.71
-    y: 7.6806684
+  - x: 226.95633
+    y: 7.6806674
     surface: 3
     sharp: 1
-  - x: 234.72
-    y: 7.6806684
+  - x: 226.96632
+    y: 7.6806674
     surface: 99
     sharp: 1
-  - x: 249.72
-    y: 2.6806684
+  - x: 232.00676
+    y: 2.6806674
     surface: 3
     sharp: 1
-  - x: 253.72
-    y: 2.3806684
+  - x: 236.00676
+    y: 2.3806674
     surface: 2
     sharp: 0
-  - x: 259.72
-    y: 2.3806684
+  - x: 242.00676
+    y: 2.3806674
     surface: 2
     sharp: 0
-  - x: 263.72
-    y: 3.7806683
+  - x: 246.00676
+    y: 3.7806673
     surface: 2
     sharp: 0
-  - x: 267.72
-    y: 2.3806682
+  - x: 250.00676
+    y: 2.3806672
     surface: 2
     sharp: 0
-  - x: 271.72
-    y: 3.7806683
+  - x: 254.00676
+    y: 3.7806673
     surface: 2
     sharp: 0
-  - x: 275.72
-    y: 2.3806682
+  - x: 258.00677
+    y: 2.3806672
     surface: 2
     sharp: 0
-  - x: 279.72
-    y: 3.7806683
+  - x: 262.00677
+    y: 3.7806673
     surface: 2
     sharp: 0
-  - x: 283.72
-    y: 2.3806682
+  - x: 266.00677
+    y: 2.3806672
     surface: 2
     sharp: 0
-  - x: 292.72
-    y: 4.7806683
+  - x: 275.00677
+    y: 4.7806673
     surface: 2
     sharp: 0
-  - x: 301.72
-    y: 2.3806682
+  - x: 284.00677
+    y: 2.3806672
     surface: 2
     sharp: 0
-  - x: 307.72
-    y: 2.3741918
+  - x: 290.00677
+    y: 2.3741908
     surface: 2
     sharp: 0
-  - x: 313.72
-    y: 2.379742
+  - x: 296.00677
+    y: 2.379741
     surface: 2
     sharp: 0
-  - x: 319.72
-    y: 2.379742
+  - x: 302.00677
+    y: 2.379741
     surface: 2
     sharp: 0
   props:
@@ -269,7 +269,7 @@ MonoBehaviour:
     decorative: 0
     alignToSlope: 0
   - propId: tire_stack
-    x: 157.51
+    x: 149.75632
     yOffset: 0
     snapToGround: 1
     rotation: 0
@@ -278,7 +278,7 @@ MonoBehaviour:
     decorative: 0
     alignToSlope: 0
   - propId: barrel
-    x: 218.71
+    x: 210.95633
     yOffset: 0
     snapToGround: 1
     rotation: 0
@@ -287,7 +287,7 @@ MonoBehaviour:
     decorative: 0
     alignToSlope: 0
   - propId: rock_spiky
-    x: 257.72
+    x: 240.00676
     yOffset: 0
     snapToGround: 1
     rotation: 0
@@ -303,21 +303,21 @@ MonoBehaviour:
   - x: 26
     height: 1.2
   - x: 30.5
-    height: 1.4682168
+    height: 1.4291987
   - x: 35.5
-    height: 2.3333685
+    height: 2.2222545
   - x: 40.5
-    height: 2.9955273
+    height: 2.8292332
   - x: 45.5
-    height: 3.353885
+    height: 3.1577277
   - x: 50.5
-    height: 3.3538847
+    height: 3.1577275
   - x: 55.5
-    height: 2.995527
+    height: 2.829233
   - x: 60.5
-    height: 2.3333685
+    height: 2.2222545
   - x: 65.5
-    height: 1.4682168
+    height: 1.4291987
   - x: 80.5
     height: 1.5
   - x: 84
@@ -338,42 +338,42 @@ MonoBehaviour:
     height: 3.828427
   - x: 148.25
     height: 2.0352757
-  - x: 162.51
+  - x: 154.75632
     height: 1.5694019
-  - x: 166.51
+  - x: 158.75632
     height: 2.555635
-  - x: 170.51
+  - x: 162.75632
     height: 3.1250367
-  - x: 174.51
+  - x: 166.75632
     height: 3.1250367
-  - x: 178.51
+  - x: 170.75632
     height: 2.555635
-  - x: 182.51
+  - x: 174.75632
     height: 1.5694016
-  - x: 186.71
+  - x: 178.95633
     height: 1.5
-  - x: 189.21
+  - x: 181.45633
     height: 1.5
-  - x: 191.71
+  - x: 183.95633
     height: 1.5
-  - x: 233.99573
+  - x: 226.24205
     height: 2.1126046
-  - x: 236.56715
+  - x: 228.81348
     height: 4.1174493
-  - x: 239.13858
+  - x: 231.3849
     height: 5.5048447
-  - x: 241.71
+  - x: 233.95633
     height: 6
-  - x: 244.28143
+  - x: 236.52776
     height: 5.504844
-  - x: 246.85286
+  - x: 239.09918
     height: 4.117449
-  - x: 249.42429
+  - x: 241.67061
     height: 2.1126046
-  - x: 263.72
+  - x: 246.00677
     height: 2
-  - x: 271.72
+  - x: 254.00677
     height: 2
-  - x: 279.72
+  - x: 262.00677
     height: 2
   bonusFirstCompletionCoins: 200

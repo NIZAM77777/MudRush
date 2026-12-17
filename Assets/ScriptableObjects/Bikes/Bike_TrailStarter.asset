@@ -31,7 +31,7 @@ MonoBehaviour:
   chassisMass: 36
   wheelMass: 4
   gravityScale: 1
-  motorTorque: 900
+  motorTorque: 480
   maxWheelSpeed: 2100
   brakeTorque: 1300
   wheelAngularDrag: 0.6

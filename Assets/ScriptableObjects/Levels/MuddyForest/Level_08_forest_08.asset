@@ -22,8 +22,8 @@ MonoBehaviour:
   targetTime: 64
   threeStarCoinRequirement: 0
   startX: 4
-  finishX: 209.02998
-  checkpointX: 109.50999
+  finishX: 189.71281
+  checkpointX: 104.71815
   terrain:
   - x: 0
     y: 0
@@ -50,7 +50,7 @@ MonoBehaviour:
     surface: 0
     sharp: 0
   - x: 53
-    y: 1.154453
+    y: 0.794453
     surface: 0
     sharp: 0
   - x: 56
@@ -61,129 +61,129 @@ MonoBehaviour:
     y: 1.694453
     surface: 99
     sharp: 1
-  - x: 64.009995
+  - x: 59.21815
     y: -0.10554695
     surface: 0
     sharp: 1
-  - x: 68.009995
+  - x: 63.21815
     y: -0.40554696
     surface: 0
     sharp: 0
-  - x: 76.009995
+  - x: 71.218155
     y: -0.40554696
     surface: 1
     sharp: 0
-  - x: 82.009995
+  - x: 77.218155
     y: -0.40423974
     surface: 1
     sharp: 0
-  - x: 88.009995
+  - x: 83.218155
     y: -0.40423974
     surface: 0
     sharp: 0
-  - x: 92.20999
+  - x: 87.41815
     y: 0.34576026
     surface: 0
     sharp: 0
-  - x: 97.80999
+  - x: 93.01815
     y: 1.8457602
     surface: 0
     sharp: 0
-  - x: 102.00999
+  - x: 97.21815
     y: 2.5957603
     surface: 0
     sharp: 0
-  - x: 106.209984
-    y: 2.8057604
+  - x: 101.418144
+    y: 2.7457604
     surface: 0
     sharp: 0
-  - x: 108.00999
-    y: 2.8957603
+  - x: 103.21815
+    y: 2.8957605
     surface: 0
     sharp: 1
-  - x: 108.01999
-    y: 2.8957603
+  - x: 103.22815
+    y: 2.8957605
     surface: 99
     sharp: 1
-  - x: 118.01999
-    y: 2.2957602
+  - x: 105.72815
+    y: 2.2957606
     surface: 0
     sharp: 1
-  - x: 122.01999
-    y: 1.9957602
+  - x: 109.72815
+    y: 1.9957607
     surface: 0
     sharp: 0
-  - x: 127.01999
-    y: 1.9233779
+  - x: 114.72815
+    y: 1.9233783
     surface: 0
     sharp: 0
-  - x: 132.01999
-    y: 1.9233779
+  - x: 119.72815
+    y: 1.9233783
     surface: 0
     sharp: 0
-  - x: 136.21999
-    y: 1.1733779
+  - x: 123.92815
+    y: 1.1733783
     surface: 0
     sharp: 0
-  - x: 141.81999
-    y: -0.32662213
+  - x: 129.52815
+    y: -0.32662165
     surface: 0
     sharp: 0
-  - x: 146.01999
-    y: -1.0766221
+  - x: 133.72815
+    y: -1.0766217
     surface: 0
     sharp: 0
-  - x: 154.41998
-    y: 0.60337794
+  - x: 142.12814
+    y: 0.123378396
     surface: 0
     sharp: 0
-  - x: 158.01999
-    y: 1.323378
+  - x: 145.72815
+    y: 1.3233784
     surface: 0
     sharp: 1
-  - x: 158.02998
-    y: 1.323378
+  - x: 145.73814
+    y: 1.3233784
     surface: 99
     sharp: 1
-  - x: 169.02998
-    y: -1.5766221
+  - x: 149.71281
+    y: -1.5766217
     surface: 0
     sharp: 1
-  - x: 173.02998
-    y: -1.8766222
+  - x: 153.71281
+    y: -1.8766217
     surface: 0
     sharp: 0
-  - x: 178.02998
-    y: -1.8436229
+  - x: 158.71281
+    y: -1.8436224
     surface: 0
     sharp: 0
-  - x: 183.02998
-    y: -1.8436229
+  - x: 163.71281
+    y: -1.8436224
     surface: 0
     sharp: 0
-  - x: 191.02998
-    y: 0.15637708
+  - x: 171.71281
+    y: 0.15637755
     surface: 0
     sharp: 0
-  - x: 199.02998
-    y: -1.8436229
+  - x: 179.71281
+    y: -1.8436224
     surface: 0
     sharp: 0
-  - x: 205.02998
-    y: -1.7969736
+  - x: 185.71281
+    y: -1.7969731
     surface: 0
     sharp: 0
-  - x: 211.02998
-    y: -1.7529888
+  - x: 191.71281
+    y: -1.7529883
     surface: 0
     sharp: 0
-  - x: 217.02998
-    y: -1.7529888
+  - x: 197.71281
+    y: -1.7529883
     surface: 0
     sharp: 0
   props:
   - propId: bridge_post
-    x: 72.009995
+    x: 67.218155
     yOffset: 0
     snapToGround: 1
     rotation: 0
@@ -192,7 +192,7 @@ MonoBehaviour:
     decorative: 0
     alignToSlope: 0
   - propId: log_small
-    x: 74.009995
+    x: 69.218155
     yOffset: 0
     snapToGround: 1
     rotation: 0
@@ -201,7 +201,7 @@ MonoBehaviour:
     decorative: 0
     alignToSlope: 0
   - propId: bridge_segment
-    x: 106.00999
+    x: 101.21815
     yOffset: 0.25
     snapToGround: 1
     rotation: 0
@@ -210,7 +210,7 @@ MonoBehaviour:
     decorative: 0
     alignToSlope: 0
   - propId: bridge_segment
-    x: 110.00999
+    x: 105.21815
     yOffset: 0.25
     snapToGround: 1
     rotation: 0
@@ -219,7 +219,7 @@ MonoBehaviour:
     decorative: 0
     alignToSlope: 0
   - propId: bridge_post
-    x: 105.00999
+    x: 100.21815
     yOffset: 0.2
     snapToGround: 1
     rotation: 0
@@ -228,7 +228,7 @@ MonoBehaviour:
     decorative: 0
     alignToSlope: 0
   - propId: bridge_post
-    x: 111.00999
+    x: 106.21815
     yOffset: 0.2
     snapToGround: 1
     rotation: 0
@@ -237,7 +237,7 @@ MonoBehaviour:
     decorative: 0
     alignToSlope: 0
   - propId: rock_medium
-    x: 179.02998
+    x: 159.71281
     yOffset: 0
     snapToGround: 1
     rotation: 0
@@ -262,26 +262,26 @@ MonoBehaviour:
     height: 3.5888546
   - x: 64.8
     height: 1.9888545
-  - x: 104.00999
+  - x: 99.21815
     height: 1.5
-  - x: 106.00999
+  - x: 101.21815
     height: 1.5
-  - x: 108.00999
+  - x: 103.21815
     height: 1.5
-  - x: 110.00999
+  - x: 105.21815
     height: 1.5
-  - x: 112.00999
+  - x: 107.21815
     height: 1.5
-  - x: 157.18666
+  - x: 144.89482
     height: 2.0352762
-  - x: 159.51999
+  - x: 147.22815
     height: 3.828427
-  - x: 161.85332
+  - x: 149.56148
     height: 4.8637033
-  - x: 164.18666
+  - x: 151.89482
     height: 4.8637033
-  - x: 166.51999
+  - x: 154.22815
     height: 3.828427
-  - x: 168.85332
+  - x: 156.56148
     height: 2.0352757
   bonusFirstCompletionCoins: 0

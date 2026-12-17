@@ -22,8 +22,8 @@ MonoBehaviour:
   targetTime: 66
   threeStarCoinRequirement: 0
   startX: 4
-  finishX: 221.02
-  checkpointX: 126.509995
+  finishX: 207.47449
+  checkpointX: 120.71815
   terrain:
   - x: 0
     y: 0
@@ -54,7 +54,7 @@ MonoBehaviour:
     surface: 3
     sharp: 0
   - x: 59
-    y: 1.3839402
+    y: 1.0239402
     surface: 3
     sharp: 0
   - x: 62
@@ -65,116 +65,116 @@ MonoBehaviour:
     y: 1.9239402
     surface: 99
     sharp: 1
-  - x: 71.009995
+  - x: 65.21815
     y: 0.12394023
     surface: 3
     sharp: 1
-  - x: 75.009995
+  - x: 69.21815
     y: -0.17605978
     surface: 3
     sharp: 0
-  - x: 81.009995
+  - x: 75.21815
     y: -0.17605978
     surface: 2
     sharp: 0
-  - x: 85.009995
+  - x: 79.21815
     y: 1.2239401
     surface: 2
     sharp: 0
-  - x: 89.009995
+  - x: 83.21815
     y: -0.17605984
     surface: 2
     sharp: 0
-  - x: 93.009995
+  - x: 87.21815
     y: 1.2239401
     surface: 2
     sharp: 0
-  - x: 97.009995
+  - x: 91.21815
     y: -0.17605984
     surface: 2
     sharp: 0
-  - x: 101.009995
+  - x: 95.21815
     y: 1.2239401
     surface: 2
     sharp: 0
-  - x: 105.009995
+  - x: 99.21815
     y: -0.17605984
     surface: 3
     sharp: 0
-  - x: 111.009995
+  - x: 105.21815
     y: 1.5739402
     surface: 3
     sharp: 0
-  - x: 119.009995
+  - x: 113.21815
     y: 5.0739403
     surface: 3
     sharp: 0
-  - x: 125.009995
+  - x: 119.21815
     y: 6.8239403
     surface: 3
     sharp: 0
-  - x: 133.01
+  - x: 127.21815
     y: 6.8239403
     surface: 3
     sharp: 0
-  - x: 141.40999
-    y: 8.503941
+  - x: 135.61815
+    y: 8.02394
     surface: 3
     sharp: 0
-  - x: 145.01
-    y: 9.223941
+  - x: 139.21815
+    y: 9.22394
     surface: 3
     sharp: 1
-  - x: 145.01999
-    y: 9.223941
+  - x: 139.22815
+    y: 9.22394
     surface: 99
     sharp: 1
-  - x: 157.01999
-    y: 5.8239408
+  - x: 143.47447
+    y: 5.82394
     surface: 3
     sharp: 1
-  - x: 161.01999
-    y: 5.5239406
+  - x: 147.47447
+    y: 5.5239396
     surface: 3
     sharp: 0
-  - x: 167.01999
-    y: 5.5239406
+  - x: 153.47447
+    y: 5.5239396
     surface: 3
     sharp: 0
-  - x: 173.62
-    y: 3.2739406
+  - x: 160.07448
+    y: 3.2739396
     surface: 3
     sharp: 0
-  - x: 182.42
-    y: -1.2260594
+  - x: 168.87448
+    y: -1.2260604
     surface: 3
     sharp: 0
-  - x: 189.02
-    y: -3.4760594
+  - x: 175.47449
+    y: -3.4760604
     surface: 3
     sharp: 0
-  - x: 195.02
-    y: -3.4760594
+  - x: 181.47449
+    y: -3.4760604
     surface: 2
     sharp: 0
-  - x: 203.02
-    y: -1.4760594
+  - x: 189.47449
+    y: -1.4760604
     surface: 2
     sharp: 0
-  - x: 211.02
-    y: -3.4760594
+  - x: 197.47449
+    y: -3.4760604
     surface: 2
     sharp: 0
-  - x: 217.02
-    y: -3.5118778
+  - x: 203.47449
+    y: -3.5118787
     surface: 2
     sharp: 0
-  - x: 223.02
-    y: -3.4762266
+  - x: 209.47449
+    y: -3.4762275
     surface: 2
     sharp: 0
-  - x: 229.02
-    y: -3.4762266
+  - x: 215.47449
+    y: -3.4762275
     surface: 2
     sharp: 0
   props:
@@ -188,7 +188,7 @@ MonoBehaviour:
     decorative: 0
     alignToSlope: 0
   - propId: rock_spiky
-    x: 79.009995
+    x: 73.21815
     yOffset: 0
     snapToGround: 1
     rotation: 0
@@ -197,7 +197,7 @@ MonoBehaviour:
     decorative: 0
     alignToSlope: 0
   - propId: rock_spiky
-    x: 129.01
+    x: 123.21815
     yOffset: 0
     snapToGround: 1
     rotation: 0
@@ -206,7 +206,7 @@ MonoBehaviour:
     decorative: 0
     alignToSlope: 0
   - propId: barrel
-    x: 165.01999
+    x: 151.47447
     yOffset: 0
     snapToGround: 1
     rotation: 0
@@ -215,7 +215,7 @@ MonoBehaviour:
     decorative: 0
     alignToSlope: 0
   - propId: rock_spiky
-    x: 193.02
+    x: 179.47449
     yOffset: 0
     snapToGround: 1
     rotation: 0
@@ -224,7 +224,7 @@ MonoBehaviour:
     decorative: 0
     alignToSlope: 0
   - propId: rock_spiky
-    x: 190.02
+    x: 176.47449
     yOffset: 0
     snapToGround: 1
     rotation: 0
@@ -259,34 +259,34 @@ MonoBehaviour:
     height: 3.7506578
   - x: 70.8
     height: 2.050658
-  - x: 126.009995
+  - x: 120.21815
     height: 1.8
-  - x: 128.51
+  - x: 122.71815
     height: 1.8
-  - x: 131.01
+  - x: 125.21815
     height: 1.8
-  - x: 144.26
+  - x: 138.46814
     height: 2.0352762
-  - x: 146.76
+  - x: 140.96814
     height: 3.828427
-  - x: 149.26
+  - x: 143.46814
     height: 4.8637033
-  - x: 151.76
+  - x: 145.96814
     height: 4.8637033
-  - x: 154.26
+  - x: 148.46814
     height: 3.828427
-  - x: 156.76
+  - x: 150.96814
     height: 2.0352757
-  - x: 168.85333
+  - x: 155.30782
     height: 1.5176381
-  - x: 172.52
+  - x: 158.97449
     height: 2.4142137
-  - x: 176.18668
+  - x: 162.64116
     height: 2.9318516
-  - x: 179.85333
+  - x: 166.30782
     height: 2.9318516
-  - x: 183.52
+  - x: 169.97449
     height: 2.4142137
-  - x: 187.18668
+  - x: 173.64116
     height: 1.5176378
   bonusFirstCompletionCoins: 0

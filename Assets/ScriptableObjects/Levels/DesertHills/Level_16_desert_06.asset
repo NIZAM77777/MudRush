@@ -22,7 +22,7 @@ MonoBehaviour:
   targetTime: 58
   threeStarCoinRequirement: 0
   startX: 4
-  finishX: 184.01
+  finishX: 179.21814
   checkpointX: 97.5
   terrain:
   - x: 0
@@ -114,47 +114,47 @@ MonoBehaviour:
     surface: 2
     sharp: 0
   - x: 135
-    y: 5.22009
+    y: 4.8600903
     surface: 2
     sharp: 0
   - x: 138
-    y: 5.76009
+    y: 5.7600904
     surface: 2
     sharp: 1
   - x: 138.01
-    y: 5.76009
+    y: 5.7600904
     surface: 99
     sharp: 1
-  - x: 146.01
-    y: 3.96009
+  - x: 141.21814
+    y: 3.9600904
     surface: 2
     sharp: 1
-  - x: 150.01
-    y: 3.66009
+  - x: 145.21814
+    y: 3.6600904
     surface: 2
     sharp: 0
-  - x: 158.01
-    y: 3.66009
+  - x: 153.21814
+    y: 3.6600904
     surface: 2
     sharp: 0
-  - x: 166.01
-    y: 5.66009
+  - x: 161.21814
+    y: 5.6600904
     surface: 2
     sharp: 0
-  - x: 174.01
-    y: 3.66009
+  - x: 169.21814
+    y: 3.6600904
     surface: 2
     sharp: 0
-  - x: 180.01
-    y: 3.6628304
+  - x: 175.21814
+    y: 3.6628308
     surface: 2
     sharp: 0
-  - x: 186.01
-    y: 3.6340399
+  - x: 181.21814
+    y: 3.6340404
     surface: 2
     sharp: 0
-  - x: 192.01
-    y: 3.6340399
+  - x: 187.21814
+    y: 3.6340404
     surface: 2
     sharp: 0
   props:
@@ -213,7 +213,7 @@ MonoBehaviour:
     decorative: 0
     alignToSlope: 0
   - propId: barrel
-    x: 156.01
+    x: 151.21814
     yOffset: 0
     snapToGround: 1
     rotation: 0

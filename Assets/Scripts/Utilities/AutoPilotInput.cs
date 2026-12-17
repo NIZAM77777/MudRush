@@ -12,7 +12,7 @@ namespace MudRider.Utilities
     {
         [SerializeField] private float targetPitch = 4f;
         [SerializeField] private float leanGain = 0.06f;
-        [SerializeField] private float cruiseSpeed = 11f;
+        [SerializeField] private float cruiseSpeed = 12.5f;
 
         private BikeController _bike;
         private float _throttle;

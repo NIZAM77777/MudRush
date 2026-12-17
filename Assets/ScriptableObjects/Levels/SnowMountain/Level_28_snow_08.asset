@@ -22,7 +22,7 @@ MonoBehaviour:
   targetTime: 80
   threeStarCoinRequirement: 0
   startX: 4
-  finishX: 200.50998
+  finishX: 193.72523
   checkpointX: 113.5
   terrain:
   - x: 0
@@ -98,7 +98,7 @@ MonoBehaviour:
     surface: 7
     sharp: 0
   - x: 141
-    y: 2.1611083
+    y: 1.7011083
     surface: 7
     sharp: 0
   - x: 144
@@ -109,43 +109,43 @@ MonoBehaviour:
     y: 2.8511083
     surface: 99
     sharp: 1
-  - x: 154.51
+  - x: 147.72525
     y: 0.55110836
     surface: 7
     sharp: 1
-  - x: 158.51
+  - x: 151.72525
     y: 0.25110835
     surface: 4
     sharp: 0
-  - x: 163.84332
+  - x: 157.05858
     y: 0.3135394
     surface: 4
     sharp: 0
-  - x: 169.17665
+  - x: 162.3919
     y: 0.38264167
     surface: 4
     sharp: 0
-  - x: 174.50998
+  - x: 167.72523
     y: 0.38264167
     surface: 7
     sharp: 0
-  - x: 182.50998
+  - x: 175.72523
     y: 2.3826418
     surface: 7
     sharp: 0
-  - x: 190.50998
+  - x: 183.72523
     y: 0.3826418
     surface: 7
     sharp: 0
-  - x: 196.50998
+  - x: 189.72523
     y: 0.3785851
     surface: 7
     sharp: 0
-  - x: 202.50998
+  - x: 195.72523
     y: 0.37451404
     surface: 7
     sharp: 0
-  - x: 208.50998
+  - x: 201.72523
     y: 0.37451404
     surface: 7
     sharp: 0
@@ -160,7 +160,7 @@ MonoBehaviour:
     decorative: 0
     alignToSlope: 0
   - propId: snow_rock
-    x: 170.50998
+    x: 163.72523
     yOffset: 0
     snapToGround: 1
     rotation: 0

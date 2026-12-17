@@ -22,7 +22,7 @@ MonoBehaviour:
   targetTime: 66
   threeStarCoinRequirement: 0
   startX: 4
-  finishX: 206.51
+  finishX: 201.4842
   checkpointX: 115.50001
   terrain:
   - x: 0
@@ -114,67 +114,67 @@ MonoBehaviour:
     surface: 0
     sharp: 0
   - x: 129
-    y: 5.261167
+    y: 4.9411674
     surface: 0
     sharp: 0
   - x: 132
-    y: 5.741167
+    y: 5.7411675
     surface: 0
     sharp: 1
   - x: 132.01
-    y: 5.741167
+    y: 5.7411675
     surface: 99
     sharp: 1
-  - x: 140.01
-    y: 4.141167
+  - x: 134.9842
+    y: 4.1411676
     surface: 0
     sharp: 1
-  - x: 144.01
-    y: 3.8411672
+  - x: 138.9842
+    y: 3.8411677
     surface: 0
     sharp: 0
-  - x: 152.01
-    y: 3.8411672
+  - x: 146.9842
+    y: 3.8411677
     surface: 0
     sharp: 0
-  - x: 155.01
-    y: 3.4811673
+  - x: 149.9842
+    y: 3.4811678
     surface: 1
     sharp: 0
-  - x: 167.01
-    y: 3.4811673
+  - x: 161.9842
+    y: 3.4811678
     surface: 1
     sharp: 0
-  - x: 167.51
-    y: 3.4211674
+  - x: 162.4842
+    y: 3.4211679
     surface: 0
     sharp: 0
-  - x: 170.51
-    y: 3.8411674
+  - x: 165.4842
+    y: 3.841168
     surface: 0
     sharp: 0
-  - x: 176.51
-    y: 3.8411674
+  - x: 171.4842
+    y: 3.841168
     surface: 0
     sharp: 0
-  - x: 186.51
-    y: 6.8411674
+  - x: 181.4842
+    y: 6.841168
     surface: 0
     sharp: 0
-  - x: 196.51
-    y: 3.8411674
+  - x: 191.4842
+    y: 3.841168
     surface: 0
     sharp: 0
-  - x: 202.51
-    y: 3.8869388
+  - x: 197.4842
+    y: 3.8869393
     surface: 0
     sharp: 0
-  - x: 208.51
-    y: 3.919283
+  - x: 203.4842
+    y: 3.9192834
     surface: 0
     sharp: 0
-  - x: 214.51
-    y: 3.919283
+  - x: 209.4842
+    y: 3.9192834
     surface: 0
     sharp: 0
   props:
@@ -215,7 +215,7 @@ MonoBehaviour:
     decorative: 0
     alignToSlope: 0
   - propId: rock_medium
-    x: 149.01
+    x: 143.9842
     yOffset: 0
     snapToGround: 1
     rotation: 0
@@ -224,7 +224,7 @@ MonoBehaviour:
     decorative: 0
     alignToSlope: 0
   - propId: rock_small
-    x: 146.01
+    x: 140.9842
     yOffset: 0
     snapToGround: 1
     rotation: 0
@@ -233,7 +233,7 @@ MonoBehaviour:
     decorative: 0
     alignToSlope: 0
   - propId: rock_spiky
-    x: 174.51
+    x: 169.4842
     yOffset: 0
     snapToGround: 1
     rotation: 0
@@ -282,14 +282,14 @@ MonoBehaviour:
     height: 3.427051
   - x: 139.9
     height: 1.9270511
-  - x: 178.51
+  - x: 173.4842
     height: 1.618034
-  - x: 182.51
+  - x: 177.4842
     height: 2.6180341
-  - x: 186.51
+  - x: 181.4842
     height: 3
-  - x: 190.51
+  - x: 185.4842
     height: 2.618034
-  - x: 194.51
+  - x: 189.4842
     height: 1.6180341
   bonusFirstCompletionCoins: 0

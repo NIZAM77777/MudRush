@@ -130,7 +130,7 @@ namespace MudRider.EditorTools
                 b.bodyColor = BikePrefabBuilder.Bikes[0].body; b.accentColor = BikePrefabBuilder.Bikes[0].accent; b.riderColor = BikePrefabBuilder.Bikes[0].rider;
                 b.wheelRadius = 0.38f; b.rearWheelOffset = new Vector2(-0.72f, -0.32f); b.frontWheelOffset = new Vector2(0.78f, -0.32f); b.centerOfMassOffset = new Vector2(-0.04f, -0.12f);
                 b.chassisMass = 36f; b.wheelMass = 4f; b.gravityScale = 1f;
-                b.motorTorque = 900f; b.maxWheelSpeed = 2100f; b.brakeTorque = 1300f; b.wheelAngularDrag = 0.6f;
+                b.motorTorque = 480f; b.maxWheelSpeed = 2100f; b.brakeTorque = 1300f; b.wheelAngularDrag = 0.6f;
                 b.suspensionFrequency = 4.2f; b.suspensionDamping = 0.72f; b.grip = 1.3f;
                 b.groundLeanTorque = 300f; b.airControlTorque = 520f; b.maxAngularVelocity = 250f; b.airAutoLevelStrength = 0.7f;
                 b.landingImpactThreshold = 17f;
@@ -147,7 +147,7 @@ namespace MudRider.EditorTools
                 b.bodyColor = BikePrefabBuilder.Bikes[1].body; b.accentColor = BikePrefabBuilder.Bikes[1].accent; b.riderColor = BikePrefabBuilder.Bikes[1].rider;
                 b.wheelRadius = 0.38f; b.rearWheelOffset = new Vector2(-0.72f, -0.32f); b.frontWheelOffset = new Vector2(0.78f, -0.32f); b.centerOfMassOffset = new Vector2(-0.02f, -0.1f);
                 b.chassisMass = 34f; b.wheelMass = 3.8f; b.gravityScale = 1f;
-                b.motorTorque = 1100f; b.maxWheelSpeed = 2500f; b.brakeTorque = 1600f; b.wheelAngularDrag = 0.55f;
+                b.motorTorque = 560f; b.maxWheelSpeed = 2500f; b.brakeTorque = 1600f; b.wheelAngularDrag = 0.55f;
                 b.suspensionFrequency = 4.8f; b.suspensionDamping = 0.68f; b.grip = 1.25f;
                 b.groundLeanTorque = 340f; b.airControlTorque = 600f; b.maxAngularVelocity = 280f; b.airAutoLevelStrength = 0.5f;
                 b.landingImpactThreshold = 17.5f;
@@ -164,7 +164,7 @@ namespace MudRider.EditorTools
                 b.bodyColor = BikePrefabBuilder.Bikes[2].body; b.accentColor = BikePrefabBuilder.Bikes[2].accent; b.riderColor = BikePrefabBuilder.Bikes[2].rider;
                 b.wheelRadius = 0.38f; b.rearWheelOffset = new Vector2(-0.72f, -0.32f); b.frontWheelOffset = new Vector2(0.78f, -0.32f); b.centerOfMassOffset = new Vector2(0f, -0.08f);
                 b.chassisMass = 33f; b.wheelMass = 3.6f; b.gravityScale = 1f;
-                b.motorTorque = 1350f; b.maxWheelSpeed = 2900f; b.brakeTorque = 1900f; b.wheelAngularDrag = 0.5f;
+                b.motorTorque = 660f; b.maxWheelSpeed = 2900f; b.brakeTorque = 1900f; b.wheelAngularDrag = 0.5f;
                 b.suspensionFrequency = 5.4f; b.suspensionDamping = 0.65f; b.grip = 1.2f;
                 b.groundLeanTorque = 380f; b.airControlTorque = 700f; b.maxAngularVelocity = 320f; b.airAutoLevelStrength = 0.35f;
                 b.landingImpactThreshold = 18f;

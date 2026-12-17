@@ -22,7 +22,7 @@ MonoBehaviour:
   targetTime: 88
   threeStarCoinRequirement: 0
   startX: 4
-  finishX: 217.70998
+  finishX: 209.71812
   checkpointX: 113.99999
   terrain:
   - x: 0
@@ -150,7 +150,7 @@ MonoBehaviour:
     surface: 8
     sharp: 0
   - x: 173.49998
-    y: 2.281199
+    y: 1.921199
     surface: 8
     sharp: 0
   - x: 176.49998
@@ -161,31 +161,31 @@ MonoBehaviour:
     y: 2.821199
     surface: 99
     sharp: 1
-  - x: 187.70998
+  - x: 179.71812
     y: 1.021199
     surface: 8
     sharp: 1
-  - x: 191.70998
+  - x: 183.71812
     y: 0.721199
     surface: 8
     sharp: 0
-  - x: 199.70998
+  - x: 191.71812
     y: 2.721199
     surface: 8
     sharp: 0
-  - x: 207.70998
+  - x: 199.71812
     y: 0.72119904
     surface: 8
     sharp: 0
-  - x: 213.70998
+  - x: 205.71812
     y: 0.68211806
     surface: 8
     sharp: 0
-  - x: 219.70998
+  - x: 211.71812
     y: 0.70343405
     surface: 8
     sharp: 0
-  - x: 225.70998
+  - x: 217.71812
     y: 0.70343405
     surface: 8
     sharp: 0
@@ -200,7 +200,7 @@ MonoBehaviour:
     decorative: 0
     alignToSlope: 0
   - propId: rock_spiky
-    x: 188.70998
+    x: 180.71812
     yOffset: 0
     snapToGround: 1
     rotation: 0

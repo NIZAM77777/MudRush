@@ -23,8 +23,8 @@ MonoBehaviour:
   targetTime: 50
   threeStarCoinRequirement: 0
   startX: 4
-  finishX: 185.01001
-  checkpointX: 97.51
+  finishX: 180.98422
+  checkpointX: 93.484215
   terrain:
   - x: 0
     y: 0
@@ -67,7 +67,7 @@ MonoBehaviour:
     surface: 0
     sharp: 0
   - x: 77
-    y: 1.080683
+    y: 0.76068306
     surface: 0
     sharp: 0
   - x: 80
@@ -78,79 +78,79 @@ MonoBehaviour:
     y: 1.560683
     surface: 99
     sharp: 1
-  - x: 87.01
+  - x: 82.984215
     y: -0.03931701
     surface: 0
     sharp: 1
-  - x: 91.01
+  - x: 86.984215
     y: -0.33931702
     surface: 0
     sharp: 0
-  - x: 96.01
+  - x: 91.984215
     y: -0.19841634
     surface: 0
     sharp: 0
-  - x: 101.01
+  - x: 96.984215
     y: -0.19841634
     surface: 0
     sharp: 0
-  - x: 105.810005
+  - x: 101.78422
     y: 0.67658365
     surface: 0
     sharp: 0
-  - x: 112.21001
+  - x: 108.18422
     y: 2.4265838
     surface: 0
     sharp: 0
-  - x: 117.01001
+  - x: 112.98422
     y: 3.3015838
     surface: 0
     sharp: 0
-  - x: 125.01001
+  - x: 120.98422
     y: 3.3015838
     surface: 0
     sharp: 0
-  - x: 128.01001
+  - x: 123.98422
     y: 2.8015838
     surface: 0
     sharp: 0
-  - x: 132.01001
+  - x: 127.98422
     y: 1.8015838
     surface: 0
     sharp: 0
-  - x: 135.01001
+  - x: 130.98422
     y: 1.3015838
     surface: 1
     sharp: 0
-  - x: 142.01001
+  - x: 137.98422
     y: 1.323991
     surface: 1
     sharp: 0
-  - x: 149.01001
+  - x: 144.98422
     y: 1.323991
     surface: 0
     sharp: 0
-  - x: 157.01001
+  - x: 152.98422
     y: 1.323991
     surface: 0
     sharp: 0
-  - x: 166.01001
+  - x: 161.98422
     y: 3.523991
     surface: 0
     sharp: 0
-  - x: 175.01001
+  - x: 170.98422
     y: 1.3239911
     surface: 0
     sharp: 0
-  - x: 181.01001
+  - x: 176.98422
     y: 1.3058065
     surface: 0
     sharp: 0
-  - x: 187.01001
+  - x: 182.98422
     y: 1.3510046
     surface: 0
     sharp: 0
-  - x: 193.01001
+  - x: 188.98422
     y: 1.3510046
     surface: 0
     sharp: 0
@@ -174,7 +174,7 @@ MonoBehaviour:
     decorative: 0
     alignToSlope: 0
   - propId: log_small
-    x: 98.01
+    x: 93.984215
     yOffset: 0
     snapToGround: 1
     rotation: 0
@@ -183,7 +183,7 @@ MonoBehaviour:
     decorative: 0
     alignToSlope: 0
   - propId: log_small
-    x: 94.01
+    x: 89.984215
     yOffset: 0
     snapToGround: 1
     rotation: 0
@@ -192,7 +192,7 @@ MonoBehaviour:
     decorative: 0
     alignToSlope: 0
   - propId: log_large
-    x: 154.01001
+    x: 149.98422
     yOffset: 0
     snapToGround: 1
     rotation: 0
@@ -225,16 +225,16 @@ MonoBehaviour:
     height: 3.7716384
   - x: 86.75
     height: 2.1480498
-  - x: 118.01001
+  - x: 113.98422
     height: 1.2
-  - x: 120.51001
+  - x: 116.48422
     height: 1.2
-  - x: 123.01001
+  - x: 118.98422
     height: 1.2
-  - x: 137.01001
+  - x: 132.98422
     height: 1
-  - x: 141.01001
+  - x: 136.98422
     height: 1
-  - x: 145.01001
+  - x: 140.98422
     height: 1
   bonusFirstCompletionCoins: 0

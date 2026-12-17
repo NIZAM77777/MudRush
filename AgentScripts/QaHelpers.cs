@@ -72,6 +72,36 @@ public static class QaHelpers
         return sb.ToString();
     }
 
+    /// <summary>Forces the (batch-mode) Game view to the 1920x1080 preset so screenshots and Screen.width match a landscape phone.</summary>
+    public static string GameView1080()
+    {
+        var t = typeof(UnityEditor.Editor).Assembly.GetType("UnityEditor.GameView");
+        var gv = UnityEditor.EditorWindow.GetWindow(t);
+        var m = t.GetMethod("SizeSelectionCallback", System.Reflection.BindingFlags.Instance | System.Reflection.BindingFlags.NonPublic | System.Reflection.BindingFlags.Public);
+        var sizesType = typeof(UnityEditor.Editor).Assembly.GetType("UnityEditor.GameViewSizes");
+        var inst = sizesType.BaseType.GetProperty("instance", System.Reflection.BindingFlags.Static | System.Reflection.BindingFlags.Public).GetValue(null);
+        var group = sizesType.GetMethod("GetGroup").Invoke(inst, new object[] { sizesType.GetProperty("currentGroupType").GetValue(inst) });
+        int total = (int)group.GetType().GetMethod("GetTotalCount").Invoke(group, null);
+        int target = -1;
+        for (int i = 0; i < total; i++)
+        {
+            var size = group.GetType().GetMethod("GetGameViewSize").Invoke(group, new object[] { i });
+            int w = (int)size.GetType().GetProperty("width").GetValue(size), h = (int)size.GetType().GetProperty("height").GetValue(size);
+            if (w == 1920 && h == 1080) { target = i; break; }
+        }
+        if (target < 0)
+        {
+            var sizeType = typeof(UnityEditor.Editor).Assembly.GetType("UnityEditor.GameViewSize");
+            var gvsType = typeof(UnityEditor.Editor).Assembly.GetType("UnityEditor.GameViewSizeType");
+            var newSize = System.Activator.CreateInstance(sizeType, new object[] { System.Enum.Parse(gvsType, "FixedResolution"), 1920, 1080, "TS 1920x1080" });
+            group.GetType().GetMethod("AddCustomSize").Invoke(group, new object[] { newSize });
+            target = total;
+        }
+        m.Invoke(gv, new object[] { target, null });
+        gv.Repaint();
+        return "GAMEVIEW index=" + target + " screen=" + UnityEngine.Screen.width + "x" + UnityEngine.Screen.height;
+    }
+
     public static string Status()
     {
         var sb = new StringBuilder();

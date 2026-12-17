@@ -22,7 +22,7 @@ MonoBehaviour:
   targetTime: 70
   threeStarCoinRequirement: 0
   startX: 4
-  finishX: 175.51001
+  finishX: 169.5352
   checkpointX: 105.50001
   terrain:
   - x: 0
@@ -98,7 +98,7 @@ MonoBehaviour:
     surface: 7
     sharp: 0
   - x: 133.00002
-    y: 1.9253128
+    y: 1.5053128
     surface: 7
     sharp: 0
   - x: 136.00002
@@ -109,31 +109,31 @@ MonoBehaviour:
     y: 2.5553129
     surface: 99
     sharp: 1
-  - x: 145.51001
+  - x: 139.5352
     y: 0.45531273
     surface: 7
     sharp: 1
-  - x: 149.51001
+  - x: 143.5352
     y: 0.15531272
     surface: 7
     sharp: 0
-  - x: 157.51001
+  - x: 151.5352
     y: 2.1553128
     surface: 7
     sharp: 0
-  - x: 165.51001
+  - x: 159.5352
     y: 0.15531278
     surface: 7
     sharp: 0
-  - x: 171.51001
+  - x: 165.5352
     y: 0.19623116
     surface: 7
     sharp: 0
-  - x: 177.51001
+  - x: 171.5352
     y: 0.15600273
     surface: 7
     sharp: 0
-  - x: 183.51001
+  - x: 177.5352
     y: 0.15600273
     surface: 7
     sharp: 0

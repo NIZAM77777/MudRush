@@ -80,13 +80,27 @@ namespace MudRider.EditorTools
             }
 
             /// <summary>A take-off lip followed by a gap in the ground and a landing slope.</summary>
+            /// <summary>Base-bike take-off speed used to size gaps so every level is clearable without upgrades.</summary>
+            public const float JumpSpeed = 9.5f, JumpGravity = 20f, JumpSafety = 0.7f;
+
+            /// <summary>
+            /// Ramp with a steeper kicker in its last third, then a gap. The gap is clamped to what the base bike
+            /// can clear at <see cref="JumpSpeed"/> so designers can ask for a long gap and still get a fair one.
+            /// </summary>
             public Track Jump(float runUp, float lipHeight, float gapLength, float landingDrop = 0f)
             {
-                Add(runUp * 0.7f, lipHeight * 0.7f);
-                Add(runUp * 0.3f, lipHeight * 0.3f, true);
+                Add(runUp * 0.7f, lipHeight * 0.5f);
+                Add(runUp * 0.3f, lipHeight * 0.5f, true);
+                float angle = Mathf.Atan2(lipHeight * 0.5f, runUp * 0.3f);
+                float vx = JumpSpeed * Mathf.Cos(angle), vy = JumpSpeed * Mathf.Sin(angle);
+                float h = lipHeight + landingDrop;
+                float t = (vy + Mathf.Sqrt(vy * vy + 2f * JumpGravity * h)) / JumpGravity;
+                float reach = vx * t * JumpSafety;
+                // The profile is resampled every 0.5 m, which widens the hole by up to one sample; keep a sane minimum.
+                float gap = Mathf.Max(2.5f, Mathf.Min(gapLength, reach - 0.5f));
                 // Gap: the segment starting here has no ground.
                 Add(0.01f, 0f, true, SurfaceType.Gap);
-                Add(gapLength, -lipHeight - landingDrop, true, Surface);
+                Add(gap, -lipHeight - landingDrop, true, Surface);
                 Add(4f, -0.3f);
                 return this;
             }
@@ -583,7 +597,7 @@ namespace MudRider.EditorTools
                 var t = new Track(210);
                 t.Set(S);
                 t.Flat(14).CoinRow(t.X - 8, 3f, 3);
-                t.Bumps(4, 10f, 1.8f).CoinArc(t.X - 40, 40, 8, 2.4f);
+                t.Bumps(4, 10f, 1.4f).CoinArc(t.X - 40, 40, 8, 2.2f);
                 t.Flat(6).Prop("barrel", 2f);
                 t.Pit(SurfaceType.Water, 14, 1.0f).CoinRow(t.X - 14, 3.5f, 4, 1.5f);
                 t.Set(SurfaceType.Rock).Climb(24, 8f).Flat(6).Prop("rock_spiky", 3f, 0f, 0f, 0.9f);
