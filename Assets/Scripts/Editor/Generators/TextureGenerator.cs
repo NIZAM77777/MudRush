@@ -419,7 +419,7 @@ namespace MudRider.EditorTools
         /// <summary>Icons authored with y pointing down (texture rows go bottom-up, so these are flipped after drawing).</summary>
         private static readonly HashSet<string> YDownIcons = new HashSet<string>
         {
-            "gift", "music", "trophy", "flag", "check", "throttle", "speed", "bike", "restart", "leanBack", "leanForward", "engine", "clock"
+            "gift", "music", "trophy", "flag", "check", "throttle", "speed", "bike", "engine", "clock"
         };
 
         public static void GenerateIcons(int size = 128)
@@ -516,13 +516,14 @@ namespace MudRider.EditorTools
                     c.Fill(RoundBox(m - 52 * u, m, 10 * u, 26 * u, 4 * u), w);
                     break;
                 case "leanBack":
-                    // Curved arrow rotating counter-clockwise (rider leaning back = pulling up).
-                    c.Fill(Subtract(Subtract(Ring(m, m, 38 * u, 16 * u), RoundBox(m - 40 * u, m - 40 * u, 40 * u, 40 * u, 0)), RoundBox(m, m + 40 * u, 80 * u, 40 * u, 0)), w);
-                    c.Fill(Triangle(new Vector2(m - 62 * u, m - 4 * u), new Vector2(m - 14 * u, m - 4 * u), new Vector2(m - 38 * u, m + 30 * u)), w);
+                    // Three-quarter arc with an arrowhead at the top pointing left (counter-clockwise = pull the front up).
+                    c.Fill(Subtract(Ring(m, m - 4 * u, 38 * u, 16 * u), RoundBox(m - 40 * u, m + 36 * u, 40 * u, 40 * u, 0)), w);
+                    c.Fill(Triangle(new Vector2(m - 36 * u, m + 34 * u), new Vector2(m + 4 * u, m + 58 * u), new Vector2(m + 4 * u, m + 10 * u)), w);
                     break;
                 case "leanForward":
-                    c.Fill(Subtract(Subtract(Ring(m, m, 38 * u, 16 * u), RoundBox(m + 40 * u, m - 40 * u, 40 * u, 40 * u, 0)), RoundBox(m, m + 40 * u, 80 * u, 40 * u, 0)), w);
-                    c.Fill(Triangle(new Vector2(m + 62 * u, m - 4 * u), new Vector2(m + 14 * u, m - 4 * u), new Vector2(m + 38 * u, m + 30 * u)), w);
+                    // Mirror of leanBack: arrowhead at the top pointing right (clockwise = push the nose down).
+                    c.Fill(Subtract(Ring(m, m - 4 * u, 38 * u, 16 * u), RoundBox(m + 40 * u, m + 36 * u, 40 * u, 40 * u, 0)), w);
+                    c.Fill(Triangle(new Vector2(m + 36 * u, m + 34 * u), new Vector2(m - 4 * u, m + 58 * u), new Vector2(m - 4 * u, m + 10 * u)), w);
                     break;
                 case "clock":
                     c.Fill(Ring(m, m, 50 * u, 12 * u), w);

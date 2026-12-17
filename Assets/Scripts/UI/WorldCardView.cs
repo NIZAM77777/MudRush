@@ -35,7 +35,7 @@ namespace MudRider.UI
                 if (world.artwork != null) artwork.sprite = world.artwork;
                 artwork.color = world.artwork != null ? Color.white : world.primaryColor;
             }
-            if (tint != null) tint.color = world.primaryColor;
+            if (tint != null) tint.color = new Color(world.primaryColor.r, world.primaryColor.g, world.primaryColor.b, tint.color.a);
             if (progressLabel != null) progressLabel.text = world.comingSoon ? "10 levels" : $"{completed}/{total} levels";
             if (starsLabel != null) starsLabel.text = world.comingSoon ? "" : $"{stars}/{maxStars}";
             if (progressFill != null) progressFill.fillAmount = total > 0 ? completed / (float)total : 0f;
