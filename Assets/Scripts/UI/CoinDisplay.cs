@@ -52,7 +52,7 @@ namespace MudRider.UI
 
         private void Refresh()
         {
-            if (label != null) label.text = Mathf.RoundToInt(_shown).ToString("N0");
+            if (label != null) label.text = MudRider.Utilities.NumberFormat.Compact(Mathf.RoundToInt(_shown));
         }
     }
 }

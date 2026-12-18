@@ -137,7 +137,7 @@ namespace MudRider.UI
             else
             {
                 bool canBuy = _garage.CanBuy(bike);
-                if (actionLabel != null) actionLabel.text = $"BUY  {bike.priceCoins:N0}";
+                if (actionLabel != null) actionLabel.text = "BUY  " + MudRider.Utilities.NumberFormat.Grouped(bike.priceCoins);
                 if (actionBackground != null) actionBackground.color = canBuy ? buyColor : disabledColor;
                 if (actionButton != null) actionButton.interactable = true;
                 if (requirementLabel != null) requirementLabel.text = _garage.MeetsStarRequirement(bike) ? "" : _garage.GetUnlockRequirementText(bike);

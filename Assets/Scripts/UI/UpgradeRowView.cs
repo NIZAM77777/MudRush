@@ -44,7 +44,7 @@ namespace MudRider.UI
                     pips[i].color = i < level ? pipOn : pipOff;
                 }
             }
-            if (costLabel != null) costLabel.text = maxed ? "MAX" : (owned ? cost.ToString("N0") : "—");
+            if (costLabel != null) costLabel.text = maxed ? "MAX" : (owned ? MudRider.Utilities.NumberFormat.Grouped(cost) : "—");
             if (buyBackground != null) buyBackground.color = affordable ? buyColor : disabledColor;
             if (buyButton != null) buyButton.interactable = owned && !maxed;
         }
