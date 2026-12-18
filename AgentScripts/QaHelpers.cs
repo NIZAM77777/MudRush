@@ -252,6 +252,60 @@ public static class QaLevels
         return lm != null && lm.Level != null ? lm.Level.targetTime.ToString("F0") : "?";
     }
 
+    /// <summary>Reads the player's coin wallet balance (for verifying flip/reward bonuses).</summary>
+    public static string Coins()
+    {
+        var cur = MudRider.Core.GameServices.Get<MudRider.Economy.CurrencyManager>();
+        return cur != null ? "bal=" + cur.Balance : "NO CUR";
+    }
+
+    /// <summary>Launches the live bike into a mid-air backflip to verify flip detection. Returns the balance before launch.</summary>
+    public static string Flip()
+    {
+        var lm = Object.FindFirstObjectByType<MudRider.Level.LevelManager>();
+        if (lm == null || lm.Bike == null) return "NO BIKE";
+        var cur = MudRider.Core.GameServices.Get<MudRider.Economy.CurrencyManager>();
+        int bal = cur != null ? cur.Balance : -1;
+        // Tune for a clean test flip: soft launch (gentle landing, no impact crash), no auto-level
+        // cancel, a cap that yields ~1 rotation over the airtime so it lands near upright.
+        lm.Bike.Stats.maxAngularVelocity = 170f;
+        lm.Bike.Stats.landingImpactThreshold = 2000f;
+        // Test only: suppress every crash path so this open-loop test lands cleanly at any angle,
+        // isolating the flip-detection/award path (a real player lands wheels-down by modulating lean).
+        var crash = lm.Bike.Crash;
+        if (crash != null)
+        {
+            var bf = System.Reflection.BindingFlags.NonPublic | System.Reflection.BindingFlags.Instance;
+            var t = typeof(MudRider.Bike.BikeCrashController);
+            t.GetField("upsideDownAngle", bf)?.SetValue(crash, 999f);
+            t.GetField("headImpactMinSpeed", bf)?.SetValue(crash, 9999f);
+        }
+        // Hold full back-lean so airControlTorque drives a real sustained backflip (as a player does);
+        // a one-shot angular velocity is bled off by the jointed wheel bodies.
+        var input = lm.GetComponent<MudRider.Input.BikeInputHandler>();
+        if (input != null) { lm.Bike.SetInput(input); input.SetLeanBack(true); }
+        var c = lm.Bike.Chassis;
+        Vector2 v = new Vector2(4f, 24f); // long air so the sustained spin clears a full rotation
+        c.linearVelocity = v;
+        // The bike is chassis + two jointed wheel bodies; launch them all or the joints drag it down.
+        foreach (var w in lm.Bike.GetComponentsInChildren<MudRider.Bike.WheelController>())
+        {
+            var rb = w.GetComponent<Rigidbody2D>();
+            if (rb != null) rb.linearVelocity = v;
+        }
+        return $"FLIP launched bal={bal}";
+    }
+
+    /// <summary>Releases the lean held by Flip().</summary>
+    public static string Unlean()
+    {
+        var lm = Object.FindFirstObjectByType<MudRider.Level.LevelManager>();
+        if (lm == null) return "NO LM";
+        var input = lm.GetComponent<MudRider.Input.BikeInputHandler>();
+        if (input != null) { input.SetLeanBack(false); input.SetLeanForward(false); }
+        return "UNLEAN";
+    }
+
     /// <summary>Progress summary: finish x, bike x, crash screen visible, collected coins.</summary>
     public static string Progress()
     {

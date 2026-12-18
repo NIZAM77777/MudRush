@@ -35,6 +35,8 @@ namespace MudRider.Bike
         private bool _wasGrounded = true;
         private float _lastVerticalSpeed;
         private bool _active;
+        private float _airRotation;
+        private float _prevRotation;
 
         public Rigidbody2D Chassis => _chassis;
         public WheelController FrontWheel => frontWheel;
@@ -63,6 +65,8 @@ namespace MudRider.Bike
         public event Action OnJump;
         public event Action<float> OnLand;          // impact strength 0..1+
         public event Action<CrashReason, Vector2> OnCrashed;
+        /// <summary>Raised on a clean landing after one or more full mid-air rotations: (fullFlips, isBackflip).</summary>
+        public event Action<int, bool> OnFlip;
 
         private void Awake()
         {
@@ -107,6 +111,7 @@ namespace MudRider.Bike
             _active = true;
             _wasGrounded = true;
             _airTime = 0f;
+            _airRotation = 0f;
         }
 
         /// <summary>Swaps the input source at runtime (used by the QA autopilot and demo mode).</summary>
@@ -134,6 +139,7 @@ namespace MudRider.Bike
             physics.Teleport(position, rotation);
             crash.ResetCrash();
             _airTime = 0f;
+            _airRotation = 0f;
             _wasGrounded = true;
             SetActive(true);
         }
@@ -170,6 +176,19 @@ namespace MudRider.Bike
             bool grounded = IsGrounded;
             if (!grounded)
             {
+                if (_wasGrounded)
+                {
+                    // Just became airborne: start a fresh rotation tally.
+                    _airRotation = 0f;
+                    _prevRotation = _chassis.rotation;
+                }
+                else
+                {
+                    // Accumulate signed rotation; DeltaAngle handles the 360 wrap.
+                    _airRotation += Mathf.DeltaAngle(_prevRotation, _chassis.rotation);
+                    _prevRotation = _chassis.rotation;
+                }
+
                 _airTime += Time.fixedDeltaTime;
                 if (_wasGrounded && _airTime > 0.05f)
                 {
@@ -186,8 +205,16 @@ namespace MudRider.Bike
                 {
                     float impact = Mathf.Clamp(Mathf.Abs(_lastVerticalSpeed) / 12f, 0f, 1.5f);
                     OnLand?.Invoke(impact);
+
+                    // Reward full rotations only on a clean landing (not after a crash).
+                    if (_active)
+                    {
+                        int flips = Mathf.FloorToInt(Mathf.Abs(_airRotation) / 330f);
+                        if (flips >= 1) OnFlip?.Invoke(flips, _airRotation > 0f);
+                    }
                 }
                 _airTime = 0f;
+                _airRotation = 0f;
             }
 
             _wasGrounded = grounded;

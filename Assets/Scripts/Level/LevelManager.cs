@@ -5,6 +5,7 @@ using MudRider.Audio;
 using MudRider.Bike;
 using MudRider.CameraSystem;
 using MudRider.Core;
+using MudRider.Economy;
 using MudRider.Effects;
 using MudRider.Garage;
 using MudRider.Input;
@@ -45,6 +46,7 @@ namespace MudRider.Level
         private AdManager _ads;
         private ProgressionManager _progression;
         private RewardManager _rewards;
+        private CurrencyManager _currency;
         private BikeSelectionManager _bikeSelection;
         private BikeUpgradeManager _upgrades;
         private SceneLoader _sceneLoader;
@@ -85,6 +87,7 @@ namespace MudRider.Level
             _ads = GameServices.Get<AdManager>();
             _progression = GameServices.Get<ProgressionManager>();
             _rewards = GameServices.Get<RewardManager>();
+            _currency = GameServices.Get<CurrencyManager>();
             _bikeSelection = GameServices.Get<BikeSelectionManager>();
             _upgrades = GameServices.Get<BikeUpgradeManager>();
             _sceneLoader = GameServices.Get<SceneLoader>();
@@ -163,6 +166,7 @@ namespace MudRider.Level
             if (_bike == null) return;
             _bikeVisuals = _bike.GetComponent<BikeVisuals>();
             _bike.OnCrashed += HandleCrash;
+            _bike.OnFlip += HandleFlip;
             _bike.SetActive(false);
             inputHandler.Enabled = false;
 
@@ -280,6 +284,18 @@ namespace MudRider.Level
             _settings.Vibrate();
             gameplayUI?.SetControlsVisible(false);
             StartCoroutine(CrashRoutine(reason));
+        }
+
+        // A clean landing after a full mid-air rotation pays a coin bonus with a toast and sting.
+        private void HandleFlip(int flips, bool backflip)
+        {
+            if (_finished) return;
+            int bonus = 20 * flips;
+            _currency?.Add(bonus);
+            string name = flips >= 3 ? "INSANE FLIP!" : flips == 2 ? "DOUBLE FLIP!" : (backflip ? "BACKFLIP!" : "FRONT FLIP!");
+            gameplayUI?.ShowToast($"{name}  +{bonus}");
+            if (_audio != null && _audio.Library != null)
+                _audio.PlaySfx(_audio.Library.starEarned, 0.7f, 1.1f + 0.1f * flips, true);
         }
 
         private IEnumerator CrashRoutine(CrashReason reason)
@@ -442,7 +458,7 @@ namespace MudRider.Level
 
         private void OnDestroy()
         {
-            if (_bike != null) _bike.OnCrashed -= HandleCrash;
+            if (_bike != null) { _bike.OnCrashed -= HandleCrash; _bike.OnFlip -= HandleFlip; }
             if (_track != null && _track.finishLine != null) _track.finishLine.OnFinished -= HandleFinish;
             Time.timeScale = 1f;
         }
