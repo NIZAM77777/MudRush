@@ -48,8 +48,12 @@ namespace MudRider.Ads
                     return new DisabledAdProvider();
 
                 case AdConfig.ProviderMode.AdMob:
-#if MUDRIDER_ADMOB && (UNITY_ANDROID || UNITY_IOS)
+#if MUDRIDER_ADMOB && (UNITY_ANDROID || UNITY_IOS) && !UNITY_EDITOR
                     return new AdMobAdProvider();
+#elif UNITY_EDITOR
+                    // In the Editor the AdMob SDK cannot serve ads, so use the visible Mock overlay for QA and demos.
+                    // A device build takes the real AdMobAdProvider above (with test ad units).
+                    return CreateMock();
 #else
                     Debug.LogWarning("[AdManager] AdMob requested but the SDK define MUDRIDER_ADMOB is not set for this platform. Falling back to Mock.");
                     return CreateMock();
