@@ -826,7 +826,9 @@ PlayerSettings:
   webGLCloseOnQuit: 0
   webWasm2023: 0
   webEnableSubmoduleStrippingCompatibility: 0
-  scriptingDefineSymbols: {}
+  scriptingDefineSymbols:
+    Android: MUDRIDER_ADMOB
+    Standalone: MUDRIDER_ADMOB
   additionalCompilerArguments: {}
   platformArchitecture: {}
   scriptingBackend:
