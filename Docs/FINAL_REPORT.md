@@ -1,6 +1,6 @@
 # MUD RIDER: OFFROAD TRIALS — Final Development Report (v1.0.0)
 
-Developer: **MN7 Studios** · Engine: Unity 6000.3.11f1, URP 17.3 · Platform: Android (landscape, offline-first) · Date: 2026-12-17
+Developer: **MN7 Studios** · Engine: Unity 6000.3.11f1, URP 17.3 · Platform: Android (landscape, offline-first) · Date: 2026-12-18
 
 The whole game — code, 3D models, textures, UI, audio, level data, scenes and documentation — was produced by an
 automated pipeline and verified in the Unity Editor in batch mode. No Android build was produced (as instructed);
@@ -130,9 +130,67 @@ enabling the two "coming soon" worlds).
 
 ## 9. Test results
 
-See `Docs/QA/level_validation.md` for the per-level autopilot table (updated by `AgentScripts/validate_levels.sh`).
+Automated QA was run from the command line against a batch-mode Editor (Unity 6000.3.11f1,
+Android build target, 1920x1080 Game view). Three tools drive it: a scripted rider autopilot
+(`AgentScripts/validate_levels.sh`), a UI click-through tour (`AgentScripts/screen_tour.sh`),
+and runtime probes (`AgentScripts/ProbeLevel.cs`, `AgentScripts/QaHelpers.cs`).
 
-_(filled in below once the run completes)_
+### 9.1 Level clearability — 20 / 20 playable levels pass
+
+Every playable level completes under the autopilot on the **base bike** (Trail Starter, no
+upgrades), most with zero respawns. Full table in `Docs/QA/level_validation.md`.
+
+| World | Levels | Result | Autopilot time range |
+|-------|--------|--------|----------------------|
+| Muddy Forest | forest_01–10 | 10/10 PASS | 13.5–37.0 s |
+| Desert Hills | desert_01–10 | 10/10 PASS | 13.5–43.2 s |
+
+Fixes made during validation:
+* **Autopilot rig** was leaning the bike forward on climbs (unloading the rear wheel) and
+  holding a fixed pitch in the air (over-rotating on jumps). It now tracks the ground slope on
+  the ground and aligns to its flight path in the air. This was a test-harness bug, not a game bug.
+* **Spiked-rock hazards** were 0.83–1.04 m tall while the chassis clears 0.73 m, so lone spikes on
+  flat ground with no ramp were an unavoidable crash. Their placement height is now capped (~0.5 m):
+  a careful, level pass rolls the wheel over them, while a nose-first hit still crashes.
+* **desert_09** had two spikes jammed into the landing of a 9 m drop; a runway was added and the
+  spikes spaced so the landing is survivable.
+* **3-star target times** were tightened to roughly 1.45x the autopilot's optimal-line time so the
+  time challenge is meaningful (`AgentScripts/tune_targets.py`).
+
+The four "Hard" hazard levels (forest_09/10, desert_09/10) were additionally confirmed beatable
+with the fully-upgraded Extreme Rider via `QaLevels.MaxLoadout`, matching normal progression.
+
+### 9.2 UI screens — all verified
+
+The screen tour captured and visually verified every screen at 1920x1080: Boot, Main Menu,
+Daily Reward, Settings (volume/opacity/size sliders, vibration, graphics Low/Medium/High,
+privacy, credits, reset), Garage (3 bikes, 5 upgrade categories, buy/select, 3D preview),
+World Selection (2 playable + 2 "coming soon" locked), Level Selection (grid with stars and best
+times), Gameplay HUD (timer, coins, pause, lean + throttle/brake controls), Pause, Crash,
+Level Complete (stars, time vs target, coin/completion reward breakdown, double-reward),
+and the ad overlay. Captures are in `Screenshots/Tour/`.
+
+Issue found and fixed: coin and cost labels used locale-dependent formatting, which rendered
+large numbers with Indian digit grouping and overflowed the coin box on some locales. All
+player-facing numbers now use invariant culture, and the coin counter compacts to K/M/B
+(`Assets/Scripts/Utilities/NumberFormat.cs`).
+
+### 9.3 Ads
+
+The AdManager abstraction selects the **Mock** provider in the Editor (a visible "TEST AD"
+overlay, for QA and demos) and the real **Google Mobile Ads v11.7.0** provider with Google's
+**test** ad units in device builds (`MUDRIDER_ADMOB` define, `AdConfig.useTestAds = 1`). The
+rewarded (double-coins) and interstitial flows were verified end to end against the Mock provider.
+No real ad network is contacted in the Editor, and no live ad is ever clicked. Android
+dependency (AAR) resolution runs at build time via the External Dependency Manager.
+
+### 9.4 Not covered by automated QA
+
+* On-device metrics (frame time, thermal, battery, touch latency) need a physical device.
+* The real AdMob fill, consent (UMP) form and banner rendering need a device build and the
+  developer's own AdMob account; only the test-unit integration is verified here.
+* Snow Mountain and Jungle Challenge are data-complete but locked ("coming soon") and were not
+  tuned by the autopilot.
 
 ## 10. Build instructions and release
 

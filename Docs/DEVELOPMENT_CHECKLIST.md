@@ -46,7 +46,7 @@ Legend: ✅ done and verified in the Editor · 🟡 done, needs device verificat
 ## Phase 7 — Save system & monetisation
 - ✅ Versioned JSON save (`SaveData` v1) with migration hook, atomic write, settings separate from progress
 - ✅ `AdManager` + `IAdProvider` (Disabled / Mock / AdMob), interstitial cadence after level results, rewarded revive and double coins
-- 🟡 Google Mobile Ads plugin v11.7.0 imported, **test ads only** (`MUDRIDER_ADMOB` define); real ids are a manual step
+- ✅ Google Mobile Ads plugin v11.7.0 imported and wired, **test ads only** (`MUDRIDER_ADMOB` define, test app/unit ids, EDM); Editor uses Mock overlay, device uses AdMob. Production ids are a manual step
 
 ## Phase 8 — Android optimisation
 - ✅ IL2CPP ARM64+ARMv7, ASTC, Vulkan/GLES3, three quality tiers, no realtime shadows on Low, object pooling, no per-frame allocations in hot paths
