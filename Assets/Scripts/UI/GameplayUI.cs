@@ -1,3 +1,4 @@
+using System.Collections;
 using MudRider.Core;
 using MudRider.Input;
 using MudRider.Level;
@@ -36,6 +37,8 @@ namespace MudRider.UI
         private LevelManager _manager;
         private SettingsManager _settings;
         private float _lastTimerValue = -1f;
+        private int _lastCoins;
+        private Coroutine _coinPop;
 
         public void Bind(BikeInputHandler input, LevelManager manager)
         {
@@ -60,6 +63,8 @@ namespace MudRider.UI
             }
             ApplyControlSettings();
             HideCountdown();
+            _lastCoins = 0;
+            if (coinLabel != null) coinLabel.transform.localScale = Vector3.one;
         }
 
         private void OnDestroy()
@@ -89,7 +94,31 @@ namespace MudRider.UI
 
         public void SetCoins(int collected, int total)
         {
-            if (coinLabel != null) coinLabel.text = $"{collected}/{total}";
+            if (coinLabel != null)
+            {
+                coinLabel.text = $"{collected}/{total}";
+                if (collected > _lastCoins && isActiveAndEnabled)
+                {
+                    if (_coinPop != null) StopCoroutine(_coinPop);
+                    _coinPop = StartCoroutine(PopText(coinLabel.transform));
+                }
+            }
+            _lastCoins = collected;
+        }
+
+        // Scale-pop so the coin counter answers each pickup instead of snapping. Unscaled so it
+        // still animates if a pickup lands on a pause edge.
+        private static IEnumerator PopText(Transform t)
+        {
+            const float d = 0.18f;
+            float e = 0f;
+            while (e < d)
+            {
+                e += Time.unscaledDeltaTime;
+                t.localScale = Vector3.one * (1f + Mathf.Sin(Mathf.Clamp01(e / d) * Mathf.PI) * 0.35f);
+                yield return null;
+            }
+            t.localScale = Vector3.one;
         }
 
         public void SetLevelName(string name, int number)

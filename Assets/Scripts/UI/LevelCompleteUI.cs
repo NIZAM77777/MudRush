@@ -26,6 +26,7 @@ namespace MudRider.UI
 
         private LevelManager _manager;
         private Coroutine _starRoutine;
+        private Coroutine _rewardRoutine;
 
         public void Bind(LevelManager manager)
         {
@@ -42,7 +43,7 @@ namespace MudRider.UI
             if (timeLabel != null) timeLabel.text = MathUtil.FormatTime(outcome.time);
             if (targetLabel != null) targetLabel.text = $"Target {MathUtil.FormatTime(outcome.level.targetTime)}";
             if (coinsLabel != null) coinsLabel.text = $"{outcome.coinsCollected}/{outcome.coinsTotal}";
-            if (rewardLabel != null) rewardLabel.text = $"+{outcome.reward.Total}";
+            if (rewardLabel != null) rewardLabel.text = "+0";
             if (rewardDetailLabel != null)
             {
                 var r = outcome.reward;
@@ -62,6 +63,32 @@ namespace MudRider.UI
                 if (_starRoutine != null) StopCoroutine(_starRoutine);
                 _starRoutine = StartCoroutine(RevealStars(outcome.stars));
             }
+            if (rewardLabel != null)
+            {
+                if (_rewardRoutine != null) StopCoroutine(_rewardRoutine);
+                _rewardRoutine = StartCoroutine(CountReward(outcome.reward.Total));
+            }
+        }
+
+        // The reward counts up as the payoff rather than snapping to its final value.
+        private IEnumerator CountReward(int total)
+        {
+            yield return new WaitForSecondsRealtime(0.4f);
+            if (total <= 0)
+            {
+                if (rewardLabel != null) rewardLabel.text = "+0";
+                yield break;
+            }
+            const float d = 0.6f;
+            float e = 0f;
+            while (e < d)
+            {
+                e += Time.unscaledDeltaTime;
+                int v = Mathf.RoundToInt(Mathf.Lerp(0f, total, Mathf.Clamp01(e / d)));
+                if (rewardLabel != null) rewardLabel.text = $"+{v}";
+                yield return null;
+            }
+            if (rewardLabel != null) rewardLabel.text = $"+{total}";
         }
 
         private IEnumerator RevealStars(int count)
@@ -95,6 +122,7 @@ namespace MudRider.UI
 
         public void ShowDoubled(LevelCompletionController.Outcome outcome, int extra)
         {
+            if (_rewardRoutine != null) { StopCoroutine(_rewardRoutine); _rewardRoutine = null; }
             if (rewardLabel != null) rewardLabel.text = $"+{outcome.reward.Total + extra}";
             if (rewardDetailLabel != null) rewardDetailLabel.text += $"  •  Ad bonus {extra}";
             if (doubleCoinsButton != null) doubleCoinsButton.gameObject.SetActive(false);
