@@ -152,15 +152,20 @@ namespace MudRider.EditorTools
 
             // ----- props & coins (relative to the current X unless absolute) -----
 
+            // Spiked rocks are instant-crash hazards. Keep them short enough that a careful, level pass rolls the
+            // wheel over while the chassis (bottom ~0.73 m) clears the top; they still crash a nose-first hit.
+            // Taller spikes on flat ground were unclearable because the chassis struck them before any ramp.
+            private static float CapHazard(string id, float scale) => id == "rock_spiky" ? Mathf.Min(scale, 0.5f) : scale;
+
             public Track Prop(string id, float backOffset, float yOffset = 0f, float rotation = 0f, float scale = 1f, float z = 0f, bool decorative = false)
             {
-                Props.Add(new PropPlacement { propId = id, x = X - backOffset, yOffset = yOffset, snapToGround = true, rotation = rotation, scale = scale, z = z, decorative = decorative });
+                Props.Add(new PropPlacement { propId = id, x = X - backOffset, yOffset = yOffset, snapToGround = true, rotation = rotation, scale = CapHazard(id, scale), z = z, decorative = decorative });
                 return this;
             }
 
             public Track PropAt(string id, float x, float yOffset = 0f, float rotation = 0f, float scale = 1f, bool snap = true, float z = 0f)
             {
-                Props.Add(new PropPlacement { propId = id, x = x, yOffset = yOffset, snapToGround = snap, rotation = rotation, scale = scale, z = z });
+                Props.Add(new PropPlacement { propId = id, x = x, yOffset = yOffset, snapToGround = snap, rotation = rotation, scale = CapHazard(id, scale), z = z });
                 return this;
             }
 
@@ -590,7 +595,10 @@ namespace MudRider.EditorTools
                 t.Jump(12f, 2.4f, 12f, 1f).CoinArc(j2 + 10f, 15f, 6, 4f);
                 t.Flat(6).Prop("barrel", 2f);
                 t.Drop(22, 9f).CoinArc(t.X - 22, 22, 6, 2f);
-                t.Flat(6).Prop("rock_spiky", 2f, 0f, 0f, 1f).Prop("rock_spiky", 5f, 0f, 0f, 0.9f);
+                // Runway after the big drop so the landing is survivable, then two spaced spikes to hop in turn
+                // (two spikes jammed into the landing zone was an unavoidable crash).
+                t.Flat(15).Prop("rock_spiky", 11f, 0f, 0f, 0.9f);
+                t.Flat(13).Prop("rock_spiky", 9f, 0f, 0f, 0.85f);
                 t.Set(S).Hill(16, 2f).Finish();
                 Def(W, 19, "desert_09", "Scorpion Ridge", "Spiked rocks guard every landing. Precision beats speed.", LevelDifficulty.Hard, 66f, t);
             }

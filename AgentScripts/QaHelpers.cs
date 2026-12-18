@@ -189,6 +189,26 @@ public static class QaLevels
     }
 
     /// <summary>Sets a float field on the live bike's shared BikeRuntimeStats (e.g. groundLeanTorque).</summary>
+    /// <summary>Unlocks and selects the most powerful bike and maxes every upgrade, to test if a level is beatable
+    /// by a fully-progressed player. Call before QaLevels.Load. Returns the chosen bike and its motor torque.</summary>
+    public static string MaxLoadout()
+    {
+        var catalog = MudRider.Core.GameServices.Get<MudRider.World.GameCatalog>();
+        var sel = MudRider.Core.GameServices.Get<MudRider.Garage.BikeSelectionManager>();
+        var up = MudRider.Core.GameServices.Get<MudRider.Garage.BikeUpgradeManager>();
+        var cur = MudRider.Core.GameServices.Get<MudRider.Economy.CurrencyManager>();
+        if (catalog == null || sel == null || up == null) return "NO SERVICES";
+        MudRider.Bike.BikeSpecification best = null;
+        foreach (var b in catalog.bikes) if (b != null && (best == null || b.motorTorque > best.motorTorque)) best = b;
+        if (best == null) return "NO BIKES";
+        if (cur != null) cur.Add(999999);
+        sel.Unlock(best); sel.Select(best);
+        foreach (MudRider.Save.UpgradeCategory cat in System.Enum.GetValues(typeof(MudRider.Save.UpgradeCategory)))
+            for (int i = 0; i < 20 && !up.IsMaxed(best, cat); i++) up.TryPurchase(best, cat);
+        var stats = up.BuildStats(best);
+        return $"LOADOUT {best.displayName} torque={stats.motorTorque:F0} grip={stats.grip:F2}";
+    }
+
     public static string TweakStat(string field, float value)
     {
         var lm = Object.FindFirstObjectByType<MudRider.Level.LevelManager>();

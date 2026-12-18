@@ -54,19 +54,36 @@ namespace MudRider.Utilities
                 Vector2 n = contactWheel.ContactNormal;
                 if (n.sqrMagnitude > 0.5f) slope = Mathf.Atan2(-n.x, n.y) * Mathf.Rad2Deg;
             }
-            float desired = grounded ? slope + targetPitch : 2f;
-            // Positive lean = lean forward = nose down. Nose too low -> negative lean (lean back) raises it.
-            float error = desired - angle;
-            if (Mathf.Abs(error) < 6f) error = 0f; // dead band: don't fight small pitch changes
-            _lean = Mathf.Clamp(-error * leanGain, -1f, 1f);
-            if (angle > 45f) _lean = 1f;           // looping over backwards: lean forward hard
-            else if (angle < -35f) _lean = -1f;    // nose diving: lean back hard
-
-            // Throttle management.
-            _throttle = speed < cruiseSpeed ? 1f : (speed < cruiseSpeed + 4f ? 0.6f : 0.2f);
+            float av = _bike.Chassis.angularVelocity; // +ve = nose rising (counter-clockwise)
             _brake = 0f;
-            if (!grounded && speed > cruiseSpeed + 6f) _throttle = 0f;
-            if (angle > 60f && grounded) { _throttle = 0f; _brake = 0.5f; }
+            if (grounded)
+            {
+                float desired = slope + targetPitch;
+                // Positive lean = lean forward = nose down. Nose too low -> negative lean (lean back) raises it.
+                float error = desired - angle;
+                if (Mathf.Abs(error) < 6f) error = 0f; // dead band: don't fight small pitch changes
+                _lean = Mathf.Clamp(-error * leanGain, -1f, 1f);
+                if (angle > 45f) _lean = 1f;           // looping over backwards: lean forward hard
+                else if (angle < -35f) _lean = -1f;    // nose diving: lean back hard
+
+                // Throttle: full until cruise, then feather. Ease off on steep climbs to avoid looping over.
+                _throttle = speed < cruiseSpeed ? 1f : (speed < cruiseSpeed + 4f ? 0.6f : 0.2f);
+                if (angle > 60f) { _throttle = 0f; _brake = 0.5f; } // backflipping: kill power, dab brake
+            }
+            else
+            {
+                // Airborne: align the bike with its flight path so it lands wheels-first, and coast so the
+                // spinning rear wheel does not torque the chassis into a backflip. PD control on pitch error.
+                Vector2 v = _bike.Chassis.linearVelocity;
+                float flightAngle = v.sqrMagnitude > 1f ? Mathf.Atan2(v.y, v.x) * Mathf.Rad2Deg : 0f;
+                float desiredAir = Mathf.Clamp(flightAngle, -45f, 18f);
+                float error = desiredAir - angle;
+                _lean = Mathf.Clamp(-error * 0.05f + av * 0.012f, -1f, 1f);
+                if (angle > 55f) _lean = 1f;
+                else if (angle < -55f) _lean = -1f;
+                // Light throttle keeps the engine note alive without destabilising the pitch.
+                _throttle = speed < cruiseSpeed ? 0.3f : 0f;
+            }
 
             // Stuck detection: reverse briefly then go again.
             float x = _bike.transform.position.x;

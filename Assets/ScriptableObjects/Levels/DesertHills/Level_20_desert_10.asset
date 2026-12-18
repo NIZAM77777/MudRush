@@ -264,7 +264,7 @@ MonoBehaviour:
     yOffset: 0
     snapToGround: 1
     rotation: 0
-    scale: 0.9
+    scale: 0.5
     z: 0
     decorative: 0
     alignToSlope: 0
@@ -291,7 +291,7 @@ MonoBehaviour:
     yOffset: 0
     snapToGround: 1
     rotation: 0
-    scale: 0.9
+    scale: 0.5
     z: 0
     decorative: 0
     alignToSlope: 0
