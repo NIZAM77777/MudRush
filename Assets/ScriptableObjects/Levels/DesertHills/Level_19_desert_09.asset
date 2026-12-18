@@ -19,7 +19,7 @@ MonoBehaviour:
   worldId: desert_hills
   difficulty: 4
   isAvailable: 1
-  targetTime: 66
+  targetTime: 50
   threeStarCoinRequirement: 0
   startX: 4
   finishX: 229.47449

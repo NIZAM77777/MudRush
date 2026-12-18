@@ -20,7 +20,7 @@ MonoBehaviour:
   worldId: muddy_forest
   difficulty: 3
   isAvailable: 1
-  targetTime: 62
+  targetTime: 35
   threeStarCoinRequirement: 0
   startX: 4
   finishX: 198.2

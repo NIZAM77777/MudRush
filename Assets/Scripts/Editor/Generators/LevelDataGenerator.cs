@@ -296,7 +296,7 @@ namespace MudRider.EditorTools
                 t.Hill(26, 3f).CoinArc(t.X - 26, 26, 6, 1.8f);
                 t.Flat(12).Hill(18, 1.6f).CoinRow(t.X - 12, 3f, 4);
                 t.Flat(10).Finish();
-                Def(W, 1, "forest_01", "Training Ground", "Learn to accelerate, brake and keep the bike level over gentle hills.", LevelDifficulty.Beginner, 32f, t, checkpoint: false);
+                Def(W, 1, "forest_01", "Training Ground", "Learn to accelerate, brake and keep the bike level over gentle hills.", LevelDifficulty.Beginner, 25f, t, checkpoint: false);
             }
             // 2 First Mud: a mud patch and two small logs.
             {
@@ -308,7 +308,7 @@ namespace MudRider.EditorTools
                 t.Hill(18, 2f).Flat(12).Prop("log_small", 4f).CoinRow(t.X - 10, 2.5f, 4, 1.6f);
                 t.Climb(16, 3f).Flat(8).CoinRow(t.X - 6, 2.5f, 3).Drop(16, 3f);
                 t.Flat(8).Finish();
-                Def(W, 2, "forest_02", "First Mud", "Mud slows you down and spins the rear wheel. Keep the throttle steady.", LevelDifficulty.Beginner, 38f, t, checkpoint: false);
+                Def(W, 2, "forest_02", "First Mud", "Mud slows you down and spins the rear wheel. Keep the throttle steady.", LevelDifficulty.Beginner, 30f, t, checkpoint: false);
             }
             // 3 Rolling Roots: whoops and rocks.
             {
@@ -340,7 +340,7 @@ namespace MudRider.EditorTools
                 t.Flat(10).Drop(16, 3f).CoinArc(t.X - 16, 16, 4, 1.2f);
                 t.Pit(SurfaceType.Water, 10, 0.8f);
                 t.Flat(8).Hill(16, 2f).Finish();
-                Def(W, 4, "forest_04", "Creek Crossing", "Shallow water drags the wheels. Cross the old plank bridge without stopping.", LevelDifficulty.Easy, 46f, t);
+                Def(W, 4, "forest_04", "Creek Crossing", "Shallow water drags the wheels. Cross the old plank bridge without stopping.", LevelDifficulty.Easy, 40f, t);
             }
             // 5 Timber Yard: logs and the first real jump.
             {
@@ -356,7 +356,7 @@ namespace MudRider.EditorTools
                 t.Patch(SurfaceType.Mud, 14).CoinRow(t.X - 12, 4f, 3, 1.0f);
                 t.Flat(8).Prop("log_large", 3f);
                 t.Hill(18, 2.2f).Finish();
-                Def(W, 5, "forest_05", "Timber Yard", "Rolling logs and your first gap jump. Lean back on take-off, level out in the air.", LevelDifficulty.Easy, 50f, t);
+                Def(W, 5, "forest_05", "Timber Yard", "Rolling logs and your first gap jump. Lean back on take-off, level out in the air.", LevelDifficulty.Easy, 45f, t);
             }
             // 6 Swamp Run: long mud with water pools and slick hills.
             {
@@ -370,7 +370,7 @@ namespace MudRider.EditorTools
                 t.Patch(SurfaceType.Mud, 18).Prop("log_small", 6f);
                 t.Climb(18, 4f).Flat(6).CoinRow(t.X - 5, 2.5f, 3).Drop(14, 3f);
                 t.Patch(SurfaceType.Mud, 10).Flat(8).Finish();
-                Def(W, 6, "forest_06", "Swamp Run", "Mud, pools and more mud. Momentum is everything out here.", LevelDifficulty.Medium, 58f, t);
+                Def(W, 6, "forest_06", "Swamp Run", "Mud, pools and more mud. Momentum is everything out here.", LevelDifficulty.Medium, 40f, t);
             }
             // 7 Ridge Climb: steep climbs, descents and rock steps.
             {
@@ -384,7 +384,7 @@ namespace MudRider.EditorTools
                 t.Climb(16, 5f).Flat(6).Prop("rock_small", 3f);
                 t.Drop(26, 10f).CoinArc(t.X - 26, 26, 7, 2f);
                 t.Flat(8).Hill(14, 1.8f).Finish();
-                Def(W, 7, "forest_07", "Ridge Climb", "Steep grades both ways. Lean forward on the climbs so the front stays down.", LevelDifficulty.Medium, 62f, t);
+                Def(W, 7, "forest_07", "Ridge Climb", "Steep grades both ways. Lean forward on the climbs so the front stays down.", LevelDifficulty.Medium, 35f, t);
             }
             // 8 Broken Bridge: two gaps with ramps and bridge remains.
             {
@@ -404,7 +404,7 @@ namespace MudRider.EditorTools
                 float j2 = t.X;
                 t.Jump(12f, 2.4f, 11f, 0.5f).CoinArc(j2 + 10f, 14f, 6, 4f);
                 t.Flat(10).Prop("rock_medium", 4f).Hill(16, 2f).Finish();
-                Def(W, 8, "forest_08", "Broken Bridge", "Half the bridge is gone. Hit the ramps with speed and commit.", LevelDifficulty.Hard, 64f, t);
+                Def(W, 8, "forest_08", "Broken Bridge", "Half the bridge is gone. Hit the ramps with speed and commit.", LevelDifficulty.Hard, 35f, t);
             }
             // 9 Boulder Field: hazards and dynamic logs.
             {
@@ -422,7 +422,7 @@ namespace MudRider.EditorTools
                 t.Pit(SurfaceType.Mud, 12, 0.6f);
                 t.Flat(6).Prop("rock_spiky", 2f, 0f, 0f, 1f);
                 t.Hill(20, 3f).CoinArc(t.X - 20, 20, 5, 2f).Finish();
-                Def(W, 9, "forest_09", "Boulder Field", "Sharp rocks end your run instantly. Pick your line and hop the boulders.", LevelDifficulty.Hard, 66f, t);
+                Def(W, 9, "forest_09", "Boulder Field", "Sharp rocks end your run instantly. Pick your line and hop the boulders.", LevelDifficulty.Hard, 45f, t);
             }
             // 10 Forest Finale.
             {
@@ -446,7 +446,7 @@ namespace MudRider.EditorTools
                 float j2 = t.X;
                 t.Jump(12f, 2.6f, 12f, 0.5f).CoinArc(j2 + 10f, 15f, 6, 4.2f);
                 t.Patch(SurfaceType.Mud, 12).Hill(16, 2f).Finish();
-                Def(W, 10, "forest_10", "Forest Finale", "Everything the forest has thrown at you, back to back. Finish to unlock the desert.", LevelDifficulty.Extreme, 92f, t, bonus: 150);
+                Def(W, 10, "forest_10", "Forest Finale", "Everything the forest has thrown at you, back to back. Finish to unlock the desert.", LevelDifficulty.Extreme, 60f, t, bonus: 150);
             }
         }
 
@@ -467,7 +467,7 @@ namespace MudRider.EditorTools
                 t.Hill(24, 3f).CoinArc(t.X - 24, 24, 6, 1.8f);
                 t.Set(SurfaceType.Rock).Flat(12).CoinRow(t.X - 10, 3f, 4).Set(S);
                 t.Hill(18, 2f).Flat(10).Finish();
-                Def(W, 11, "desert_01", "Dusty Trail", "Sand steals acceleration. Keep the revs up and ride the dunes.", LevelDifficulty.Beginner, 36f, t, checkpoint: false);
+                Def(W, 11, "desert_01", "Dusty Trail", "Sand steals acceleration. Keep the revs up and ride the dunes.", LevelDifficulty.Beginner, 25f, t, checkpoint: false);
             }
             // 12 Dune Hopper
             {
@@ -494,7 +494,7 @@ namespace MudRider.EditorTools
                 t.Bumps(3, 8f, 1.2f).CoinRow(t.X - 20, 8f, 3, 1.9f);
                 t.Climb(16, 3.5f).Set(SurfaceType.Rock).Flat(10).CoinRow(t.X - 8, 2.5f, 4).Prop("rock_desert_small", 4f).Drop(16, 3.5f).Set(S);
                 t.Flat(10).Finish();
-                Def(W, 13, "desert_03", "Rock Garden", "Boulders dot the trail. Small ones can be hopped; big ones need a wheelie.", LevelDifficulty.Easy, 46f, t);
+                Def(W, 13, "desert_03", "Rock Garden", "Boulders dot the trail. Small ones can be hopped; big ones need a wheelie.", LevelDifficulty.Easy, 40f, t);
             }
             // 14 Canyon Drop
             {
@@ -508,7 +508,7 @@ namespace MudRider.EditorTools
                 t.Climb(22, 8f).Flat(6).CoinRow(t.X - 5, 2.5f, 3);
                 t.Drop(30, 14f).CoinArc(t.X - 30, 30, 8, 2.5f);
                 t.Set(S).Flat(8).Hill(14, 1.8f).Finish();
-                Def(W, 14, "desert_04", "Canyon Drop", "Big climbs and long drops on bare rock. Brake before the edge, not after.", LevelDifficulty.Easy, 52f, t);
+                Def(W, 14, "desert_04", "Canyon Drop", "Big climbs and long drops on bare rock. Brake before the edge, not after.", LevelDifficulty.Easy, 40f, t);
             }
             // 15 Oasis
             {
@@ -525,7 +525,7 @@ namespace MudRider.EditorTools
                 float j = t.X;
                 t.Jump(10f, 1.6f, 7f).CoinArc(j + 8f, 10f, 4, 3f);
                 t.Flat(10).Hill(14, 1.8f).Finish();
-                Def(W, 15, "desert_05", "Oasis", "Palm shade and cool water. Keep speed through the pools or you will sink.", LevelDifficulty.Medium, 56f, t);
+                Def(W, 15, "desert_05", "Oasis", "Palm shade and cool water. Keep speed through the pools or you will sink.", LevelDifficulty.Medium, 35f, t);
             }
             // 16 Barrel Run
             {
@@ -543,7 +543,7 @@ namespace MudRider.EditorTools
                 t.Jump(10f, 1.8f, 8f).CoinArc(j + 8f, 11f, 5, 3.2f);
                 t.Flat(8).Prop("barrel", 2f);
                 t.Hill(16, 2f).Finish();
-                Def(W, 16, "desert_06", "Barrel Run", "Loose barrels roll when you hit them. Push through or bunny-hop over.", LevelDifficulty.Medium, 58f, t);
+                Def(W, 16, "desert_06", "Barrel Run", "Loose barrels roll when you hit them. Push through or bunny-hop over.", LevelDifficulty.Medium, 40f, t);
             }
             // 17 Mesa Jump
             {
@@ -561,7 +561,7 @@ namespace MudRider.EditorTools
                 float j2 = t.X;
                 t.Jump(14f, 3f, 14f, 2f).CoinArc(j2 + 12f, 17f, 7, 5f);
                 t.Set(S).Flat(10).Hill(16, 2f).Finish();
-                Def(W, 17, "desert_07", "Mesa Jump", "Two huge gaps off the mesa. Full throttle on the ramp, then hold it level.", LevelDifficulty.Hard, 60f, t);
+                Def(W, 17, "desert_07", "Mesa Jump", "Two huge gaps off the mesa. Full throttle on the ramp, then hold it level.", LevelDifficulty.Hard, 40f, t);
             }
             // 18 Sandstorm Slide
             {
@@ -600,7 +600,7 @@ namespace MudRider.EditorTools
                 t.Flat(15).Prop("rock_spiky", 11f, 0f, 0f, 0.9f);
                 t.Flat(13).Prop("rock_spiky", 9f, 0f, 0f, 0.85f);
                 t.Set(S).Hill(16, 2f).Finish();
-                Def(W, 19, "desert_09", "Scorpion Ridge", "Spiked rocks guard every landing. Precision beats speed.", LevelDifficulty.Hard, 66f, t);
+                Def(W, 19, "desert_09", "Scorpion Ridge", "Spiked rocks guard every landing. Precision beats speed.", LevelDifficulty.Hard, 50f, t);
             }
             // 20 Desert Finale
             {
@@ -622,7 +622,7 @@ namespace MudRider.EditorTools
                 t.Set(S).Flat(6).Prop("rock_spiky", 2f, 0f, 0f, 0.9f);
                 t.Bumps(3, 8f, 1.4f).CoinRow(t.X - 20, 8f, 3, 2f);
                 t.Hill(18, 2.4f).Finish();
-                Def(W, 20, "desert_10", "Desert Finale", "The ultimate desert gauntlet. Master it to claim the champion's purse.", LevelDifficulty.Extreme, 96f, t, bonus: 200);
+                Def(W, 20, "desert_10", "Desert Finale", "The ultimate desert gauntlet. Master it to claim the champion's purse.", LevelDifficulty.Extreme, 70f, t, bonus: 200);
             }
         }
 

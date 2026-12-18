@@ -23,7 +23,7 @@ for line in table.splitlines():
     new = min(new, target)
     if new == target:
         continue
-    pat = re.compile(r'(Def\(W, \d+, "%s", [^;]*?LevelDifficulty\.\w+, )%s(f, t)' % (re.escape(lid), re.escape(("%g" % target))))
+    pat = re.compile(r'(Def\(W, \d+, "%s", [^\n]*?LevelDifficulty\.\w+, )%s(f, t)' % (re.escape(lid), re.escape(("%g" % target))))
     m = pat.search(gen)
     if not m:
         print("NO MATCH", lid, target); continue
