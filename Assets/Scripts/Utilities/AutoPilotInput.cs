@@ -45,10 +45,19 @@ namespace MudRider.Utilities
             float speed = _bike.ForwardSpeed;
             bool grounded = _bike.IsGrounded;
 
-            // Keep the nose slightly up when grounded, level when airborne.
-            float desired = grounded ? targetPitch : 2f;
+            // Pitch target is relative to the ground slope: on a climb the bike naturally sits at the slope angle,
+            // and leaning forward there only unloads the rear wheel (which then spins and hops instead of driving).
+            float slope = 0f;
+            var contactWheel = _bike.RearWheel.IsGrounded ? _bike.RearWheel : (_bike.FrontWheel.IsGrounded ? _bike.FrontWheel : null);
+            if (contactWheel != null)
+            {
+                Vector2 n = contactWheel.ContactNormal;
+                if (n.sqrMagnitude > 0.5f) slope = Mathf.Atan2(-n.x, n.y) * Mathf.Rad2Deg;
+            }
+            float desired = grounded ? slope + targetPitch : 2f;
             // Positive lean = lean forward = nose down. Nose too low -> negative lean (lean back) raises it.
             float error = desired - angle;
+            if (Mathf.Abs(error) < 6f) error = 0f; // dead band: don't fight small pitch changes
             _lean = Mathf.Clamp(-error * leanGain, -1f, 1f);
             if (angle > 45f) _lean = 1f;           // looping over backwards: lean forward hard
             else if (angle < -35f) _lean = -1f;    // nose diving: lean back hard
@@ -61,15 +70,22 @@ namespace MudRider.Utilities
 
             // Stuck detection: reverse briefly then go again.
             float x = _bike.transform.position.x;
-            if (Mathf.Abs(x - _lastX) < 0.05f && grounded) _stuckTimer += Time.deltaTime; else _stuckTimer = 0f;
+            // "Stuck" means no forward progress (under 0.25 m/s), not merely slow: a slow climb must keep the throttle on.
+            bool noProgress = (x - _lastX) < 0.25f * Time.deltaTime;
+            if (noProgress && grounded) _stuckTimer += Time.deltaTime; else _stuckTimer = 0f;
             _lastX = x;
-            if (_stuckTimer > 1.2f && _stuckTimer < 2.2f)
+            if (_stuckTimer > 1.0f && _stuckTimer < 3.0f)
+            {
+                // First try to drive out: full throttle, no extra lean (leaning forward unloads the rear wheel).
+                _throttle = 1f;
+            }
+            else if (_stuckTimer >= 3.0f && _stuckTimer < 4.0f)
             {
                 _throttle = 0f;
-                _brake = 1f; // reverse creep
+                _brake = 1f; // reverse creep to back off the obstacle
                 _lean = 1f;
             }
-            else if (_stuckTimer >= 2.2f)
+            else if (_stuckTimer >= 4.0f)
             {
                 _stuckTimer = 0f;
             }

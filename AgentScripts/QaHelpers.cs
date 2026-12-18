@@ -173,6 +173,43 @@ public static class QaLevels
         return "AUTOPILOT " + enabled;
     }
 
+    /// <summary>Sets a private float field on both WheelControllers of the live bike (e.g. _maxMotorTorque), for tuning trials.</summary>
+    public static string Tweak(string field, float value)
+    {
+        var lm = Object.FindFirstObjectByType<MudRider.Level.LevelManager>();
+        if (lm == null || lm.Bike == null) return "NO BIKE";
+        int n = 0;
+        foreach (var w in lm.Bike.GetComponentsInChildren<MudRider.Bike.WheelController>())
+        {
+            var f = typeof(MudRider.Bike.WheelController).GetField(field, System.Reflection.BindingFlags.NonPublic | System.Reflection.BindingFlags.Instance);
+            if (f == null) return "NOFIELD " + field;
+            f.SetValue(w, value); n++;
+        }
+        return $"TWEAK {field}={value} on {n}";
+    }
+
+    /// <summary>Sets a float field on the live bike's shared BikeRuntimeStats (e.g. groundLeanTorque).</summary>
+    public static string TweakStat(string field, float value)
+    {
+        var lm = Object.FindFirstObjectByType<MudRider.Level.LevelManager>();
+        if (lm == null || lm.Bike == null) return "NO BIKE";
+        var f = typeof(MudRider.Bike.BikeRuntimeStats).GetField(field);
+        if (f == null) return "NOFIELD " + field;
+        f.SetValue(lm.Bike.Stats, value);
+        return $"STAT {field}={value}";
+    }
+
+    public static string Suspension(float frequency, float damping)
+    {
+        var lm = Object.FindFirstObjectByType<MudRider.Level.LevelManager>();
+        if (lm == null || lm.Bike == null) return "NO BIKE";
+        foreach (var w in lm.Bike.GetComponentsInChildren<MudRider.Bike.WheelController>())
+        {
+            var s = w.Joint.suspension; s.frequency = frequency; s.dampingRatio = damping; w.Joint.suspension = s;
+        }
+        return $"SUSP {frequency}/{damping}";
+    }
+
     public static string Respawn()
     {
         var lm = Object.FindFirstObjectByType<MudRider.Level.LevelManager>();
